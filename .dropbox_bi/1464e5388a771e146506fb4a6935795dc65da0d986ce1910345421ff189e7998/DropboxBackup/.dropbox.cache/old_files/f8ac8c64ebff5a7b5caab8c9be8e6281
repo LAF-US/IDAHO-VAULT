@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>export</key>
+	<array>
+		<dict>
+			<key>date</key>
+			<string>Monday, July 27, 2020 at 11:13:08 PM Mountain Daylight Time</string>
+			<key>fullDate</key>
+			<date>2020-07-28T05:13:08Z</date>
+			<key>resultStr</key>
+			<array>
+				<string>/Users/logan/Desktop/DIALOGUE POD/Welcome.mp3</string>
+			</array>
+			<key>sourceFP</key>
+			<string>gJtuIYYGSZyd1gKkRBhdjg - 2020-07-28 05:11:54 +0000</string>
+		</dict>
+		<dict>
+			<key>date</key>
+			<string>Monday, July 27, 2020 at 11:20:48 PM Mountain Daylight Time</string>
+			<key>fullDate</key>
+			<date>2020-07-28T05:20:48Z</date>
+			<key>resultStr</key>
+			<array>
+				<string>/Users/logan/Desktop/DIALOGUE POD/Welcome-2.mp3</string>
+			</array>
+			<key>sourceFP</key>
+			<string>gJtuIYYGSZyd1gKkRBhdjg - 2020-07-28 05:20:14 +0000</string>
+		</dict>
+		<dict>
+			<key>date</key>
+			<string>Wednesday, July 29, 2020 at 12:51:53 PM Mountain Daylight Time</string>
+			<key>fullDate</key>
+			<date>2020-07-29T18:51:53Z</date>
+			<key>resultStr</key>
+			<array>
+				<string>/Users/logan/Desktop/DIALOGUE POD/Welcome-final.mp3</string>
+			</array>
+			<key>sourceFP</key>
+			<string>gJtuIYYGSZyd1gKkRBhdjg - 2020-07-29 18:51:05 +0000</string>
+		</dict>
+	</array>
+</dict>
+</plist>

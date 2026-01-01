@@ -1,0 +1,92 @@
+# THE VAULT tracks *everything* by default. Only one exception is gitignored:
+#
+#   SECRETS — credential material. NON-MARKDOWN ONLY: Markdown is force-tracked
+#             at the bottom, so a secret pasted into prose is the scanner's job.
+# ---------------------------------------------------------------
+*.pem
+*.secret
+.aikido/config
+.cache_ggshield
+.claude.json*
+.claude/.credentials.json
+.copilot/data.db*
+.copilot/repos
+.copilot/run/ws.*
+.copilot/session-store.db*
+.codex/*.sqlite*
+.codex/.codex-global-state.json*
+.codex/models_cache.json*
+.config/gh/hosts.yml
+.config/rclone/rclone.conf
+.env
+.env.*
+.gnupg/private-keys-v1.d/
+.gnupg/trustdb.gpg
+.gsutil/credstore*
+.obsidian/plugins/ai-image-analyzer/data.json
+.obsidian/plugins/ai-templater/data.json
+.obsidian/plugins/obsidian-local-rest-api/data.json
+.obsidian/plugins/phone-to-roam-to-obsidian/data.json
+.obsidian/plugins/todoist-context-bridge/data.json
+.ollama/models/blobs/**/*
+.openclaw/memory/main.sqlite
+.openclaw/openclaw.json*
+.openclaw/secrets/
+.slack/credentials.json
+.vibe/logs/vibe.log
+.vscode/cli/*tunnel*.*
+.vscode-shared/sharedStorage/state.vscdb
+.vscode-shared/sharedStorage/state.vscdb.backup
+.zshrc
+adbkey*
+auth*.json
+credstore*
+honcho.json
+hostkeys*
+id_ed*
+pubring*
+.zsh_history
+
+# ---------------------------------------------------------------
+# operating system
+# ---------------------------------------------------------------
+._*
+Icon?
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+.stackdump
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.AppleDB
+.AppleDesktop
+.LSOverride
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.apdisk
+*.icloud
+Network Trash Folder
+Temporary Items
+
+# ---------------------------------------------------------------
+# THE WORLD IS QUIET HERE．ESTO PERPETUA!
+# ---------------------------------------------------------------
+
+!.gitignore
+!/.*/stub.txt
+!**/*.md
+
+# 
+.bazelrc

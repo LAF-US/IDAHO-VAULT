@@ -1,0 +1,18 @@
+[user]
+	email = logan.finney@idahoptv.org
+	name = loganfinneyPTV
+[safe]
+	directory = %(prefix)///10.93.91.25/Idaho_Reports/
+	directory = %(prefix)///10.93.91.25/IDEX_Artifacts/
+[core]
+	longpaths = true
+[core]
+	hooksPath = .githooks
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+# ---------------------------------------------------------------
+# THE WORLD IS QUIET HERE．ESTO PERPETUA!
+# ---------------------------------------------------------------
