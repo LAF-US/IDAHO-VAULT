@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "xcodebuildmcp": "^2.6.2"
+  },
+  "_npx": {
+    "packages": [
+      "xcodebuildmcp@latest"
+    ]
+  }
+}
