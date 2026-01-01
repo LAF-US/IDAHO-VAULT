@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>export</key>
+	<array>
+		<dict>
+			<key>date</key>
+			<string>Tuesday, January 21, 2020 at 7:53:41 PM Mountain Standard Time</string>
+			<key>fullDate</key>
+			<date>2020-01-22T02:53:41Z</date>
+			<key>resultStr</key>
+			<array>
+				<string>/Users/logan/Desktop/Presidential-Finalists.mp3</string>
+			</array>
+			<key>sourceFP</key>
+			<string>xYQw7hU1QTO28JQW+3Jnxg - 2020-01-22 02:47:39 +0000</string>
+		</dict>
+		<dict>
+			<key>date</key>
+			<string>Tuesday, January 21, 2020 at 7:54:05 PM Mountain Standard Time</string>
+			<key>fullDate</key>
+			<date>2020-01-22T02:54:05Z</date>
+			<key>resultStr</key>
+			<array>
+				<string>/Users/logan/Desktop/Presdential-Finalists.wav</string>
+			</array>
+			<key>sourceFP</key>
+			<string>xYQw7hU1QTO28JQW+3Jnxg - 2020-01-22 02:47:39 +0000</string>
+		</dict>
+	</array>
+</dict>
+</plist>
