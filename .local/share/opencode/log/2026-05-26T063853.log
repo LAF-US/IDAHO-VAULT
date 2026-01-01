@@ -1,0 +1,1005 @@
+INFO  2026-05-26T06:38:57 +6787ms service=file init
+INFO  2026-05-26T06:38:58 +510ms service=db path=/Users/logan/.local/share/opencode/opencode.db opening database
+INFO  2026-05-26T06:38:58 +184ms service=db count=20 mode=bundled applying migrations
+INFO  2026-05-26T06:38:59 +844ms service=default directory=/Users/logan/IDAHO-VAULT creating instance
+INFO  2026-05-26T06:38:59 +8ms service=project directory=/Users/logan/IDAHO-VAULT fromDirectory
+INFO  2026-05-26T06:39:00 +863ms service=default directory=/Users/logan/IDAHO-VAULT bootstrapping
+INFO  2026-05-26T06:39:00 +94ms service=config path=/Users/logan/.config/opencode/config.json loading
+INFO  2026-05-26T06:39:00 +3ms service=config path=/Users/logan/.config/opencode/opencode.json loading
+INFO  2026-05-26T06:39:00 +3ms service=config path=/Users/logan/.config/opencode/opencode.jsonc loading
+INFO  2026-05-26T06:39:00 +253ms service=config path=/Users/logan/IDAHO-VAULT/.opencode/opencode.json loading
+INFO  2026-05-26T06:39:00 +0ms service=config path=/Users/logan/IDAHO-VAULT/.opencode/opencode.jsonc loading
+INFO  2026-05-26T06:39:00 +153ms service=config path=/Users/logan/.opencode/opencode.json loading
+INFO  2026-05-26T06:39:00 +2ms service=config path=/Users/logan/.opencode/opencode.jsonc loading
+INFO  2026-05-26T06:39:01 +127ms service=plugin name=OG loading internal plugin
+INFO  2026-05-26T06:39:01 +2ms service=plugin name=LG loading internal plugin
+INFO  2026-05-26T06:39:01 +1ms service=plugin name=EV loading internal plugin
+INFO  2026-05-26T06:39:01 +0ms service=plugin name=rQ loading internal plugin
+INFO  2026-05-26T06:39:01 +0ms service=plugin name=bV loading internal plugin
+INFO  2026-05-26T06:39:01 +0ms service=plugin name=IV loading internal plugin
+INFO  2026-05-26T06:39:01 +0ms service=plugin name=SV loading internal plugin
+INFO  2026-05-26T06:39:01 +0ms service=plugin name=hV loading internal plugin
+INFO  2026-05-26T06:39:01 +3ms service=bus type=* subscribing
+INFO  2026-05-26T06:39:01 +2ms service=lsp all LSPs are disabled
+INFO  2026-05-26T06:39:01 +65ms service=bus type=session.updated subscribing
+INFO  2026-05-26T06:39:01 +0ms service=bus type=message.updated subscribing
+INFO  2026-05-26T06:39:01 +0ms service=bus type=message.part.updated subscribing
+INFO  2026-05-26T06:39:01 +0ms service=bus type=session.diff subscribing
+INFO  2026-05-26T06:39:01 +0ms service=bus type=session.deleted subscribing
+INFO  2026-05-26T06:39:01 +2ms service=format all formatters are disabled
+INFO  2026-05-26T06:39:01 +0ms service=format init
+INFO  2026-05-26T06:39:01 +14ms service=file.watcher directory=/Users/logan/IDAHO-VAULT init
+INFO  2026-05-26T06:39:05 +4109ms service=file.watcher directory=/Users/logan/IDAHO-VAULT platform=darwin backend=fs-events watcher backend
+INFO  2026-05-26T06:39:05 +7ms service=bus type=command.executed subscribing
+INFO  2026-05-26T06:39:05 +269ms service=default http.method=GET http.url=/path http.status=200 logSpan.http.span.1=5943ms Sent HTTP response
+INFO  2026-05-26T06:39:05 +7ms service=default http.method=GET http.url=/project/current http.status=200 logSpan.http.span.2=5891ms Sent HTTP response
+INFO  2026-05-26T06:39:05 +19ms service=provider status=started state
+INFO  2026-05-26T06:39:05 +108ms service=default http.method=GET http.url=/experimental/console http.status=200 logSpan.http.span.5=6016ms Sent HTTP response
+INFO  2026-05-26T06:39:05 +17ms service=default http.method=GET http.url=/config http.status=200 logSpan.http.span.7=6032ms Sent HTTP response
+INFO  2026-05-26T06:39:07 +1384ms service=provider init
+INFO  2026-05-26T06:39:07 +299ms service=default http.method=GET http.url=/session http.status=200 logSpan.http.span.8=289ms Sent HTTP response
+INFO  2026-05-26T06:39:07 +12ms service=bus type=installation.update-available publishing
+INFO  2026-05-26T06:39:07 +57ms service=default http.method=GET http.url=/agent http.status=200 logSpan.http.span.6=7785ms Sent HTTP response
+INFO  2026-05-26T06:39:07 +479ms service=vcs branch=main default_branch=main initialized
+INFO  2026-05-26T06:39:07 +0ms service=bus type=file.watcher.updated subscribing
+ERROR 2026-05-26T06:39:08 +402ms service=plugin.copilot error=Failed to fetch models: 403 failed to fetch copilot models
+INFO  2026-05-26T06:39:08 +466ms service=provider providerID=openrouter found
+INFO  2026-05-26T06:39:08 +0ms service=provider providerID=mistral found
+INFO  2026-05-26T06:39:08 +0ms service=provider providerID=huggingface found
+INFO  2026-05-26T06:39:08 +0ms service=provider providerID=github-copilot found
+INFO  2026-05-26T06:39:08 +0ms service=provider providerID=opencode found
+INFO  2026-05-26T06:39:08 +1ms service=provider status=completed duration=3225 state
+INFO  2026-05-26T06:39:12 +4162ms service=default http.method=GET http.url=/provider http.status=200 logSpan.http.span.4=13297ms Sent HTTP response
+INFO  2026-05-26T06:39:13 +166ms service=default http.method=GET http.url=/config/providers http.status=200 logSpan.http.span.3=13464ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +1704ms service=skill count=1 init
+INFO  2026-05-26T06:39:14 +5ms service=default http.method=GET http.url=/command http.status=200 logSpan.http.span.9=17ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +8ms service=default http.method=GET http.url=/lsp http.status=200 logSpan.http.span.10=8ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +2ms service=default http.method=GET http.url=/mcp http.status=200 logSpan.http.span.11=2ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +3ms service=default http.method=GET http.url=/experimental/resource http.status=200 logSpan.http.span.12=3ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +2ms service=default http.method=GET http.url=/formatter http.status=200 logSpan.http.span.13=1ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +2ms service=default http.method=GET http.url=/session/status http.status=200 logSpan.http.span.14=1ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +57ms service=default http.method=GET http.url=/provider/auth http.status=200 logSpan.http.span.15=57ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +3ms service=default http.method=GET http.url=/vcs http.status=200 logSpan.http.span.16=2ms Sent HTTP response
+INFO  2026-05-26T06:39:14 +4ms service=default http.method=GET http.url=/experimental/workspace http.status=200 logSpan.http.span.17=3ms Sent HTTP response
+INFO  2026-05-26T06:39:16 +1618ms service=default http.method=GET http.url=/experimental/workspace/status http.status=200 logSpan.http.span.18=2ms Sent HTTP response
+INFO  2026-05-26T06:39:23 +6636ms service=session id=ses_19cfd9613ffetH60DGp6iUhVyy slug=glowing-circuit version=1.14.50 projectID=046d6058ba71b016eb13ab09866955dfcae150ed directory=/Users/logan/IDAHO-VAULT path= title=New session - 2026-05-26T06:39:23.116Z agent=build model={"id":"big-pickle","providerID":"opencode"} cost=0 tokens={"input":0,"output":0,"reasoning":0,"cache":{"read":0,"write":0}} time={"created":1779777563116,"updated":1779777563116} created
+INFO  2026-05-26T06:39:23 +6ms service=bus type=session.created publishing
+INFO  2026-05-26T06:39:23 +1ms service=bus type=session.updated publishing
+INFO  2026-05-26T06:39:23 +4ms service=default http.method=POST http.url=/session http.status=200 logSpan.http.span.19=14ms Sent HTTP response
+INFO  2026-05-26T06:39:23 +187ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:23 +6ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:23 +5ms service=bus type=session.updated publishing
+INFO  2026-05-26T06:39:23 +9ms service=bus type=session.status publishing
+INFO  2026-05-26T06:39:23 +0ms service=session.prompt session.id=ses_19cfd9613ffetH60DGp6iUhVyy step=0 logSpan.http.span.20=162ms loop
+INFO  2026-05-26T06:39:23 +153ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:23 +276ms service=llm providerID=opencode modelID=big-pickle session.id=ses_19cfd9613ffetH60DGp6iUhVyy small=true agent=title mode=primary stream
+INFO  2026-05-26T06:39:23 +5ms service=provider status=started providerID=opencode getSDK
+INFO  2026-05-26T06:39:23 +0ms service=provider providerID=opencode pkg=@ai-sdk/openai-compatible using bundled provider
+INFO  2026-05-26T06:39:23 +33ms service=provider status=completed duration=34 providerID=opencode getSDK
+INFO  2026-05-26T06:39:24 +344ms service=default http.method=GET http.url=/session/ses_19cfd9613ffetH60DGp6iUhVyy http.status=200 logSpan.http.span.21=4ms Sent HTTP response
+INFO  2026-05-26T06:39:24 +349ms service=default http.method=GET http.url=/session/ses_19cfd9613ffetH60DGp6iUhVyy http.status=200 logSpan.http.span.22=5ms Sent HTTP response
+INFO  2026-05-26T06:39:24 +135ms service=default http.method=GET http.url=/session/ses_19cfd9613ffetH60DGp6iUhVyy/message http.status=200 logSpan.http.span.23=134ms Sent HTTP response
+INFO  2026-05-26T06:39:24 +22ms service=default http.method=GET http.url=/session/ses_19cfd9613ffetH60DGp6iUhVyy/todo http.status=200 logSpan.http.span.24=21ms Sent HTTP response
+INFO  2026-05-26T06:39:24 +40ms service=default http.method=GET http.url=/session/ses_19cfd9613ffetH60DGp6iUhVyy/diff http.status=200 logSpan.http.span.25=40ms Sent HTTP response
+INFO  2026-05-26T06:39:25 +1184ms service=snapshot count=2 removing gitignored files from snapshot
+INFO  2026-05-26T06:39:34 +8247ms service=snapshot hash=d9db2dd688c9af20b78e9b5f4ecc66465eaf0205 cwd=/Users/logan/IDAHO-VAULT git=/Users/logan/.local/share/opencode/snapshot/046d6058ba71b016eb13ab09866955dfcae150ed/c447d5aa233b4ba421c967d50afc197b5e295371 tracking
+INFO  2026-05-26T06:39:34 +3ms service=session.prompt status=started resolveTools
+INFO  2026-05-26T06:39:34 +17ms service=shell-tool shell=/bin/zsh shell tool using shell
+INFO  2026-05-26T06:39:34 +2ms service=tool.registry status=started invalid
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-05-26T06:39:34 +1ms service=tool.registry status=started question
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started bash
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started read
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started glob
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started grep
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started edit
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started write
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started task
+INFO  2026-05-26T06:39:34 +2ms service=tool.registry status=completed duration=2 task
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started webfetch
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started todowrite
+INFO  2026-05-26T06:39:34 +1ms service=tool.registry status=completed duration=1 todowrite
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started websearch
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-05-26T06:39:34 +0ms service=tool.registry status=started skill
+INFO  2026-05-26T06:39:34 +1ms service=tool.registry status=completed duration=1 skill
+INFO  2026-05-26T06:39:34 +219ms service=session.prompt status=completed duration=242 resolveTools
+INFO  2026-05-26T06:39:34 +150ms service=bus type=session.updated publishing
+INFO  2026-05-26T06:39:34 +6ms service=session.processor session.id=ses_19cfd9613ffetH60DGp6iUhVyy messageID=msg_e63026b5e001MgfUYSNRr3coaD process
+INFO  2026-05-26T06:39:34 +95ms service=llm providerID=opencode modelID=big-pickle session.id=ses_19cfd9613ffetH60DGp6iUhVyy small=false agent=build mode=primary stream
+INFO  2026-05-26T06:39:34 +6ms service=bus type=session.diff publishing
+INFO  2026-05-26T06:39:34 +10ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:34 +12ms service=bus type=session.status publishing
+INFO  2026-05-26T06:39:35 +852ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:36 +678ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:36 +10ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +69ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +277ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +36ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +37ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +35ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +64ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +22ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +47ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:36 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +321ms service=bus type=session.updated publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +6ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +145ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +46ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +6ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +79ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +11ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:37 +13ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:37 +2ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:37 +173ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:37 +115ms service=permission permission=read pattern= action={"permission":"read","pattern":"*","action":"allow"} evaluated
+INFO  2026-05-26T06:39:38 +1108ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:41 +2188ms service=snapshot hash=d9db2dd688c9af20b78e9b5f4ecc66465eaf0205 cwd=/Users/logan/IDAHO-VAULT git=/Users/logan/.local/share/opencode/snapshot/046d6058ba71b016eb13ab09866955dfcae150ed/c447d5aa233b4ba421c967d50afc197b5e295371 tracking
+INFO  2026-05-26T06:39:41 +5ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:41 +3ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:43 +2765ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:43 +2ms service=bus type=session.status publishing
+INFO  2026-05-26T06:39:43 +2ms service=session.prompt session.id=ses_19cfd9613ffetH60DGp6iUhVyy step=1 logSpan.http.span.20=20673ms loop
+INFO  2026-05-26T06:39:43 +10ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:45 +1634ms service=snapshot hash=d9db2dd688c9af20b78e9b5f4ecc66465eaf0205 cwd=/Users/logan/IDAHO-VAULT git=/Users/logan/.local/share/opencode/snapshot/046d6058ba71b016eb13ab09866955dfcae150ed/c447d5aa233b4ba421c967d50afc197b5e295371 tracking
+INFO  2026-05-26T06:39:45 +1ms service=session.prompt status=started resolveTools
+INFO  2026-05-26T06:39:45 +1ms service=tool.registry status=started invalid
+INFO  2026-05-26T06:39:45 +1ms service=tool.registry status=completed duration=1 invalid
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started question
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started bash
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started read
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started glob
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started grep
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-05-26T06:39:45 +1ms service=tool.registry status=started edit
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=1 edit
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started write
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started task
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started webfetch
+INFO  2026-05-26T06:39:45 +1ms service=tool.registry status=completed duration=1 webfetch
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started todowrite
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started websearch
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=started skill
+INFO  2026-05-26T06:39:45 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-05-26T06:39:45 +1ms service=session.prompt status=completed duration=5 resolveTools
+INFO  2026-05-26T06:39:45 +17ms service=session.processor session.id=ses_19cfd9613ffetH60DGp6iUhVyy messageID=msg_e6302baed001Xr3PGNCq65I9oP process
+INFO  2026-05-26T06:39:45 +3ms service=llm providerID=opencode modelID=big-pickle session.id=ses_19cfd9613ffetH60DGp6iUhVyy small=false agent=build mode=primary stream
+INFO  2026-05-26T06:39:45 +21ms service=bus type=session.status publishing
+INFO  2026-05-26T06:39:46 +622ms service=bus type=session.updated publishing
+INFO  2026-05-26T06:39:46 +5ms service=bus type=session.diff publishing
+INFO  2026-05-26T06:39:46 +254ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:46 +507ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:47 +695ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:47 +16ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +8ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +37ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +186ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +7ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:47 +8ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +132ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +174ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +40ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +41ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +407ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:48 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +268ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +182ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +38ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +48ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +227ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +370ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:49 +14ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:49 +6ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +156ms service=permission permission=glob pattern=**/pyproject.toml action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-05-26T06:39:50 +38ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +22ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +6ms service=permission permission=glob pattern=**/requirements*.txt action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-05-26T06:39:50 +17ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +2ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +102ms service=permission permission=glob pattern=**/setup.py action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-05-26T06:39:50 +44ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +167ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +4ms service=permission permission=glob pattern=**/setup.cfg action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-05-26T06:39:50 +4ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +217ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:50 +3ms service=permission permission=glob pattern=**/.python-version action={"permission":"*","action":"allow","pattern":"*"} evaluated
+INFO  2026-05-26T06:39:50 +3ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:51 +1218ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:52 +267ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:52 +7ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:52 +176ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:52 +54ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:54 +2016ms service=snapshot hash=d9db2dd688c9af20b78e9b5f4ecc66465eaf0205 cwd=/Users/logan/IDAHO-VAULT git=/Users/logan/.local/share/opencode/snapshot/046d6058ba71b016eb13ab09866955dfcae150ed/c447d5aa233b4ba421c967d50afc197b5e295371 tracking
+INFO  2026-05-26T06:39:54 +4ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:54 +1ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:56 +1743ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:56 +1ms service=bus type=session.status publishing
+INFO  2026-05-26T06:39:56 +0ms service=session.prompt session.id=ses_19cfd9613ffetH60DGp6iUhVyy step=2 logSpan.http.span.20=33023ms loop
+INFO  2026-05-26T06:39:56 +4ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:57 +1727ms service=snapshot hash=d9db2dd688c9af20b78e9b5f4ecc66465eaf0205 cwd=/Users/logan/IDAHO-VAULT git=/Users/logan/.local/share/opencode/snapshot/046d6058ba71b016eb13ab09866955dfcae150ed/c447d5aa233b4ba421c967d50afc197b5e295371 tracking
+INFO  2026-05-26T06:39:57 +0ms service=session.prompt status=started resolveTools
+INFO  2026-05-26T06:39:57 +1ms service=tool.registry status=started invalid
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started question
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started bash
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 bash
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started read
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started glob
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started grep
+INFO  2026-05-26T06:39:57 +1ms service=tool.registry status=completed duration=1 grep
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started edit
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started write
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started task
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started webfetch
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started todowrite
+INFO  2026-05-26T06:39:57 +1ms service=tool.registry status=completed duration=1 todowrite
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started websearch
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=started skill
+INFO  2026-05-26T06:39:57 +0ms service=tool.registry status=completed duration=0 skill
+INFO  2026-05-26T06:39:57 +1ms service=session.prompt status=completed duration=4 resolveTools
+INFO  2026-05-26T06:39:57 +3ms service=session.processor session.id=ses_19cfd9613ffetH60DGp6iUhVyy messageID=msg_e6302eb260013xq1FJ2pzX0Qjy process
+INFO  2026-05-26T06:39:57 +0ms service=llm providerID=opencode modelID=big-pickle session.id=ses_19cfd9613ffetH60DGp6iUhVyy small=false agent=build mode=primary stream
+INFO  2026-05-26T06:39:57 +8ms service=bus type=session.status publishing
+INFO  2026-05-26T06:39:58 +456ms service=bus type=session.updated publishing
+INFO  2026-05-26T06:39:58 +165ms service=bus type=session.diff publishing
+INFO  2026-05-26T06:39:58 +307ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:39:59 +285ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:59 +497ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:39:59 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:59 +216ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:59 +55ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:59 +6ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:59 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:59 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:59 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:59 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:39:59 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:00 +152ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:00 +10ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:00 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:00 +94ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +6ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +123ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +11ms service=permission permission=read pattern=pyproject.toml action={"permission":"read","pattern":"*","action":"allow"} evaluated
+INFO  2026-05-26T06:40:00 +3ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +253ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +3ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +3ms service=permission permission=read pattern=.python-version action={"permission":"read","pattern":"*","action":"allow"} evaluated
+INFO  2026-05-26T06:40:00 +11ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +31ms service=lsp file=/Users/logan/IDAHO-VAULT/pyproject.toml touching file
+INFO  2026-05-26T06:40:00 +79ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +1ms service=lsp file=/Users/logan/IDAHO-VAULT/.python-version touching file
+INFO  2026-05-26T06:40:00 +157ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +2ms service=permission permission=read pattern=requirements.txt action={"permission":"read","pattern":"*","action":"allow"} evaluated
+INFO  2026-05-26T06:40:00 +45ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:00 +1ms service=lsp file=/Users/logan/IDAHO-VAULT/requirements.txt touching file
+INFO  2026-05-26T06:40:02 +1869ms service=snapshot hash=d9db2dd688c9af20b78e9b5f4ecc66465eaf0205 cwd=/Users/logan/IDAHO-VAULT git=/Users/logan/.local/share/opencode/snapshot/046d6058ba71b016eb13ab09866955dfcae150ed/c447d5aa233b4ba421c967d50afc197b5e295371 tracking
+INFO  2026-05-26T06:40:02 +3ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:02 +2ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:40:04 +1865ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:40:04 +1ms service=bus type=session.status publishing
+INFO  2026-05-26T06:40:04 +0ms service=session.prompt session.id=ses_19cfd9613ffetH60DGp6iUhVyy step=3 logSpan.http.span.20=41490ms loop
+INFO  2026-05-26T06:40:04 +4ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:40:05 +1330ms service=snapshot hash=d9db2dd688c9af20b78e9b5f4ecc66465eaf0205 cwd=/Users/logan/IDAHO-VAULT git=/Users/logan/.local/share/opencode/snapshot/046d6058ba71b016eb13ab09866955dfcae150ed/c447d5aa233b4ba421c967d50afc197b5e295371 tracking
+INFO  2026-05-26T06:40:05 +1ms service=session.prompt status=started resolveTools
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started invalid
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 invalid
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started question
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 question
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started bash
+INFO  2026-05-26T06:40:05 +1ms service=tool.registry status=completed duration=1 bash
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started read
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 read
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started glob
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 glob
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started grep
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 grep
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started edit
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 edit
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started write
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 write
+INFO  2026-05-26T06:40:05 +1ms service=tool.registry status=started task
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 task
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started webfetch
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 webfetch
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started todowrite
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 todowrite
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started websearch
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=completed duration=0 websearch
+INFO  2026-05-26T06:40:05 +0ms service=tool.registry status=started skill
+INFO  2026-05-26T06:40:06 +1ms service=tool.registry status=completed duration=1 skill
+INFO  2026-05-26T06:40:06 +137ms service=session.prompt status=completed duration=140 resolveTools
+INFO  2026-05-26T06:40:06 +34ms service=session.processor session.id=ses_19cfd9613ffetH60DGp6iUhVyy messageID=msg_e63030c39001vHJxpFt3K3CSVT process
+INFO  2026-05-26T06:40:06 +1ms service=llm providerID=opencode modelID=big-pickle session.id=ses_19cfd9613ffetH60DGp6iUhVyy small=false agent=build mode=primary stream
+INFO  2026-05-26T06:40:06 +52ms service=bus type=session.status publishing
+INFO  2026-05-26T06:40:06 +729ms service=bus type=session.updated publishing
+INFO  2026-05-26T06:40:06 +3ms service=bus type=session.diff publishing
+INFO  2026-05-26T06:40:07 +546ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:08 +567ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +253ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +67ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +208ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +12ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +113ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +22ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +11ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +10ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +11ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +16ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +121ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +6ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:08 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +63ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +11ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +7ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +70ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +62ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +149ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +86ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +222ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +21ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +8ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +17ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +8ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +50ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +6ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +10ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +17ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +30ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +22ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +31ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +31ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:09 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +394ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +11ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +6ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +98ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +10ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +384ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +6ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:10 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +151ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +4ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:11 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +313ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +9ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +236ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +3ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +7ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +21ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +4ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +5ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:11 +2ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +214ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +1ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +0ms service=bus type=message.part.delta publishing
+INFO  2026-05-26T06:40:12 +235ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:20 +8070ms service=snapshot prune=7.days cleanup
+INFO  2026-05-26T06:40:20 +145ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:40:22 +1570ms service=snapshot hash=d9db2dd688c9af20b78e9b5f4ecc66465eaf0205 cwd=/Users/logan/IDAHO-VAULT git=/Users/logan/.local/share/opencode/snapshot/046d6058ba71b016eb13ab09866955dfcae150ed/c447d5aa233b4ba421c967d50afc197b5e295371 tracking
+INFO  2026-05-26T06:40:22 +3ms service=bus type=message.part.updated publishing
+INFO  2026-05-26T06:40:22 +2ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:40:23 +1844ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:40:23 +0ms service=bus type=session.status publishing
+INFO  2026-05-26T06:40:23 +1ms service=session.prompt session.id=ses_19cfd9613ffetH60DGp6iUhVyy step=4 logSpan.http.span.20=60724ms loop
+INFO  2026-05-26T06:40:23 +2ms service=session.prompt session.id=ses_19cfd9613ffetH60DGp6iUhVyy logSpan.http.span.20=60726ms exiting loop
+INFO  2026-05-26T06:40:23 +3ms service=bus type=session.status publishing
+INFO  2026-05-26T06:40:23 +2ms service=bus type=session.idle publishing
+INFO  2026-05-26T06:40:23 +5ms service=default http.method=POST http.url=/session/ses_19cfd9613ffetH60DGp6iUhVyy/message http.status=200 logSpan.http.span.20=60736ms Sent HTTP response
+INFO  2026-05-26T06:40:24 +359ms service=bus type=session.updated publishing
+INFO  2026-05-26T06:40:24 +1ms service=bus type=session.diff publishing
+INFO  2026-05-26T06:40:24 +339ms service=bus type=message.updated publishing
+INFO  2026-05-26T06:40:59 +34399ms service=default worker shutting down
+INFO  2026-05-26T06:40:59 +2ms service=default disposing all instances
+INFO  2026-05-26T06:40:59 +1ms service=default directory=/Users/logan/IDAHO-VAULT disposing instance
+INFO  2026-05-26T06:40:59 +3ms service=bus type=* unsubscribing
+INFO  2026-05-26T06:40:59 +0ms service=bus type=session.updated unsubscribing
+INFO  2026-05-26T06:40:59 +1ms service=bus type=message.updated unsubscribing
+INFO  2026-05-26T06:40:59 +0ms service=bus type=message.part.updated unsubscribing
+INFO  2026-05-26T06:40:59 +0ms service=bus type=session.diff unsubscribing
+INFO  2026-05-26T06:40:59 +0ms service=bus type=session.deleted unsubscribing
+INFO  2026-05-26T06:40:59 +0ms service=bus type=command.executed unsubscribing
+INFO  2026-05-26T06:40:59 +1ms service=bus type=file.watcher.updated unsubscribing

@@ -1,0 +1,9 @@
+{
+  "accounts" : [ {
+    "path" : "577500",
+    "environment" : "LIVE",
+    "number" : "+12086279028",
+    "uuid" : "325757be-cbab-422d-a09f-4fff8db47903"
+  } ],
+  "version" : 2
+}

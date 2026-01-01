@@ -1,0 +1,22 @@
+# git ls-files --others --exclude-from=.git/info/exclude
+# Lines that start with '#' are comments.
+# For a project mostly in C, the following would be a good set of
+# exclude patterns (uncomment them if you want to use them):
+# *.[oa]
+# *~
+.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+/.opencode/dedupe-state.json
+/1619_project-full_issue.pdf
+/Logan Finney.pdf
+/TERMINAL-RECORD-Nameless-Claude-Abhorsen-as-of-2026-05-17.rtf
+/Terminal Saved Output - CLAUDE-ABHORSEN
+/Terminal Saved Output Claude Abhorsen
+/loganfinneydotcomwaybacks.pdf
+/loganfinneydotcomwaybacks.rtf
+/metadata.csv
+/personal day movie poster/Screen Shot 2025-10-21 at 5.55.21 PM.png
+/personal day movie poster/Screen Shot 2025-10-21 at 5.56.02 PM.png
+/personal day movie poster/Screen Shot 2025-10-21 at 5.56.34 PM.png
+/personal day movie poster/Screen Shot 2025-10-21 at 5.57.41 PM.png
+/personal day movie poster/poster-PERSONAL-DAY.jpg
+/rmrs_2013_utz_j001.pdf

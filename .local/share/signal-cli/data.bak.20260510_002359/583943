@@ -1,0 +1,42 @@
+{
+  "version" : 10,
+  "timestamp" : 1778387320967,
+  "serviceEnvironment" : "LIVE",
+  "registered" : false,
+  "number" : "+12086279028",
+  "username" : null,
+  "encryptedDeviceName" : null,
+  "deviceId" : 1,
+  "isMultiDevice" : false,
+  "password" : "iSYmcUI5EG585gt+3+FstN7g",
+  "aciAccountData" : {
+    "serviceId" : null,
+    "registrationId" : 14838,
+    "identityPrivateKey" : "ULEiuUbVk4+37BnkPEh9XNBU1Lo+eILhKaWFIf4ScHM=",
+    "identityPublicKey" : "Bfc32Lzj33A5PgRc1+P3UhozCb25QDjKpdgYLd++Dvt8",
+    "nextPreKeyId" : 2777525,
+    "nextSignedPreKeyId" : 8390623,
+    "activeSignedPreKeyId" : -1,
+    "nextKyberPreKeyId" : 5026498,
+    "activeLastResortKyberPreKeyId" : -1
+  },
+  "pniAccountData" : {
+    "serviceId" : null,
+    "registrationId" : 6305,
+    "identityPrivateKey" : "QBF8Q5Vmu5w54n9U85H4QGima0gztYYQjCM7zRgF6nY=",
+    "identityPublicKey" : "BY7VPJimafVucWS9h9FKw5FJ+KlvVzra7Ji7bYYyXQ5R",
+    "nextPreKeyId" : 7057188,
+    "nextSignedPreKeyId" : 15262639,
+    "activeSignedPreKeyId" : -1,
+    "nextKyberPreKeyId" : 7726190,
+    "activeLastResortKyberPreKeyId" : -1
+  },
+  "registrationLockPin" : null,
+  "pinMasterKey" : null,
+  "storageKey" : null,
+  "accountEntropyPool" : null,
+  "mediaRootBackupKey" : null,
+  "profileKey" : "5RsDmVRvdOV7jbJNzMHDbqVQtD3713Qhg6ccxVud+Ss=",
+  "usernameLinkEntropy" : null,
+  "usernameLinkServerId" : null
+}

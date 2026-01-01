@@ -1,0 +1,98 @@
+{"logtail":{"client_time":"2026-09-04T05:22:48.580961Z","proc_id":3955953158,"proc_seq":324},"metrics":"I0a04I2e06I3206","v":1,"text":"control: PollNetMap: initial fetch failed 404: node not found\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.581126Z","proc_id":3955953158,"proc_seq":325},"v":1,"text":"control: sendStatus: mapRoutine1: loggedIn=true inMapPoll=false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.581207Z","proc_id":3955953158,"proc_seq":326},"v":1,"text":"control: mapRoutine: loggedIn=true\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.581283Z","proc_id":3955953158,"proc_seq":327},"v":1,"text":"control: PollNetMap: stream=true ep=[173.47.77.113:62540 192.168.0.12:62540]\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.581336Z","proc_id":3955953158,"proc_seq":328},"text":"Received error: PollNetMap: initial fetch failed 404: node not found\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.658618Z","proc_id":3955953158,"proc_seq":329},"text":"localapi: [POST] /localapi/v0/logout\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.658698Z","proc_id":3955953158,"proc_seq":330},"text":"EditPrefs: MaskedPrefs{WantRunning=false LoggedOut=true}\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.683807Z","proc_id":3955953158,"proc_seq":331},"text":"control: setPaused(true)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.683876Z","proc_id":3955953158,"proc_seq":332},"text":"Switching ipn state Running -> Stopped (WantRunning=false, nm=true)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.683964Z","proc_id":3955953158,"proc_seq":333},"text":"magicsock: SetPrivateKey called (zeroed)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684005Z","proc_id":3955953158,"proc_seq":334},"text":"control: mapRoutine: paused\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684064Z","proc_id":3955953158,"proc_seq":335},"text":"control: mapRoutine: awaiting unpause\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684132Z","proc_id":3955953158,"proc_seq":336},"text":"health(warnable=wantrunning-false): error: Tailscale is stopped.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684224Z","proc_id":3955953158,"proc_seq":337},"v":1,"text":"control: authRoutine: context done.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684258Z","proc_id":3955953158,"proc_seq":338},"text":"control: authRoutine: awaiting unpause\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684286Z","proc_id":3955953158,"proc_seq":339},"text":"magicsock: closing connection to derp-10 (zero-private-key), age 1m28s\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684353Z","proc_id":3955953158,"proc_seq":340},"text":"control: updateRoutine: awaiting unpause\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684405Z","proc_id":3955953158,"proc_seq":341},"text":"magicsock: 0 active derp conns\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684461Z","proc_id":3955953158,"proc_seq":342},"v":1,"text":"magicsock: doing cleanup for discovery key d:fb6e86fe5be9482a\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684561Z","proc_id":3955953158,"proc_seq":343},"v":1,"text":"magicsock: doing cleanup for discovery key d:dee7e9e64dca05fa\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684729Z","proc_id":3955953158,"proc_seq":344},"v":1,"text":"magicsock: peermtu: peer MTU status is false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684757Z","proc_id":3955953158,"proc_seq":345},"text":"wgengine: Reconfig: configuring userspace WireGuard config (with 0 peers)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684778Z","proc_id":3955953158,"proc_seq":346},"text":"wgengine: Reconfig: configuring router\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684798Z","proc_id":3955953158,"proc_seq":347},"v":1,"text":"warning: fakeRouter.Set: not implemented.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684816Z","proc_id":3955953158,"proc_seq":348},"text":"wgengine: Reconfig: user dialer\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684833Z","proc_id":3955953158,"proc_seq":349},"text":"wgengine: Reconfig: configuring DNS\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684866Z","proc_id":3955953158,"proc_seq":350},"text":"dns: Set: {DefaultResolvers:[] Routes:{} SearchDomains:[] Hosts:0}\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684915Z","proc_id":3955953158,"proc_seq":351},"text":"dns: Resolvercfg: {Routes:{} Hosts:0 LocalDomains:[]}\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684935Z","proc_id":3955953158,"proc_seq":352},"text":"dns: OScfg: {}\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.684957Z","proc_id":3955953158,"proc_seq":353},"v":1,"text":"wgengine: Reconfig done\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.685035Z","proc_id":3955953158,"proc_seq":354},"text":"health(warnable=no-derp-connection): ok\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.685095Z","proc_id":3955953158,"proc_seq":355},"text":"health(warnable=no-derp-connection): ok\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.687639Z","proc_id":3955953158,"proc_seq":356},"text":"resetDialPlan: did reset\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.687678Z","proc_id":3955953158,"proc_seq":357},"text":"control: client.Logout()\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.687699Z","proc_id":3955953158,"proc_seq":358},"v":1,"text":"control: direct.TryLogout()\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.687727Z","proc_id":3955953158,"proc_seq":359},"text":"control: logging out...\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.687747Z","proc_id":3955953158,"proc_seq":360},"text":"control: doLogin(regen=false, hasUrl=false)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.688132Z","proc_id":3955953158,"proc_seq":361},"text":"control: RegisterReq: onode= node=[T9vmG] fup=false nks=false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.932134Z","proc_id":3955953158,"proc_seq":362},"text":"control: RegisterReq: got response; nodeKeyExpired=false, machineAuthorized=false; authURL=true\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.932159Z","proc_id":3955953158,"proc_seq":363},"text":"control: AuthURL is https://login.tailscale.com/a/fddab332d36c\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.93218Z","proc_id":3955953158,"proc_seq":364},"v":1,"text":"control: TryLogout control response: mustRegen=false, newURL=https://login.tailscale.com/a/fddab332d36c, err=<nil>\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.932201Z","proc_id":3955953158,"proc_seq":365},"v":1,"text":"control: sendStatus: authRoutine-wantout: loggedIn=false inMapPoll=false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.996524Z","proc_id":3955953158,"proc_seq":366},"v":2,"text":"netstack: deregistered IP 100.97.87.125/32\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997088Z","proc_id":3955953158,"proc_seq":367},"v":2,"text":"netstack: deregistered IP fd7a:115c:a1e0::d532:5780/128\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997172Z","proc_id":3955953158,"proc_seq":368},"v":1,"text":"magicsock: got updated network map; 0 peers\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997197Z","proc_id":3955953158,"proc_seq":369},"v":1,"text":"magicsock: doing cleanup for discovery key d:fb6e86fe5be9482a\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997249Z","proc_id":3955953158,"proc_seq":370},"v":1,"text":"magicsock: doing cleanup for discovery key d:dee7e9e64dca05fa\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997293Z","proc_id":3955953158,"proc_seq":371},"text":"active login: \n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997313Z","proc_id":3955953158,"proc_seq":372},"text":"control: setPaused(false)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997387Z","proc_id":3955953158,"proc_seq":373},"v":1,"text":"netmap packet filter: (not ready yet)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997424Z","proc_id":3955953158,"proc_seq":374},"v":1,"text":"control: authRoutine: loggedIn=false; goal=nil paused=false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997457Z","proc_id":3955953158,"proc_seq":375},"v":1,"text":"control: mapRoutine: loggedIn=false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997479Z","proc_id":3955953158,"proc_seq":376},"v":1,"text":"[RATELIMIT] format(\"control: mapRoutine: loggedIn=%v\")\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997543Z","proc_id":3955953158,"proc_seq":377},"text":"health(warnable=no-derp-connection): ok\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997617Z","proc_id":3955953158,"proc_seq":378},"text":"Switching ipn state Stopped -> NoState (WantRunning=false, nm=false)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997682Z","proc_id":3955953158,"proc_seq":379},"v":1,"text":"magicsock: peermtu: peer MTU status is false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997706Z","proc_id":3955953158,"proc_seq":380},"v":1,"text":"wgengine: Reconfig done\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.99773Z","proc_id":3955953158,"proc_seq":381},"text":"Start\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997788Z","proc_id":3955953158,"proc_seq":382},"text":"control: client.Shutdown ...\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997848Z","proc_id":3955953158,"proc_seq":383},"text":"control: updateRoutine: exiting\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997876Z","proc_id":3955953158,"proc_seq":384},"v":1,"text":"control: mapRoutine: context done.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997939Z","proc_id":3955953158,"proc_seq":385},"text":"control: mapRoutine: exiting\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.997968Z","proc_id":3955953158,"proc_seq":386},"v":1,"text":"control: authRoutine: context done.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998021Z","proc_id":3955953158,"proc_seq":387},"text":"control: authRoutine: exiting\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998076Z","proc_id":3955953158,"proc_seq":388},"v":1,"Hostinfo":{"IPNVersion":"1.98.8-t05a918293","BackendLogID":"680f45a8d9c83a72b3c99365f99bb12b6db5df7ff407346c831607b8a19a5990","OS":"macOS","OSVersion":"12.7.6","Package":"tailscaled","Hostname":"Logans-MBP","Machine":"x86_64","GoArch":"amd64","GoArchVar":"v1","GoVersion":"go1.26.4","Userspace":true,"UserspaceRouter":true,"AppConnector":false,"StateEncrypted":false}}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998149Z","proc_id":3955953158,"proc_seq":389},"text":"profile data directory: profile not found\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998216Z","proc_id":3955953158,"proc_seq":390},"v":1,"text":"control: HostInfo: {\"IPNVersion\":\"1.98.8-t05a918293\",\"BackendLogID\":\"680f45a8d9c83a72b3c99365f99bb12b6db5df7ff407346c831607b8a19a5990\",\"OS\":\"macOS\",\"OSVersion\":\"12.7.6\",\"Package\":\"tailscaled\",\"Hostname\":\"Logans-MBP\",\"Machine\":\"x86_64\",\"GoArch\":\"amd64\",\"GoArchVar\":\"v1\",\"GoVersion\":\"go1.26.4\",\"Services\":[{\"Proto\":\"peerapi-dns-proxy\",\"Port\":1}],\"Userspace\":true,\"UserspaceRouter\":true,\"AppConnector\":false,\"StateEncrypted\":false}\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998307Z","proc_id":3955953158,"proc_seq":391},"text":"control: Client.Shutdown done.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998331Z","proc_id":3955953158,"proc_seq":392},"v":2,"text":"control: client.newEndpoints([{173.47.77.113:62540 stun} {192.168.0.12:62540 local}])\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998359Z","proc_id":3955953158,"proc_seq":393},"v":1,"text":"control: authRoutine: loggedIn=false; goal=nil paused=false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998421Z","proc_id":3955953158,"proc_seq":394},"text":"Backend: logs: be:680f45a8d9c83a72b3c99365f99bb12b6db5df7ff407346c831607b8a19a5990 fe:\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998484Z","proc_id":3955953158,"proc_seq":395},"text":"Switching ipn state NoState -> NeedsLogin (WantRunning=false, nm=false)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.9985Z","proc_id":3955953158,"proc_seq":396},"text":"blockEngineUpdates(true)\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.99856Z","proc_id":3955953158,"proc_seq":397},"v":1,"text":"magicsock: peermtu: peer MTU status is false\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998603Z","proc_id":3955953158,"proc_seq":398},"v":1,"text":"wgengine: Reconfig done\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998719Z","proc_id":3955953158,"proc_seq":399},"text":"Ignoring SetControlClientStatus from old client\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998824Z","proc_id":3955953158,"proc_seq":400},"text":"health(warnable=no-derp-connection): ok\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998911Z","proc_id":3955953158,"proc_seq":401},"text":"health(warnable=wantrunning-false): error: Tailscale is stopped.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.998978Z","proc_id":3955953158,"proc_seq":402},"text":"health(warnable=no-derp-connection): ok\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.999015Z","proc_id":3955953158,"proc_seq":403},"text":"[RATELIMIT] format(\"health(warnable=%s): ok\")\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:48.999065Z","proc_id":3955953158,"proc_seq":404},"text":"health(warnable=wantrunning-false): error: Tailscale is stopped.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.109062Z","proc_id":3955953158,"proc_seq":405},"text":"tailscaled got signal terminated; shutting down\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.109872Z","proc_id":3955953158,"proc_seq":406},"text":"control: client.Shutdown ...\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.109927Z","proc_id":3955953158,"proc_seq":407},"v":1,"text":"control: mapRoutine: context done.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.109954Z","proc_id":3955953158,"proc_seq":408},"text":"control: mapRoutine: exiting\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.109982Z","proc_id":3955953158,"proc_seq":409},"v":1,"text":"control: authRoutine: context done.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.110008Z","proc_id":3955953158,"proc_seq":410},"text":"control: authRoutine: exiting\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.110034Z","proc_id":3955953158,"proc_seq":411},"text":"control: updateRoutine: exiting\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.110089Z","proc_id":3955953158,"proc_seq":412},"text":"control: Client.Shutdown done.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.110255Z","proc_id":3955953158,"proc_seq":413},"text":"ipnext: work queue shutdown failed: execqueue shut down\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.111057Z","proc_id":3955953158,"proc_seq":414},"v":2,"text":"wg: Routine: receive incoming mkReceiveFunc - stopped\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.111351Z","proc_id":3955953158,"proc_seq":415},"v":2,"text":"wg: Routine: receive incoming mkReceiveFunc - stopped\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.1114Z","proc_id":3955953158,"proc_seq":416},"v":1,"text":"warning: fakeRouter.Close: not implemented.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.111416Z","proc_id":3955953158,"proc_seq":417},"v":2,"text":"wg: Device closing\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.111446Z","proc_id":3955953158,"proc_seq":418},"v":2,"text":"wg: Routine: receive incoming receiveDERP - stopped\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.11148Z","proc_id":3955953158,"proc_seq":419},"v":2,"text":"wg: Device closed\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.111858Z","proc_id":3955953158,"proc_seq":420},"text":"flushing log.\n"}
+{"logtail":{"client_time":"2026-09-04T05:22:49.111899Z","proc_id":3955953158,"proc_seq":421},"text":"logger closing down\n"}

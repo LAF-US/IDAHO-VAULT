@@ -1,0 +1,14 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	worktree = /Users/logan/IDAHO-VAULT
+	ignorecase = true
+	precomposeunicode = true
+	autocrlf = false
+	longpaths = true
+	symlinks = true
+	fsmonitor = false
+[lfs]
+	repositoryformatversion = 0

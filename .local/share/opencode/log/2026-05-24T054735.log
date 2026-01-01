@@ -1,0 +1,12 @@
+INFO  2026-05-24T05:47:35 +503ms service=default version=1.14.50 args=[] process_role=main run_id=2656a3c1-1f09-41dc-bb84-6be672aba978 opencode
+INFO  2026-05-24T05:47:41 +5267ms service=tui.plugin id=internal:home-footer loading internal tui plugin
+INFO  2026-05-24T05:47:41 +1ms service=tui.plugin id=internal:home-tips loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=internal:sidebar-context loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=internal:sidebar-mcp loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=internal:sidebar-lsp loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=internal:sidebar-todo loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=internal:sidebar-files loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=internal:sidebar-footer loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=internal:notifications loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=internal:plugin-manager loading internal tui plugin
+INFO  2026-05-24T05:47:41 +0ms service=tui.plugin id=which-key loading internal tui plugin

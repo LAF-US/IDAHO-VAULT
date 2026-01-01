@@ -1,0 +1,15 @@
+INFO  2026-05-26T06:45:32 +4707ms service=default version=1.14.50 args=["-s","ses_19cfd9613ffetH60DGp6iUhVyy"] process_role=main run_id=28e68e93-11eb-4614-8b29-9938d0bdf9df opencode
+INFO  2026-05-26T06:46:03 +31605ms service=tui.plugin id=internal:home-footer loading internal tui plugin
+INFO  2026-05-26T06:46:03 +129ms service=tui.plugin id=internal:home-tips loading internal tui plugin
+INFO  2026-05-26T06:46:03 +1ms service=tui.plugin id=internal:sidebar-context loading internal tui plugin
+INFO  2026-05-26T06:46:03 +0ms service=tui.plugin id=internal:sidebar-mcp loading internal tui plugin
+INFO  2026-05-26T06:46:03 +0ms service=tui.plugin id=internal:sidebar-lsp loading internal tui plugin
+INFO  2026-05-26T06:46:03 +0ms service=tui.plugin id=internal:sidebar-todo loading internal tui plugin
+INFO  2026-05-26T06:46:03 +0ms service=tui.plugin id=internal:sidebar-files loading internal tui plugin
+INFO  2026-05-26T06:46:03 +0ms service=tui.plugin id=internal:sidebar-footer loading internal tui plugin
+INFO  2026-05-26T06:46:03 +0ms service=tui.plugin id=internal:notifications loading internal tui plugin
+INFO  2026-05-26T06:46:03 +0ms service=tui.plugin id=internal:plugin-manager loading internal tui plugin
+INFO  2026-05-26T06:46:03 +0ms service=tui.plugin id=which-key loading internal tui plugin
+ERROR 2026-05-26T07:05:20 +1156968ms service=default e=setRawMode failed with errno: 5 exception
+ERROR 2026-05-26T07:05:20 +2ms service=default error=setRawMode failed with errno: 5 process error
+ERROR 2026-05-26T07:05:20 +20ms service=default e=EIO: i/o error, write exception

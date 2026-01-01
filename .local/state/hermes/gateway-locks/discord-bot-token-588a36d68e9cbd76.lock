@@ -1,0 +1,1 @@
+{"pid":10737,"kind":"hermes-gateway","argv":["/Users/logan/.hermes/hermes-agent/hermes_cli/main.py","gateway","run","--replace"],"start_time":null,"scope":"discord-bot-token","identity_hash":"588a36d68e9cbd76","metadata":{"platform":"discord"},"updated_at":"2026-05-06T21:12:59.912207+00:00"}
