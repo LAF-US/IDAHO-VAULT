@@ -1,0 +1,233 @@
+{
+  "main": {
+    "id": "0f19e1a4dbc146a8",
+    "type": "split",
+    "children": [
+      {
+        "id": "33be132a05e46ad6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "148d2abd3a9af152",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.8.9"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.8.9"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c7dd393a3e0c9d22",
+    "type": "split",
+    "children": [
+      {
+        "id": "b1b22668c5ba5fe5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b4b9645c8927955",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2c916291d2f1a912",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cc60575e51766ba4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 253.5
+  },
+  "right": {
+    "id": "a5cd05ca8c602496",
+    "type": "split",
+    "children": [
+      {
+        "id": "e614de8a94c27c29",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a01058014130fd0a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "content/Statue/William Borah.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for William Borah"
+            }
+          },
+          {
+            "id": "4c8ceafe527da266",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "content/Statue/William Borah.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from William Borah"
+            }
+          },
+          {
+            "id": "8a8dacc4e18c66a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "60271e3ecbb4a93a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "content/Statue/William Borah.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of William Borah"
+            }
+          },
+          {
+            "id": "cc745d5f0fe991a7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "zk-prefixer:Create new unique note": false,
+      "random-note:Open random note": false,
+      "audio-recorder:Start/stop recording": false,
+      "workspaces:Manage workspace layouts": false,
+      "publish:Publish changes...": false,
+      "canvas:Create new canvas": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false
+    }
+  },
+  "active": "148d2abd3a9af152",
+  "lastOpenFiles": [
+    "content/Images/borah-william-e-senator-from-idaho-1907--918e8a-1024.jpg",
+    "quartz/static/icon.png",
+    "quartz/static/og-image.png",
+    "content/Images/TIMEMagazine5May1924.jpg",
+    "content/Images/Idaho.png",
+    "content/Images/service-pnp-habshaer-id-id0000-id0020-photos-059633pr.jpg",
+    "content/Images/TIMEMagazine26January1931.jpg",
+    "content/Images/borah-william-e-senator-from-idaho-1907--cb6399-1024.jpg",
+    "content/Images/borah-william-e-senator-from-idaho-1907--863293-1024.jpg",
+    "content/Images/Frank_Church_1975.jpg",
+    "content/Images/noun-gemstone-153549.png",
+    "content/Images/documents/Argonaut April 5 1911.pdf",
+    "content/Images/documents/Argonaut April 19 1911.pdf",
+    "AGENTS.md",
+    "content/Frieze/Idaho.md",
+    "content/About.md",
+    "content/index.md",
+    "content/Facet/Church - Senate Biograhy.md",
+    "content/Facet/Borah - University of Idaho.md",
+    "content/Facet/Borah - Senate Biography.md",
+    "content/Facet/Borah - Encyclopedia Britannica.md",
+    "content/Facet/2024 Biden - Panic.md",
+    "content/Facet/1976 Church - Presidential Campaign Announcement.md",
+    "content/Facet/1975 Church - The abyss from which there is no return.md",
+    "content/Facet/1951 Marylyn Monroe - Potato Sack Dress.md",
+    "content/Facet/1940 Borah - \"Lion of Idaho\" Laid to Rest.md",
+    "content/Facet/1938 E Roosevelt - University of Idaho.md",
+    "content/Facet/1938 E Roosevelt - My Day.md",
+    "content/Facet/1938 Borah - Old Friends.md",
+    "content/Facet/1938 Borah - Monopoly Committee.md",
+    "content/Facet/1938 Borah - Committee Monopoly Inquiry.md",
+    "content/Facet/1937 FDR - Years of Dust.md",
+    "content/Facet/1937 FDR - Boise Speech.md",
+    "content/Facet/1936 Borah - Photographers.md",
+    "content/Facet/1936 Borah - Dinner.md",
+    "content/Facet/1935 FDR - New Deal Lexicon.md",
+    "content/Facet/1935 FDR - A Mule and a Plow.md",
+    "content/Facet/1913 Borah - Walking.md",
+    "content/Images/documents",
+    "content/Images/spec_uihp165.jpg.crdownload",
+    "content/Facet/1907 Borah - Arriving.md.sb-845d6288-oro0Lu",
+    "content/Facet/1907 Borah - Walking.md.sb-845d6288-2JxEfv",
+    "content/Facet/1911 - TR - Argonaut.md.sb-845d6288-HZ2oKs",
+    "content/Facet/1913 Borah - Walking.md.sb-845d6288-CGcBpl",
+    "content/Facet/1919  Borah- Refusing to give the lady a seat.md.sb-845d6288-EQ9WGX",
+    "content/Facet/1921 Borah - Congress.md.sb-845d6288-oAig6c"
+  ]
+}
