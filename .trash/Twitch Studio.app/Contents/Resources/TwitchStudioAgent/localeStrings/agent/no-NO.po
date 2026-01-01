@@ -1,0 +1,251 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-01 18:10-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: no_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Assets.cpp:18
+msgid "Alert 1"
+msgstr "Varsel 1"
+
+#. Assets.cpp:24
+msgid "Alert 2"
+msgstr "Varsel 2"
+
+#. Assets.cpp:30
+msgid "Alert 3"
+msgstr "Varsel 3"
+
+#. Assets.cpp:36
+msgid "Alert 4"
+msgstr "Varsel 4"
+
+#. Assets.cpp:42
+msgid "Alert 5"
+msgstr "Varsel 5"
+
+#. Assets.cpp:54
+msgid "Wallpaper 1"
+msgstr "Bakgrunnsbilde 1"
+
+#. Assets.cpp:61
+msgid "Wallpaper 2"
+msgstr "Bakgrunnsbilde 2"
+
+#. Assets.cpp:68
+msgid "Wallpaper 3"
+msgstr "Bakgrunnsbilde 3"
+
+#. Assets.cpp:75
+msgid "Wallpaper 4"
+msgstr "Bakgrunnsbilde 4"
+
+#. Assets.cpp:82
+msgid "Wallpaper 5"
+msgstr "Bakgrunnsbilde 5"
+
+#. Assets.cpp:89
+msgid "Wallpaper 6"
+msgstr "Bakgrunnsbilde 6"
+
+#. Assets.cpp:96
+msgid "Wallpaper 7"
+msgstr "Bakgrunnsbilde 7"
+
+#. Assets.cpp:103
+msgid "Wallpaper 8"
+msgstr "Bakgrunnsbilde 8"
+
+#. Assets.cpp:110
+msgid "Wallpaper 9"
+msgstr "Bakgrunnsbilde 9"
+
+#. Assets.cpp:117
+msgid "Wallpaper 10"
+msgstr "Bakgrunnsbilde 10"
+
+#. Assets.cpp:124
+msgid "Wallpaper 11"
+msgstr "Bakgrunnsbilde 11"
+
+#. Assets.cpp:131
+msgid "Wallpaper 12"
+msgstr "Bakgrunnsbilde 12"
+
+#. Assets.cpp:138
+msgid "Pattern 1"
+msgstr "Mønster 1"
+
+#. Assets.cpp:145
+msgid "Pattern 2"
+msgstr "Mønster 2"
+
+#. Assets.cpp:152
+msgid "Pattern 3"
+msgstr "Mønster 3"
+
+#. Assets.cpp:159
+msgid "Pattern 4"
+msgstr "Mønster 4"
+
+#. Assets.cpp:166
+msgid "Pattern 5"
+msgstr "Mønster 5"
+
+#. Assets.cpp:173
+msgid "Pattern 6"
+msgstr "Mønster 6"
+
+#. Assets.cpp:180
+msgid "Pattern 7"
+msgstr "Mønster 7"
+
+#. Assets.cpp:187
+msgid "Pattern 8"
+msgstr "Mønster 8"
+
+#. Assets.cpp:194
+msgid "Pattern 9"
+msgstr "Mønster 9"
+
+#. Assets.cpp:201
+msgid "Pattern 10"
+msgstr "Mønster 10"
+
+#. Assets.cpp:208
+msgid "Pattern 11"
+msgstr "Mønster 11"
+
+#. Assets.cpp:215
+msgid "Pattern 12"
+msgstr "Mønster 12"
+
+#. BroadcastServiceImpl.cpp:610
+msgid "Capture Layers"
+msgstr "Opptakslag"
+
+#. BroadcastServiceImpl.cpp:611
+msgid "Additional Layers"
+msgstr "Ekstra lag"
+
+#. BroadcastServiceImpl.cpp:665
+msgid "Layer"
+msgstr "Lag"
+
+#. BroadcastServiceImpl.cpp:665
+#. LayoutManager.cpp:614
+msgid " copy"
+msgstr " Kopier"
+
+#. NotificationsServiceImpl.cpp:88
+msgid ""
+"Your version of Windows 10 (1809) has known issues that affect stream "
+"quality. Please update Windows to a newer version for the best streaming "
+"experience."
+msgstr "Din versjon av Windows 10 (1809) har kjente problemer som påvirker strømmekvaliteten. Oppdater Windows til en nyere versjon for å få den beste strømmeopplevelsen."
+
+#. NotificationsServiceImpl.cpp:94
+msgid "Learn more"
+msgstr "Mer info"
+
+#. NotificationsServiceImpl.cpp:98
+msgid "OK"
+msgstr "OK"
+
+#. NotificationsServiceImpl.cpp:125
+msgid ""
+"Looks like we're having some trouble with your connection. Your stream is "
+"offline."
+msgstr "Ser ut til at vi har enkelte problemer med tilkoblingen din. Strømmingen din er frakoblet."
+
+#. NotificationsServiceImpl.cpp:128
+msgid ""
+"Looks like we're having some trouble with your connection. Attempting to "
+"reconnect..."
+msgstr "Ser ut til at vi har enkelte problemer med tilkoblingen din. Prøver å koble til på nytt ..."
+
+#. NotificationsServiceImpl.cpp:143
+msgid "Connection issues"
+msgstr "Tilkoblingsproblemer"
+
+#. NotificationsServiceImpl.cpp:173
+msgid ""
+"We ran into an issue while encoding, your stream is offline. This is a known "
+"issue that we are working hard to track down and apologize for the "
+"inconvenience! You can help us with this by submitting a bug report, and "
+"selecting \"Encoder failure\" in the dropdown menu. Thank you!"
+msgstr "Det oppstod en feil under omkodingen. Sendingen din er frakoblet. Dette er en kjent feil vi jobber med å løse og vi beklager det inntrufne. Du kan hjelpe"
+" oss ved å sende inn en feilrapport hvor du velger «Omkoderfeil» på listen over problemer. På forhånd takk!"
+
+#. NotificationsServiceImpl.cpp:178
+msgid "Encoding issues"
+msgstr "Omkoderfeil"
+
+#. PermissionsServiceImpl.cpp:24
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#. PermissionsServiceImpl.cpp:27
+msgid "Webcam"
+msgstr "Webkamera"
+
+#. PermissionsServiceImpl.cpp:30
+msgid "Screen Recording"
+msgstr "Skjermopptak"
+
+#. PermissionsServiceImpl.cpp:33
+msgid "System Audio"
+msgstr "Systemlyd"
+
+#. PermissionsServiceImpl.cpp:36
+msgid "Hotkey Capture"
+msgstr "Hurtigtastopptak"
+
+#. PermissionsServiceImpl.cpp:39
+msgid "Advanced Audio Mixer"
+msgstr "Avansert lydmikser"
+
+#. PermissionsServiceImpl.cpp:46
+msgid "Install"
+msgstr "Installer"
+
+#. PermissionsServiceImpl.cpp:49
+msgid "Installing"
+msgstr "Installere"
+
+#. PermissionsServiceImpl.cpp:52
+msgid "Installed"
+msgstr "Installert"
+
+#. PermissionsServiceImpl.cpp:55
+msgid "Uninstalling"
+msgstr "Avinstallerer"
+
+#. PermissionsServiceImpl.cpp:59
+msgid "Update"
+msgstr "Oppdatering"
+
+#. PermissionsServiceImpl.cpp:66
+msgid "Need Help?"
+msgstr "Trenger du hjelp?"
+
+#. AudioManager.cpp:161
+msgid "Default Mic"
+msgstr "Standardmikrofon"
+
+#. AudioManager.cpp:162
+msgid "Default Speakers"
+msgstr "Standardhøyttalere"

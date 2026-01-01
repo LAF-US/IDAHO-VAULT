@@ -1,0 +1,252 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-01 18:10-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Assets.cpp:18
+msgid "Alert 1"
+msgstr "Ilmoitus 1"
+
+#. Assets.cpp:24
+msgid "Alert 2"
+msgstr "Ilmoitus 2"
+
+#. Assets.cpp:30
+msgid "Alert 3"
+msgstr "Ilmoitus 3"
+
+#. Assets.cpp:36
+msgid "Alert 4"
+msgstr "Ilmoitus 4"
+
+#. Assets.cpp:42
+msgid "Alert 5"
+msgstr "Ilmoitus 5"
+
+#. Assets.cpp:54
+msgid "Wallpaper 1"
+msgstr "Taustakuva 1"
+
+#. Assets.cpp:61
+msgid "Wallpaper 2"
+msgstr "Taustakuva 2"
+
+#. Assets.cpp:68
+msgid "Wallpaper 3"
+msgstr "Taustakuva 3"
+
+#. Assets.cpp:75
+msgid "Wallpaper 4"
+msgstr "Taustakuva 4"
+
+#. Assets.cpp:82
+msgid "Wallpaper 5"
+msgstr "Taustakuva 5"
+
+#. Assets.cpp:89
+msgid "Wallpaper 6"
+msgstr "Taustakuva 6"
+
+#. Assets.cpp:96
+msgid "Wallpaper 7"
+msgstr "Taustakuva 7"
+
+#. Assets.cpp:103
+msgid "Wallpaper 8"
+msgstr "Taustakuva 8"
+
+#. Assets.cpp:110
+msgid "Wallpaper 9"
+msgstr "Taustakuva 9"
+
+#. Assets.cpp:117
+msgid "Wallpaper 10"
+msgstr "Taustakuva 10"
+
+#. Assets.cpp:124
+msgid "Wallpaper 11"
+msgstr "Taustakuva 11"
+
+#. Assets.cpp:131
+msgid "Wallpaper 12"
+msgstr "Taustakuva 12"
+
+#. Assets.cpp:138
+msgid "Pattern 1"
+msgstr "Kuvio 1"
+
+#. Assets.cpp:145
+msgid "Pattern 2"
+msgstr "Kuvio 2"
+
+#. Assets.cpp:152
+msgid "Pattern 3"
+msgstr "Kuvio 3"
+
+#. Assets.cpp:159
+msgid "Pattern 4"
+msgstr "Kuvio 4"
+
+#. Assets.cpp:166
+msgid "Pattern 5"
+msgstr "Kuvio 5"
+
+#. Assets.cpp:173
+msgid "Pattern 6"
+msgstr "Kuvio 6"
+
+#. Assets.cpp:180
+msgid "Pattern 7"
+msgstr "Kuvio 7"
+
+#. Assets.cpp:187
+msgid "Pattern 8"
+msgstr "Kuviot 8"
+
+#. Assets.cpp:194
+msgid "Pattern 9"
+msgstr "Kuvio 9"
+
+#. Assets.cpp:201
+msgid "Pattern 10"
+msgstr "Kuvio 10"
+
+#. Assets.cpp:208
+msgid "Pattern 11"
+msgstr "Kuvio 11"
+
+#. Assets.cpp:215
+msgid "Pattern 12"
+msgstr "Kuvio 12"
+
+#. BroadcastServiceImpl.cpp:610
+msgid "Capture Layers"
+msgstr "Tallenna kerrokset"
+
+#. BroadcastServiceImpl.cpp:611
+msgid "Additional Layers"
+msgstr "Lisäkerrokset"
+
+#. BroadcastServiceImpl.cpp:665
+msgid "Layer"
+msgstr "Kerros"
+
+#. BroadcastServiceImpl.cpp:665
+#. LayoutManager.cpp:614
+msgid " copy"
+msgstr " kopioi"
+
+#. NotificationsServiceImpl.cpp:88
+msgid ""
+"Your version of Windows 10 (1809) has known issues that affect stream "
+"quality. Please update Windows to a newer version for the best streaming "
+"experience."
+msgstr "Windows 10 ‑versiossasi (1809) on tunnettuja ongelmia, jotka vaikuttavat lähetyksen laatuun. Päivitä Windows-käyttöjärjestelmäsi uuteen versioon parhaan"
+" lähetyskokemuksen takaamiseksi."
+
+#. NotificationsServiceImpl.cpp:94
+msgid "Learn more"
+msgstr "Lue lisätietoa."
+
+#. NotificationsServiceImpl.cpp:98
+msgid "OK"
+msgstr "OK"
+
+#. NotificationsServiceImpl.cpp:125
+msgid ""
+"Looks like we're having some trouble with your connection. Your stream is "
+"offline."
+msgstr "Vaikuttaa siltä, että meillä on ongelmia yhteytesi kanssa. Lähetyksesi on offline-tilassa."
+
+#. NotificationsServiceImpl.cpp:128
+msgid ""
+"Looks like we're having some trouble with your connection. Attempting to "
+"reconnect..."
+msgstr "Vaikuttaa siltä, että meillä on ongelmia yhteytesi kanssa. Yritetään uudelleen..."
+
+#. NotificationsServiceImpl.cpp:143
+msgid "Connection issues"
+msgstr "Yhteysongelmia"
+
+#. NotificationsServiceImpl.cpp:173
+msgid ""
+"We ran into an issue while encoding, your stream is offline. This is a known "
+"issue that we are working hard to track down and apologize for the "
+"inconvenience! You can help us with this by submitting a bug report, and "
+"selecting \"Encoder failure\" in the dropdown menu. Thank you!"
+msgstr "Koodauksen aikana ilmeni ongelma. Lähetyksesi on offline-tilassa. Tämä on tunnettu ongelma, jota jäljitämme parhaillaan. Pahoittelemme siitä aiheutuvaa"
+" vaivaa. Voit auttaa meitä lähettämällä virheilmoituksen ja valitsemalla avattavasta valikosta vaihtoehdon \"Enkooderivirhe\". Kiitos!"
+
+#. NotificationsServiceImpl.cpp:178
+msgid "Encoding issues"
+msgstr "Enkooderiongelmat"
+
+#. PermissionsServiceImpl.cpp:24
+msgid "Microphone"
+msgstr "Mikrofoni"
+
+#. PermissionsServiceImpl.cpp:27
+msgid "Webcam"
+msgstr "Verkkokamera"
+
+#. PermissionsServiceImpl.cpp:30
+msgid "Screen Recording"
+msgstr "Näyttötallennus"
+
+#. PermissionsServiceImpl.cpp:33
+msgid "System Audio"
+msgstr "Järjestelmä-äänet"
+
+#. PermissionsServiceImpl.cpp:36
+msgid "Hotkey Capture"
+msgstr "Pikanäppäimen tallennus"
+
+#. PermissionsServiceImpl.cpp:39
+msgid "Advanced Audio Mixer"
+msgstr "Edistynyt äänimikseri"
+
+#. PermissionsServiceImpl.cpp:46
+msgid "Install"
+msgstr "Asenna"
+
+#. PermissionsServiceImpl.cpp:49
+msgid "Installing"
+msgstr "Asennetaan"
+
+#. PermissionsServiceImpl.cpp:52
+msgid "Installed"
+msgstr "Asennettu"
+
+#. PermissionsServiceImpl.cpp:55
+msgid "Uninstalling"
+msgstr "Poistetaan asennusta"
+
+#. PermissionsServiceImpl.cpp:59
+msgid "Update"
+msgstr "Päivitä"
+
+#. PermissionsServiceImpl.cpp:66
+msgid "Need Help?"
+msgstr "Tarvitsetko apua?"
+
+#. AudioManager.cpp:161
+msgid "Default Mic"
+msgstr "Oletusmikrofoni"
+
+#. AudioManager.cpp:162
+msgid "Default Speakers"
+msgstr "Oletuskaiuttimet"

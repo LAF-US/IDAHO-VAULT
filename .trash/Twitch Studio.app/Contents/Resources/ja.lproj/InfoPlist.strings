@@ -1,0 +1,5 @@
+/* */
+"NSMicrophoneUsageDescription" = "視聴者にあなたの声を聞かせましょう！";
+
+/* */
+"NSCameraUsageDescription" = "配信にウェブカメラを追加しましょう！";

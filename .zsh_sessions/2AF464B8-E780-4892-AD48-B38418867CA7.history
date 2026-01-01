@@ -1,0 +1,93 @@
+/Users/logan/Downloads/Uninstall_mac_pkg_All_Apps\ 2/AdobeCCUninstaller ; exit;
+codex
+cd ..
+ls
+cd logan
+cd IDAHO-VAULT
+chflags uchg .gemini
+chflags uchg --help
+chflags --help
+chflags -R uchg .gemini
+chflags nouchg .gemini
+chflags -R nouchg .gemini
+chflags -R uchg .gemini
+chflags -R nouchg .gemini
+sudo port selfupdate
+  export PATH="/opt/local/bin:/opt/local/sbin:$PATH"\
+  sudo port selfupdate\
+  sudo port install simdutf
+port upgrade outdated
+sudo port upgrade outdated
+cd IDAHO-VAULT
+ggshield auth login
+ggshield secret scan pre-commit
+ggshield secret scan pre-commit
+macports -h
+port --help
+port
+brew install simdutf
+codex
+ggshield --help
+ggshield ai --help
+ggshield hmsl --help
+ggshield hmsl check
+ggshield hmsl check -h
+ggshield hmsl check -t
+ggshield secret scan
+ggshield secret scan pre-commit
+ckodex
+codex
+npm safe-chain-verify\
+pnpm safe-chain-verify\
+pip safe-chain-verify\
+uv safe-chain-verify
+pip3 install safe-chain-pi-test
+pip install --upgrade pip
+cd IDAHO-VAULT
+pip install --upgrade pip
+pip3 -v
+pip3 install --upgrade pip
+codex
+codex
+codez
+codex
+cd IDAHO-VAULT
+codex
+codex
+cd IDAHO-VAULT
+chflags nouchg .claude
+cd IDAHO-VAULT
+claude remote-control
+claude update
+brew upgrade claude-code
+claude remote-control
+/login
+claude
+codex
+cd IDAHO-VAULT
+chflags nouchg !
+gh auth login
+cd IDAHO-VAULT
+.gitignore
+open .gitignore
+cd IDAHO-VAULT
+git push
+git auth login
+gh auth login
+git push
+git auth
+git -h
+git help git
+cd IDAHO-VAULT
+gh push
+gh status
+gh push
+gh auth
+gh push
+cd IDAHO-VAULT
+git
+git pull
+git push
+gh push
+gh repo
+gh --help

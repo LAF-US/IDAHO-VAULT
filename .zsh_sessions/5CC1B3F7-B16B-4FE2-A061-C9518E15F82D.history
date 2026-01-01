@@ -1,0 +1,220 @@
+ln -s /Users/logan/IDAHO-VAULT/.hermes /Users/logan/.hermes
+ln -s /Users/logan/IDAHO-VAULT/.zsh_sessions /Users/logan/.zsh_sessions
+ln -s /Users/logan/IDAHO-VAULT/.claude /Users/logan/.claude
+ln -s /Users/logan/IDAHO-VAULT/.gemini /Users/logan/.gemini
+ln -s /Users/logan/IDAHO-VAULT/. /Users/logan/.
+ln -s /Users/logan/IDAHO-VAULT/.copilot /Users/logan/.copilot
+ln -s /Users/logan/IDAHO-VAULT/.codex /Users/logan/.codex
+ln -s /Users/logan/IDAHO-VAULT/.aikido /Users/logan/.aikido
+ln -s /Users/logan/IDAHO-VAULT/.npm /Users/logan/.npm
+ln -s /Users/logan/IDAHO-VAULT/.cache /Users/logan/.cache
+ln -s /Users/logan/IDAHO-VAULT/.local /Users/logan/.local
+ln -s /Users/logan/IDAHO-VAULT/.ssh /Users/logan/.ssh
+ln -s /Users/logan/.tmp /Users/logan/IDAHO-VAULT/.tmp\
+ln -s /Users/logan/.temp /Users/logan/IDAHO-VAULT/.temp\
+ln -s /Users/logan/.state /Users/logan/IDAHO-VAULT/.state\
+ln -s /Users/logan/.config /Users/logan/IDAHO-VAULT/.config
+ln -s /Users/logan/IDAHO-VAULT/.tmp /Users/logan/.tmp \
+ln -s /Users/logan/IDAHO-VAULT/.temp /Users/logan/.temp \
+ln -s /Users/logan/IDAHO-VAULT/.state /Users/logan/.state \
+ln -s /Users/logan/IDAHO-VAULT/.config /Users/logan/.config
+del /Users/logan/Trash && ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Trash
+rm /Users/logan/Trash && ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Trash
+ln -s â€ƒ¼/Users/logan/IDAHO-VAULT/.vibeâ€ƒ½ â€ƒ¼/Users/logan/.vibeâ€ƒ½
+ln -s /Users/logan/IDAHO-VAULT/.vibe /Users/logan/.vibe
+ln -s /Users/logan/IDAHO-VAULT/.vibe /Users/logan/.vibe\
+ln -s /Users/logan/IDAHO-VAULT/.mistral /Users/logan/.mistral\
+ln -s /Users/logan/IDAHO-VAULT/node_modules /Users/logan/node_modules\
+ln -s /Users/logan/IDAHO-VAULT/.studio-projects /Users/logan/StudioProjects\
+del /Users/logan/Trash && ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Calibre Library\
+/Users/logan/IDAHO-VAULT/.calibre-library
+ln -s /Users/logan/IDAHO-VAULT/.vibe /Users/logan/.vibe\
+ln -s /Users/logan/IDAHO-VAULT/.mistral /Users/logan/.mistral\
+ln -s /Users/logan/IDAHO-VAULT/node_modules /Users/logan/node_modules\
+ln -s /Users/logan/IDAHO-VAULT/.studio-projects /Users/logan/StudioProjects\
+rm /Users/logan/Trash && ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Calibre Library\
+/Users/logan/IDAHO-VAULT/.calibre-library
+ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Trash
+ln -s /Users/logan/Trash /Users/logan/IDAHO-VAULT/.trash
+ln -s /Users/logan/Trash /Users/logan/IDAHO-VAULT/.trash
+cd IDAHO-VAULT
+claude remote-control
+claude /login
+brew update claude-code
+brew upgrade openclaw
+brew trust openclaw/tap
+brew upgrade openclaw
+cd IDAHO-VAULT
+python doctrinal_flatten.py
+python3 doctrinal_flatten.py
+codex
+claude /remote-control
+cd IDAHO-VAULT
+claude /remote-control
+cd IDAHO-VAULT
+codex
+codex
+codex
+codec
+codex
+cd IDAHO-VAULT
+codex
+codex app
+cd IDAHO-VAULT
+python3 doctrinal_flatten.py
+codex
+brew cleanup --prune=all
+brew cleanup --prune=all
+del /Users/logan/Dropbox/\
+del /Users/logan/Dropbox/ (Old)\
+del /Users/logan/Dropbox/ (Old (1))\
+ln -s /Users/logan/.dropbox /Users/logan/Dropbox
+rm /Users/logan/Dropbox/\
+rm /Users/logan/Dropbox/ (Old)\
+rm /Users/logan/Dropbox/ (Old (1))\
+ln -s /Users/logan/.dropbox /Users/logan/Dropbox
+mv --help
+mv help
+mv node_modules IDAHO-VAULT/.temp/
+ln -s IDAHO-VAULT/.temp/ node_modules
+ln -s IDAHO-VAULT/.temp/node_modules node_modules/
+ln -s IDAHO-VAULT/.temp/node_modules node_modules/
+ln -s IDAHO-VAULT/.temp/node_modules node_modules/
+ln -s IDAHO-VAULT/.temp/node_modules node_modules
+mv StudioProjects /IDAHO-VAULT/.android-studioprojects
+mkdir /IDAHO-VAULT/.android-studioprojects
+cd IDAHO-VAULT
+mkdir /.android-studioprojects
+mkdir /.android-studioprojects
+mv StudioProjects /IDAHO-VAULT/.android-studioprojects
+mv StudioProjects/ /IDAHO-VAULT/.android-studioprojects
+ln -s StudioProjects /IDAHO-VAULT/.android-studioprojects
+ln -s StudioProjects /Users/logan/IDAHO-VAULT/.android-studioproject
+Ls -n /Users/logan/IDAHO-VAULT/.dropbox /Users/logan/Dropbox
+ln -s /Users/logan/IDAHO-VAULT/.dropbox /Users/logan/Dropbox
+cd IDAHO-VAULT
+cd startup-cleanup
+cd..
+mv startup-cleanup ~/Documents
+move startup-cleanup ~/Documents
+cd /private
+ln -s IDAHO-VAULT/.claude claude-501
+ln -s IDAHO-VAULT/.claude claude-501
+cd private
+cd ..
+cd..
+cd private
+cd /private
+cd tmp
+ln -s /Users/logan/IDAHO-VAULT/.claude claude-501
+cd '/Volumes/storage/' && '/usr/local/bin/python3'  '/Volumes/storage/!.py'  && echo Exit status: $? && exit 1
+cd Volumes
+cd ..
+cd ..
+cd /Volumes
+dir
+ls
+cd storage
+python3 "
+cd /Volumes
+cd storage
+python3 run.py
+python3 run.py
+python3 run.py
+python3 doctrinal_flatten.py
+cd Documents\IDAHO-VAULT
+git -h
+git status
+cd Documents/IDAHO-VAULT
+git status
+cd IDAHO-VAULT
+git status
+git reset -h
+git reset
+cd IDAHO-VAULT
+python3 doctrinal_flatten
+python3 doctrinal_flatten.py
+cd IDAHO-VAULT
+python3 doctrinal_flatten.py
+cd IDAHO-VAULT
+start .gitignore
+.gitignore
+open .gitignore
+sudo port install 1password-cli\
+sudo port install git\
+sudo port install ffmpeg\
+sudo port install cmake\
+sudo port install coreutils\
+sudo port install yt-dlp\
+sudo port install bash\
+sudo port install openssl3\
+sudo port install openssl\
+sudo port install curl\
+sudo port install tiff\
+sudo port install webp\
+sudo port install python310\
+sudo port install python311\
+sudo port install python312\
+sudo port install python313\
+sudo port install python314\
+sudo port install gitleaks\
+sudo port install git-annex\
+sudo port install git-crypt\
+sudo port install git-sizer\
+sudo port install git-lfs\
+sudo port install git-tools\
+sudo port install git-stack\
+sudo port install git-extras\
+sudo port install git-secret\
+sudo port install git-absorb\
+sudo port install git-recall\
+sudo port install git-filter-repo\
+sudo port install git-chglog
+op signing
+op signin
+op
+op whoami
+op signin
+codex
+cd IDAHO-VAULT
+git flow init
+sudo port gitversion
+brew install git-flow-next
+brew install gitversion
+brew install gitversion
+brew install openssl@3
+sudo port openssl@3
+port selfupdate
+sudo port gitversion
+sudo port selfupdate
+sudo port upgrade outdated
+export HOMEBREW_NO_REQUIRE_TAP_TRUST=1
+tailscale
+tailscale up
+tailscale status
+tailscale set
+tailscale doctor
+/Users/logan/Downloads/aquila_extract/aquila ; exit;
+ssh root@192.168.0.14
+su root
+sudo root
+sudo ssh root@192.168.0.14
+ssh root@192.168.0.14
+su root
+cd /Users/logan/IDAHO-VAULT/scratchpad/inbound/
+sudo port gitversion
+cd /private/tmp/claude-501/-Users-logan-IDAHO-VAULT/5b93948e-edf3-4015-a8d6-73371cd51784/scratchpad/inbound
+cd private
+cd ..
+cd ..
+cd ..
+cd /private/tmp && rm -r /private/tmp/claude-501 && ln -s /Users/logan/IDAHO-VAULT/.claude /private/tmpclaude-501
+ls
+ln -s ~/IDAHO-VAULT/.claude /private/tmp/claude-501
+cd /private/tmp/claude-501/-Users-logan-IDAHO-VAULT/5b93948e-edf3-4015-a8d6-73371cd51784/scratchpad/inbound/
+CLAUDE_CODE_TMPDIR = /tmp/claude-501
+brew install tailcat
+export HOMEBREW_NO_REQUIRE_TAP_TRUST=1
+brew install tailcat
+brew install gitversion
+brew install dotnet

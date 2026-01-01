@@ -1,0 +1,4 @@
+trusted = [
+    "/Users/logan/IDAHO-VAULT",
+]
+untrusted = []

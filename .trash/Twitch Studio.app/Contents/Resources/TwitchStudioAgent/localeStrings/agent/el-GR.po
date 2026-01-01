@@ -1,0 +1,252 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-01 18:10-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Assets.cpp:18
+msgid "Alert 1"
+msgstr "Ειδοποίηση 1"
+
+#. Assets.cpp:24
+msgid "Alert 2"
+msgstr "Ειδοποίηση 2"
+
+#. Assets.cpp:30
+msgid "Alert 3"
+msgstr "Ειδοποίηση 3"
+
+#. Assets.cpp:36
+msgid "Alert 4"
+msgstr "Ειδοποίηση 4"
+
+#. Assets.cpp:42
+msgid "Alert 5"
+msgstr "Ειδοποίηση 5"
+
+#. Assets.cpp:54
+msgid "Wallpaper 1"
+msgstr "Ταπετσαρία 1"
+
+#. Assets.cpp:61
+msgid "Wallpaper 2"
+msgstr "Ταπετσαρία 2"
+
+#. Assets.cpp:68
+msgid "Wallpaper 3"
+msgstr "Ταπετσαρία 3"
+
+#. Assets.cpp:75
+msgid "Wallpaper 4"
+msgstr "Ταπετσαρία 4"
+
+#. Assets.cpp:82
+msgid "Wallpaper 5"
+msgstr "Ταπετσαρία 5"
+
+#. Assets.cpp:89
+msgid "Wallpaper 6"
+msgstr "Ταπετσαρία 6"
+
+#. Assets.cpp:96
+msgid "Wallpaper 7"
+msgstr "Ταπετσαρία 7"
+
+#. Assets.cpp:103
+msgid "Wallpaper 8"
+msgstr "Ταπετσαρία 8"
+
+#. Assets.cpp:110
+msgid "Wallpaper 9"
+msgstr "Ταπετσαρία 9"
+
+#. Assets.cpp:117
+msgid "Wallpaper 10"
+msgstr "Ταπετσαρία 10"
+
+#. Assets.cpp:124
+msgid "Wallpaper 11"
+msgstr "Ταπετσαρία 11"
+
+#. Assets.cpp:131
+msgid "Wallpaper 12"
+msgstr "Ταπετσαρία 12"
+
+#. Assets.cpp:138
+msgid "Pattern 1"
+msgstr "Μοτίβο 1"
+
+#. Assets.cpp:145
+msgid "Pattern 2"
+msgstr "Μοτίβο 2"
+
+#. Assets.cpp:152
+msgid "Pattern 3"
+msgstr "Μοτίβο 3"
+
+#. Assets.cpp:159
+msgid "Pattern 4"
+msgstr "Μοτίβο 4"
+
+#. Assets.cpp:166
+msgid "Pattern 5"
+msgstr "Μοτίβο 5"
+
+#. Assets.cpp:173
+msgid "Pattern 6"
+msgstr "Μοτίβο 6"
+
+#. Assets.cpp:180
+msgid "Pattern 7"
+msgstr "Μοτίβο 7"
+
+#. Assets.cpp:187
+msgid "Pattern 8"
+msgstr "Μοτίβο 8"
+
+#. Assets.cpp:194
+msgid "Pattern 9"
+msgstr "Μοτίβο 9"
+
+#. Assets.cpp:201
+msgid "Pattern 10"
+msgstr "Μοτίβο 10"
+
+#. Assets.cpp:208
+msgid "Pattern 11"
+msgstr "Μοτίβο 11"
+
+#. Assets.cpp:215
+msgid "Pattern 12"
+msgstr "Μοτίβο 12"
+
+#. BroadcastServiceImpl.cpp:610
+msgid "Capture Layers"
+msgstr "Καταγραφή επιπέδων"
+
+#. BroadcastServiceImpl.cpp:611
+msgid "Additional Layers"
+msgstr "Επιπλέον επίπεδα"
+
+#. BroadcastServiceImpl.cpp:665
+msgid "Layer"
+msgstr "Επίπεδο"
+
+#. BroadcastServiceImpl.cpp:665
+#. LayoutManager.cpp:614
+msgid " copy"
+msgstr " αντιγραφή"
+
+#. NotificationsServiceImpl.cpp:88
+msgid ""
+"Your version of Windows 10 (1809) has known issues that affect stream "
+"quality. Please update Windows to a newer version for the best streaming "
+"experience."
+msgstr "Η έκδοση των Windows 10 (1809) έχει γνωστά ζητήματα που επηρεάζουν την ποιότητα μετάδοσης ροής. Ενημέρωσε τα Windows με τη νεότερη έκδοση για την καλύτερη"
+" εμπειρία streaming."
+
+#. NotificationsServiceImpl.cpp:94
+msgid "Learn more"
+msgstr "Μάθε περισσότερα"
+
+#. NotificationsServiceImpl.cpp:98
+msgid "OK"
+msgstr "ΟΚ"
+
+#. NotificationsServiceImpl.cpp:125
+msgid ""
+"Looks like we're having some trouble with your connection. Your stream is "
+"offline."
+msgstr "Φαίνεται πως υπάρχει κάποιο πρόβλημα με τη σύνδεσή σου. Η μετάδοση ροής σου βρίσκεται εκτός σύνδεσης."
+
+#. NotificationsServiceImpl.cpp:128
+msgid ""
+"Looks like we're having some trouble with your connection. Attempting to "
+"reconnect..."
+msgstr "Φαίνεται πως υπάρχει κάποιο πρόβλημα με τη σύνδεσή σου. Γίνεται προσπάθεια επανασύνδεσης..."
+
+#. NotificationsServiceImpl.cpp:143
+msgid "Connection issues"
+msgstr "Προβλήματα με τη σύνδεση"
+
+#. NotificationsServiceImpl.cpp:173
+msgid ""
+"We ran into an issue while encoding, your stream is offline. This is a known "
+"issue that we are working hard to track down and apologize for the "
+"inconvenience! You can help us with this by submitting a bug report, and "
+"selecting \"Encoder failure\" in the dropdown menu. Thank you!"
+msgstr "Συναντήσαμε κάποιο πρόβλημα κατά την κωδικοποίηση. Η μετάδοσή σου είναι εκτός σύνδεσης. Πρόκειται για γνωστό πρόβλημα και προσπαθούμε να το λύσουμε. Ζητάμε"
+" συγγνώμη για την ταλαιπωρία! Μπορείς να μας βοηθήσεις, υποβάλλοντας μια αναφορά σφάλματος και επιλέγοντας «Σφάλμα κωδικοποιητή». Ευχαριστούμε πολύ!"
+
+#. NotificationsServiceImpl.cpp:178
+msgid "Encoding issues"
+msgstr "Προβλήματα κωδικοποίησης"
+
+#. PermissionsServiceImpl.cpp:24
+msgid "Microphone"
+msgstr "Μικρόφωνο"
+
+#. PermissionsServiceImpl.cpp:27
+msgid "Webcam"
+msgstr "Webcam"
+
+#. PermissionsServiceImpl.cpp:30
+msgid "Screen Recording"
+msgstr "Εγγραφή οθόνης"
+
+#. PermissionsServiceImpl.cpp:33
+msgid "System Audio"
+msgstr "Ήχος συστήματος"
+
+#. PermissionsServiceImpl.cpp:36
+msgid "Hotkey Capture"
+msgstr "Καταγραφή πλήκτρου συντόμευσης"
+
+#. PermissionsServiceImpl.cpp:39
+msgid "Advanced Audio Mixer"
+msgstr "Προηγμένος μείκτης ήχου"
+
+#. PermissionsServiceImpl.cpp:46
+msgid "Install"
+msgstr "Εγκατάσταση"
+
+#. PermissionsServiceImpl.cpp:49
+msgid "Installing"
+msgstr "Γίνεται εγκατάσταση"
+
+#. PermissionsServiceImpl.cpp:52
+msgid "Installed"
+msgstr "Εγκαταστάθηκαν"
+
+#. PermissionsServiceImpl.cpp:55
+msgid "Uninstalling"
+msgstr "Κατάργηση εγκατάστασης"
+
+#. PermissionsServiceImpl.cpp:59
+msgid "Update"
+msgstr "Ενημέρωση"
+
+#. PermissionsServiceImpl.cpp:66
+msgid "Need Help?"
+msgstr "Χρειάζεσαι βοήθεια;"
+
+#. AudioManager.cpp:161
+msgid "Default Mic"
+msgstr "Προεπιλεγμένο μικρόφωνο"
+
+#. AudioManager.cpp:162
+msgid "Default Speakers"
+msgstr "Προεπιλεγμένα ηχεία"

@@ -1,0 +1,1038 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Alertas Twitch"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "Usa os alertas de seguir, subscrição, cheer, alojamento e raids nos teus layouts para interagires de forma imediata com os teus espetadores."
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "Definições"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "Atraso do áudio em ms"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "Escolhe a duração do atraso do áudio em milissegundos"
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "Atraso do áudio"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "Tamanho"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "Desfocar"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "Cor da moldura"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "Arredondamento"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "Moldura"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "Brilho"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "Contraste"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "Brilho e contraste"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "Opções adicionais"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "Resolução personalizada da página"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "Ativar som"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "Recarregar quando visível"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "Ativar esta definição poderá reduzir a utilização de memória por parte do Twitch Studio, mas levará a que as fontes do browser recarreguem quando a cena"
+" estiver ativa"
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "Página web"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "Cola a ligação aqui"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "inserir url aqui"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "Fonte do browser"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "Incorpora uma página da web na tua cena, como a Twitch.tv!"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "O renderizador do browser foi encerrado"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "Deteção automática de cor"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "Cor a remover"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "Similaridade"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "Transparência da berma"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "Correção de cor da berma"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "Efeito green screen"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "Predefinição"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "Preto e branco"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "Preto e branco 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "Improvável"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "Desvanecido"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "Desvanecido 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "Tinta"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "LoFi"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "Pro"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "Pro 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "Brilhante"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "Vintage"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "Provável"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "Raio X"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "Personalizada"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "Seleção de filtro"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "Filtro de cor"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "Seleciona o filtro de cor a aplicar"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "Cores"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "Canto superior esquerdo"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "Canto superior direito"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "Canto inferior esquerdo"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "Canto inferior direito"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "Gradiente de cor"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "Adiciona um gradiente de cor ao teu layout caso as cores sólidas não correspondam à personalidade do teu design."
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "Cor"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "Cor sólida"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "Adiciona uma cor sólida ao teu layout para ocultar ou destacar os outros elementos do teu layout."
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "Opções avançadas"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "Tempo de ataque"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "O tempo que o compressor demora a ser aplicado na totalidade quando ativado"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "Tempo de lançamento"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "O tempo que o compressor demora a terminar a sua aplicação quando desativado"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "Compensação automática de ganho"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "Determina automaticamente a compensação de ganho a aplicar após a compressão"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "Compensação de ganho"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "Ganho aplicado após a compressão"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "Rácio"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "Rácio de compressão quando a entrada de áudio ultrapassa o limite"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "Limite"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "Quando a entrada de áudio ultrapassa este volume, o compressor é ativado"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "Compressor"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "Ficheiro de imagem"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "Escolhe uma imagem"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "Imagens"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "Imagem"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "Coloca imagens no teu layout. A maioria dos tipos de ficheiro comuns são suportados. Para .PNG e .GIF animados, usa antes uma camada multimédia."
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "Multimédia"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "Coloca ficheiros multimédia no teu layout. A maioria dos tipos de ficheiro multimédia são suportados."
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "Fonte NDI"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "Propriedades adicionais"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "Aceleração de hardware"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "Para um melhor desempenho na apresentação de algumas fontes NDI"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "Limite aberto"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "Quando a entrada de áudio ultrapassa este volume, o portão de ruído será desativado e ativará o áudio"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "Histerese"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "Até onde o volume pode descer no limite aberto antes do portão de ruído ser ativado e desativar o áudio"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "O tempo que o portão de ruído demora a desativar-se, deixando que a entrada de áudio recupere gradualmente"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "Tempo de retenção"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "O tempo durante o qual o áudio deverá manter-se ativo após o volume descer abaixo do limite"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "O tempo que o portão de ruído demora a ativar-se, deixando que o áudio desvaneça gradualmente"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "Portão de ruído"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "Baixo"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "Moderada"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "Elevado"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "Muito elevada"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "Supressor de ruído"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "Opacidade"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "Dispositivo"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "Mixdown para mono"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "Capturar cursor"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "Escolher apresentar ou não o cursor do rato"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "Ecrã completo"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "Monitor {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "Não foi possível encontrar a webcam selecionada. Certifica-te de que está ligada."
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "Webcam em uso"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "Erro desconhecido"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "Aplicação em ecrã completo"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "Microfone de origem"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "Áudio do ambiente de trabalho"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "Saída de áudio para o ambiente de trabalho"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "Escuta o áudio da placa de captura através das tuas colunas."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "Formato de captura"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "Determina automaticamente as melhores definições da webcam"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "Determina automaticamente as melhores definições da placa de captura"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "Otimização automática"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "Resolução"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "Imagens por segundo"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "Placa de Captura"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "Dispositivo desconectado"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "Nenhum"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "Debug"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "Reportar problema na webcam"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "Webcam"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "Captura uma webcam no teu layout. Certifica-te de que a câmara está ligada antes de adicionares esta camada."
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "Capturar janelas similares"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "Ativar esta opção impedirá a captura do Twitch Studio a partir de outras janelas com um nome semelhante"
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "Captura de ambiente de trabalho"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "Acesso negado"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "Dispositivo já inicializado"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "Captura de aplicação em ecrã inteiro"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "Janela"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "Captura de jogo"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "Transmissão de áudio da aplicação"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "Atualizar dispositivo"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "Entrada do áudio"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "Formato de píxeis"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "Bits por pixel"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "Certifica-te de que a tua webcam está ligada e que não está a ser utilizada por outra aplicação."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "Certifica-te de que a tua placa de captura está ligada e que não está a ser utilizada por outra aplicação."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "Opções do dispositivo"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "Desativar este dispositivo quando não estiver visível."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "Este dispositivo deixará de capturar a partir deste dispositivo quando não estiver a ser usado no layout atual."
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "Captura de janela"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "Ativar esta definição apresentará o cursor do rato na aplicação que estás a capturar"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "Compatibilidade"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "Captura de compatibilidade"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "O modo de compatibilidade poderá permitir-te capturar uma aplicação que normalmente não funcionaria. Isto poderá aumentar a utilização do CPU."
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "Altifalantes de origem"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "Microfone"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "Origem da partilha de ecrã"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "Partilha de ecrã"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "Captura qualquer aplicação, janela, monitor ou placa de captura."
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "Partilha do Ecrã Principal"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "Esta funcionalidade é semelhante à partilha de ecrã, mas pode ser partilhada com vários layouts. As alterações na partilha do teu ecrã principal serão"
+" refletidas em todos os layouts que utilizem este camada."
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "Texto"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "Inserir texto aqui"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "Tipo de letra"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "Adiciona texto personalizável ao teu layout."
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "Laço"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "Círculo"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "Desvanecer"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "Coração"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "Cata-vento"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "Relógio"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "Deslizar"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "Vórtice"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "Limpar"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "Zoom"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "Desvendar"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "Zoom cruzado"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "Transição de cor"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "Cruzado"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "Espiral"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "Barras"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "Portas"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "Sonho"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "Olho de mosca"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "Xadrez"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "Derreter"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "Transformar"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "Descolar"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "Manchas"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "Pixelizar"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "Brilho"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "Estrela"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "Quadrados"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "Grelha"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "Espremer"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "Trocar"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "Ondulação"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "Gota de água"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "Vento"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "Básico"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "Avançadas"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "Animação"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "Transição"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "Misto"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "À esquerda"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "À direita"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "Centrado"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "Subwoofer"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "Traseira esquerda"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "Traseira direita"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "Centro esquerda"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "Centro direita"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "Traseira centro"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "Lado esquerdo"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "Lado direito"

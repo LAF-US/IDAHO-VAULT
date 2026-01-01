@@ -1,0 +1,1040 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Ειδοποιήσεις Twitch"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "Χρησιμοποίησε διαδραστικές ειδοποιήσεις για νέους ακόλουθους, συνδρομές, επευφημίες, φιλοξενίες και επιδρομές στις επικαλύψεις σου, για να επικοινωνείς"
+" αμέσως με τους θεατές σου."
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "Καθυστέρηση ήχου σε ms"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "Ο χρόνος που θέλεις να καθυστερεί ο ήχος σε χιλιοστά του δευτερολέπτου"
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "Καθυστέρηση ήχου"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "Μέγεθος"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "Θάμπωμα"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "Χρώμα πλαισίου"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "Στρογγύλεμα"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "Πλαίσιο"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "Φωτεινότητα"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "Αντίθεση"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "Φωτεινότητα και Αντίθεση"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "Επιπλέον επιλογές"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "Ανάλυση προσαρμοσμένης σελίδας"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "Ενεργοποίηση ήχου"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "Επανάληψη φόρτωσης όταν είναι ορατό"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "Η ενεργοποίηση αυτής της ρύθμισης μπορεί να μειώσει τη χρήση της μνήμης του Twitch Studio, αλλά θα προκαλέσει επανάληψη φόρτωσης των πηγών του προγράμματος"
+" περιήγησης όταν η σκηνή είναι ενεργή"
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "Ιστοσελίδα"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "Επικόλληση συνδέσμου εδώ"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "Το URL πηγαίνει εδώ"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "Πηγή προέλευσης προγράμματος περιήγησης"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "Ενσωμάτωσε μια ιστοσελίδα στη σκηνή, όπως το Twitch.tv!"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "Παρουσιάστηκε σφάλμα στην απόδοση του προγράμματος περιήγησης"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "Αυτόματη ανίχνευση χρώματος"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "Χρώμα για αφαίρεση"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "Ομοιότητα"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "Διαφάνεια άκρων"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "Διόρθωση χρώματος άκρων"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "Εφέ πράσινης οθόνης"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "Προεπιλογή"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "Ασπρόμαυρο"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "Ασπρόμαυρο 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "Κρύο"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "Ξεθωριασμένο"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "Ξεθωριασμένο 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "Μελάνι"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "LoFi"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "Επαγγελματικό"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "Επαγγελματικό 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "Ζωηρό"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "Vintage"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "Ζεστό"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "Ακτίνες Χ"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "Επιλογή φίλτρου"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "Φίλτρο χρώματος"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "Επίλεξε φίλτρο χρώματος για εφαρμογή"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "Χρώματα"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "Πάνω αριστερά"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "Πάνω δεξιά"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "Κάτω αριστερά"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "Κάτω δεξιά"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "Διαβάθμιση χρώματος"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "Πρόσθεσε μια απόχρωση στη διάταξή σου, αν η μονόχρωμη σχεδίαση σού φαίνεται υπερβολικά βαρετή."
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "Χρώμα"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "Μονοχρωμία"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "Πρόσθεσε μια μονόχρωμη απόχρωση για να κρύψεις ή να ενισχύσεις τα υπόλοιπα στοιχεία της διάταξής σου."
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "Επιλογές για προχωρημένους"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "Χρόνος εκκίνησης"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "Ο χρόνος που χρειάζεται για την πλήρη εφαρμογή του συμπιεστή όταν ενεργοποιηθεί"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "Χρόνος απελευθέρωσης"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "Ο χρόνος που χρειάζεται για την παύση της εφαρμογής του συμπιεστή όταν απενεργοποιηθεί"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "Αυτόματη ενίσχυση εξόδου"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "Αυτόματος προσδιορισμός επιπέδων επαναφοράς σήματος μετά τη συμπίεση"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "Ενίσχυση εξόδου"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "Η ενίσχυση που εφαρμόζεται μετά τη συμπίεση"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "Ρύθμιση λόγου"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "Ρύθμιση λόγου συμπίεσης όταν η είσοδος υπερβαίνει το κατώτατο όριο"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "Κατώτατο όριο"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "Όταν η είσοδος ξεπερνάει αυτήν την τιμή έντασης, ο συμπιεστής ενεργοποιείται"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "Συμπιεστής"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "Αρχείο εικόνας"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "Επιλογή εικόνας"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "Εικόνες"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "Εικόνα"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "Τοποθέτησε εικόνες στη διάταξή σου. Υποστηρίζονται οι πιο συνηθισμένες μορφές αρχείων. Για αρχεία .PNG και .GIF κινούμενων εικόνων, χρησιμοποίησε μια επικάλυψη"
+" πολυμέσων και όχι αυτήν."
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "Πολυμέσα"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "Τοποθέτησε τα αρχεία πολυμέσων στη διάταξή σου. Υποστηρίζονται οι περισσότερες μορφές αρχείων."
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "Πηγή NDI"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "Πρόσθετες ιδιότητες"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "Επιτάχυνση υλικού"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "Για καλύτερη απόδοση κατά την προβολή συγκεκριμένων πηγών NDI"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "Κατώτατο όριο ενεργοποίησης"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "Όταν ο ήχος ξεπερνάει αυτήν την τιμή έντασης, η πύλη θορύβου απενεργοποιείται και ενεργοποιείται ο ήχος"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "Υστέρηση"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "Πόσο πιο κάτω από το κατώτατο όριο ενεργοποίησης μπορεί να πάει η ένταση, πριν να ενεργοποιηθεί η πύλη θορύβου και απενεργοποιήσει τον ήχο"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "Ο χρόνος που χρειάζεται η πύλη θορύβου για να απενεργοποιηθεί, επιτρέποντας την είσοδο ήχου να αυξηθεί σταδιακά"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "Χρόνος αναμονής"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "Για πόσο χρόνο θα παραμείνει ο ήχος, αφού η ένταση πέσει κάτω από το κατώτατο όριο"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "Ο χρόνος που χρειάζεται η πύλη θορύβου για να ενεργοποιηθεί, επιτρέποντας στον ήχο να εξασθενίσει"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "Πύλη θορύβου"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "Χαμηλό"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "Μεσαία"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "Υψηλή"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "Πολύ υψηλή"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "Μειωτής θορύβου"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "Αδιαφάνεια"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "Συσκευή"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "Μετατροπή σε μονοφωνικό"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "Δρομέας καταγραφής"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "Αν θα πρέπει να εμφανίζεται ο δρομέας του ποντικιού"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "Ολόκληρη την οθόνη"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "Οθόνη {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "Δεν βρέθηκε η επιλεγμένη κάμερα web. Βεβαιώσου ότι έχει συνδεθεί."
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "Βρίσκεται ήδη σε χρήση"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "Άγνωστο σφάλμα"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "Εφαρμογή πλήρους οθόνης"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "Προεπιλεγμένο μικρόφωνο"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "Ήχος υπολογιστή"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "Έξοδος σε ήχο υπολογιστή"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "Άκουσε τον ήχο από την κάρτα καταγραφής μέσω των ηχείων σου."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "Μορφή καταγραφής"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "Αυτόματος εντοπισμός βέλτιστων ρυθμίσεων κάμερας web"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "Αυτόματος εντοπισμός βέλτιστων ρυθμίσεων κάρτας καταγραφής"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "Αυτόματη βελτιστοποίηση"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "Ανάλυση"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "Καρέ ανά δευτερόλεπτο"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "Κάρτα καταγραφής"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "Μη συνδεδεμένη συσκευή"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "Καμία ρύθμιση"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "Εντοπισμός σφαλμάτων"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "Αναφορά προβλήματος Webcam"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "Webcam"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "Μπορείς να καταγράψεις οποιαδήποτε κάμερα web στη διάταξή σου. Βεβαιώσου ότι είναι συνδεδεμένη πριν να προσθέσεις αυτό το επίπεδο."
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "Καταγραφή παρόμοιων παραθύρων"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "Η ενεργοποίηση της ρύθμισης θα εμποδίζει το Twitch Studio να καταγράφει άλλα παράθυρα με παρόμοιο όνομα"
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "Καταγραφή επιφάνειας εργασίας"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "Δεν επιτρέπεται η πρόσβαση"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "Έχει προετοιμαστεί ήδη"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "Καταγραφή εφαρμογής πλήρους οθόνης"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "Παράθυρο"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "Καταγραφή παιχνιδιού"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "Ήχος stream εφαρμογής"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "Ανανέωση συσκευής"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "Είσοδος ήχου"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "Μορφή Pixel"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "Bit ανά Pixel"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "Έλεγξε ξανά ότι η κάμερα web είναι συνδεδεμένη και δεν χρησιμοποιείται ήδη από άλλη εφαρμογή."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "Έλεγξε ξανά ότι η κάρτα καταγραφής είναι συνδεδεμένη και δεν χρησιμοποιείται ήδη από άλλη εφαρμογή."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "Επιλογές συσκευής"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "Απενεργοποίησε αυτήν τη συσκευή όταν δεν είναι ορατή."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "Θα σταματήσει η καταγραφή από αυτήν τη συσκευή όταν δεν χρησιμοποιείται στην τρέχουσα διάταξη."
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "Καταγραφή παραθύρου"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "Η ενεργοποίηση αυτής της ρύθμισης θα εμφανίσει τον κέρσορα του ποντικιού στην εφαρμογή που καταγράφεις"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "Συμβατότητα"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "Συμβατότητα καταγραφής"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "Η λειτουργία συμβατότητας μπορεί να σου επιτρέψει να καταγράψεις μια εφαρμογή που κανονικά δεν λειτουργεί. Αυτό μπορεί να αυξήσει τη χρήση της CPU."
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "Προεπιλεγμένα ηχεία"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "Μικρόφωνο"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "Προέλευση κοινοποίησης οθόνης"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "Κοινή χρήση οθόνης"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "Μπορείς να καταγράψεις οποιαδήποτε εφαρμογή, παράθυρο, οθόνη ή κάρτα καταγραφής."
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "Κοινή χρήση κύριας οθόνης"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "Είναι παρόμοιο με την κοινή χρήση οθόνης, αλλά μπορεί να κοινοποιηθεί σε πολλές διατάξεις. Όποιες αλλαγές γίνονται στην κοινοποιημένη κύρια οθόνη, οι ίδιες"
+" αλλαγές θα γίνονται και σε κάθε διάταξη που χρησιμοποιεί αυτό το επίπεδο."
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "Κείμενο"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "Πλαίσιο προσθήκης κειμένου"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "Γραμματοσειρά"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "Πρόσθεσε προσαρμόσιμο κείμενο στη διάταξή σου."
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "Παπιγιόν"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "Κύκλος"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "Ξεθώριασμα"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "Καρδιά"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "Μύλος"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "Ρολόι"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "Σύρσιμο"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "Παραμόρφωση"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "Σβήσιμο"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "Ζουμ"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "Καύση"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "Διασταυρούμενο ζουμ"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "Σταδιακός χρωματισμός"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "Διασταυρούμενη αποκάλυψη"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "Σπείρα"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "Καταστροφή"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "Πύλη"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "Όνειρο"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "Κυψέλες"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "Γύρισμα πλέγματος"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "Λιώσιμο"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "Μεταμόρφωση"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "Γύρισμα σελίδας"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "Βύθιση"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "Πίξελ"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "Πουά κουρτίνα"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "Αστέρι"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "Τετράγωνα"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "Σβήσιμο με τετράγωνα"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "Συμπίεση"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "Αντικατάσταση"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "Κυματισμός"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "Σταγόνα"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "Άνεμος"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "Βασική"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "Για προχωρημένους"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "Κίνηση"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "Μετάβαση"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "Μίξη"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "Αριστερά"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "Δεξιά"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "Κέντρο"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "Υπογούφερ"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "Πίσω αριστερό"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "Πίσω δεξί"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "Αριστερό κεντρικό"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "Δεξί κεντρικό"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "Πίσω κεντρικό"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "Αριστερό πλαϊνό"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "Δεξί πλαϊνό"

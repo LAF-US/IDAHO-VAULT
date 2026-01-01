@@ -1,0 +1,115 @@
+html {
+  font-size: 62.5%;
+  text-size-adjust: 100%; }
+
+.titlebar {
+  position: relative;
+  z-index: 9999;
+  display: flex;
+  width: 100vw;
+  margin: 0;
+  height: 3rem;
+  background: #2c2541;
+  justify-content: space-between; }
+  .titlebar--minimal.titlebar--macOS {
+    background: transparent; }
+  .titlebar--macOS {
+    height: 2.2rem;
+    padding: 0 0 0 6.8rem; }
+  .titlebar--full-screen {
+    display: none; }
+  .titlebar__title {
+    font-size: 1.2rem;
+    line-height: 2.2rem;
+    color: white;
+    padding: 0 1rem 0 0.6rem;
+    margin: 0.4rem 0 0 0.4rem;
+    -webkit-app-region: drag; }
+    .titlebar--macOS .titlebar__title {
+      line-height: 2.1rem;
+      margin: 0.2rem 0 0 0.4rem; }
+    .titlebar--macOS.titlebar--minimal .titlebar__title {
+      display: none; }
+  .titlebar__section {
+    display: flex;
+    flex: 0 0 auto; }
+    .titlebar__section--middle {
+      flex: 1;
+      margin: 0.4rem 0 0 0;
+      -webkit-app-region: drag; }
+
+.light .titlebar {
+  background: #ffffff; }
+  .light .titlebar__title {
+    color: #000000; }
+
+.dark .titlebar {
+  background: #18181b; }
+  .dark .titlebar__title {
+    color: #ffffff; }
+
+.titlebar__icon {
+  cursor: default !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 4.5rem;
+  color: white; }
+  .titlebar__icon .fill {
+    fill: white; }
+  .titlebar__icon:hover {
+    background: rgba(255, 255, 255, 0.2); }
+  .titlebar__icon:active {
+    background: rgba(255, 255, 255, 0.1); }
+  .titlebar__icon--close:hover {
+    background: #fc3636; }
+  .titlebar__icon--close:active {
+    background: rgba(252, 54, 54, 0.8); }
+  .titlebar__icon--disabled:hover {
+    background: rgba(255, 255, 255, 0); }
+  .titlebar__icon--disabled:active {
+    background: rgba(255, 255, 255, 0); }
+  .titlebar__icon--small {
+    width: 2.5rem; }
+
+.light .titlebar__icon {
+  color: #000000;
+  fill: #000000; }
+  .light .titlebar__icon .fill {
+    fill: #000000; }
+  .light .titlebar__icon:hover {
+    background: rgba(0, 0, 0, 0.1); }
+  .light .titlebar__icon:active {
+    background: rgba(0, 0, 0, 0.2); }
+  .light .titlebar__icon--close:hover {
+    background: #fc3636;
+    fill: #ffffff; }
+    .light .titlebar__icon--close:hover .fill {
+      fill: #ffffff; }
+  .light .titlebar__icon--close:active {
+    background: rgba(252, 54, 54, 0.8);
+    fill: #ffffff; }
+    .light .titlebar__icon--close:active .fill {
+      fill: #ffffff; }
+  .light .titlebar__icon--disabled:hover {
+    background: rgba(0, 0, 0, 0); }
+  .light .titlebar__icon--disabled:active {
+    background: rgba(0, 0, 0, 0); }
+  .light .titlebar__icon--disabled {
+    fill: rgba(0, 0, 0, 0.5); }
+    .light .titlebar__icon--disabled .fill {
+      fill: rgba(0, 0, 0, 0.5); }
+
+.dark .titlebar__icon {
+  color: #ffffff;
+  fill: #ffffff; }
+  .dark .titlebar__icon .fill {
+    fill: #ffffff; }
+  .dark .titlebar__icon--disabled {
+    fill: rgba(255, 255, 255, 0.5); }
+    .dark .titlebar__icon--disabled .fill {
+      fill: rgba(255, 255, 255, 0.5); }
+
+
+/*# sourceMappingURL=main.css.map*/

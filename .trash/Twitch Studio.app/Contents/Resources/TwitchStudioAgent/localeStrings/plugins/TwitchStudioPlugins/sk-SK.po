@@ -1,0 +1,1037 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Twitch upozornenia"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "Použi živé upozornenia pre sledovania, fandenia, hostenia a nájazdy vo svojich rozloženiach a okamžite tak zapoj svojich divákov."
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "Nastavenia"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "Automatické oneskorenie v ms"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "Toto určuje, o koľko milisekúnd chceš mať oneskorený zvuk"
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "Oneskorenie zvuku"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "Veľkosť"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "Rozmazať"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "Farba okrajov"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "Zaokrúhlenie"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "Okraj"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "Jas"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "Kontrast"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "Jas a kontrast"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "Ďalšie možnosti"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "Vlastné rozlíšenie stránky"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "Zapnúť zvuk"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "Znova načítať, až bude viditeľná"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "Povolenie tejto možnosti môže znížiť využitie pamäte Twitch Studio, spôsobí však, že sa budú zdroje prehliadača znova načítať pri aktívnej scéne"
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "Webstránka"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "Sem vlož odkaz"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "sem pridaj url"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "Zdroj webového prehliadača"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "Vlož do scény webovú stránku, napríklad Twitch.tv!"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "Render prehliadača zlyhal"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "Automaticky rozpoznať farbu"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "Farba na odstránenie"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "Podobnosť"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "Priehľadnosť okrajov"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "Oprava farieb okrajov"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "Efekt zelenej obrazovky"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "Predvolené"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "Čiernobiely"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "Čiernobiely 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "Studené"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "Šedivý"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "Šedivý 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "Atramentový"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "LoFi"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "Profi"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "Profi 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "Výrazný"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "Staromódny"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "Teplé"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "Rentgenový"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "Vlastné"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "Výber filtra"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "Farebný filter"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "Vyber farebný filter na použitie"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "Farby"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "Hore vľavo"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "Hore vpravo"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "Dole vľavo"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "Dole vpravo"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "Farebný gradient"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "Pridaj do rozloženia farebný prechod, ak plné farby nestačia pre tvoj osobitý dizajn."
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "Farba"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "Plná farba"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "Pridaj do rozloženia plnú farbu a schovaj či zvýrazni ostatné časti rozloženia."
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "Pokročilé možnosti"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "Rezerva aktivácie (Attack time)"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "Ako dlho trvá, než sa po aktivácii kompresor plne aktivuje"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "Rezerva stlmenia (Release time)"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "Ako dlho, než po deaktivácii kompresor úplne prestane fungovať"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "Automatické make-up zosilnenie"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "Automaticky určí, koľko make-up zosilnenia pridať po kompresii"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "Make-up zosilnenie (Make-up Gain)"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "Zosilnenie aplikované po kompresii"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "Miera kompresie"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "Miera kompresie, keď je vstup nad istou hranicou"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "Hranica"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "Keď je vstup nad touto hlasitosťou, aktivuje sa kompresor"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "Kompresor (Compessor)"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "Súbor obrázku"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "Vyber obrázok"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "Obrázky"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "Obrázok"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "Umiestni do rozloženia obrázky. Podporuje väčšinu bežných typov obrázkov. Pre animované .PNG a .GIF súbory použi vrstvu médií."
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "Média"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "Umiestni do rozloženia akékoľvek súbory médií. Podporuje väčšinu typov súborov s médiami."
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "NDI zdroj"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "Dodatočné nastavenia"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "Hardvérová akcelerácia"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "Pre lepší výkon pri používaní istých NDI zdrojov"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "Hranica otvorenia (Open threshold)"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "Keď vstip prekročí túo hlasitosť, hluková brána sa deaktivuje a zapne zvuk"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "Hysteresis"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "Ako nízko pod hranicu otvorenia môže klesnúť hlasitosť, než sa aktivuje hluková brána a vypne zvuk"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "Ako dlho trvá, než sa hluková brána deaktivuje a začne púšťať vstupný zvuk"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "Čas pozdržania (Hold time)"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "Ako dlho má ostať audio zapnuté potom, čo hlasitosť klesne pod hranicu"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "Ako dlho trvá, než sa hluková brána aktivuje a prestane púšťať zvuk"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "Hluková brána (Noise gate)"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "Nízke"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "Mierne"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "Vysoká"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "Veľmi silné"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "Potláčanie hluku (Noise suppressor)"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "Nepriehľadnosť"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "Zariadenie"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "Zredukovať na mono"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "Zaznamenávať kurzor"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "Ak sa má ukazovať kurzor myši"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "Celá obrazovka"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "Monitor {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "Zvolená webkamera nebola nájdená. Uisti sa, že je zapojená."
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "Práve použité"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "Neznáma chyba"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "Aplikácia na celú obrazovku"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "Predvolený mikrofón"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "Zvuk z plochy"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "Výstup zvuku do počítača"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "Počúvaj zvuky zo snímacej karty cez svoje reproduktory."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "Formát záznamu"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "Automaticky vybrať najlepšie nastavenia webkamery"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "Automaticky vybrať najlepšie nastavenia zachytávacej karty"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "Automaticky optimalizovať"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "Rozlíšenie"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "Snímky za sekundu"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "Snímacia karta"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "Odpojený prístroj"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "Žiadne"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "Ladenie (Debug)"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "Nahlásiť problém s webkamerou"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "Webkamera"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "Zachyť na rozložení webkameru. Pred pridaním tejto vrstvy sa prosím uisti, že je kamera zapojená."
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "Zachytiť podobné okná"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "Zapnutie tohto nastavenia zabráni tomu, aby Twitch Studio zachytilo iné okná s podobným názvom"
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "Snímanie obrazovky"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "Prístup zamietnutý"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "Prístup povolený"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "Snímať aplikáciu na celej obrazovke"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "Okno"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "Snímanie hry"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "Vysielanie zvuku aplikácie"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "Obnoviť zariadenie"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "Vstup zvuku"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "Formát pixelov"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "Bity na pixel"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "Ešte raz si skontroluj, či je tvoja webkamera zapojená a nie je používaná inou aplikáciou."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "Ešte raz si skontroluj, či je tvoja zachytávacia karta zapojená a nie je používaná inou aplikáciou."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "Možnosti zariadenia"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "Deaktivovať toto zariadenie, keď nie je viditeľné."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "Toto pozastaví snímanie z tohto zariadenie, keď sa nepoužíva v aktuálnom rozložení."
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "Snímanie okna"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "Zapnutie tejto možnosti zobrazí tvoj kurzor myši v aplikácii, ktorú zachytávaš"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "Kompatibilita"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "Kompatibilné zachytenie"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "Kompatibilný režim ti môže umožniť zachytenie aplikácie, ktorá normálne nefunguje. Môže sa tým zvýšiť využitie CPU."
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "Predvolené reproduktory"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "Mikrofón"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "Zdroj zdieľania obrazovky"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "Zdieľanie obrazovky"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "Zachyť akúkoľvek aplikáciu, okno, monitor či zachytávaciu kartu."
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "Zdieľanie hlavnej obrazovky"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "Toto je podobné, ako zachytenie obrazovky, ale bude zdieľané pre viac rozložení. Zmeny pre tvoje hlavné zdieľanie obrazovky sa odrazia na každom rozložení,"
+" ktoré túto vrstvu používa."
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "Text"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "Pridaj sem nejaký text"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "Písmo"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "Pridaj do rozloženia prispôsobiteľný text."
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "Diagonály"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "Kruh"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "Zmiznutie"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "Srdce"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "Slnečné lúče"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "Radiálne"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "Posun"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "Prekrútenie"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "Zotretie"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "Priblíženie"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "Spálenie"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "Krížové priblíženie"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "Farebný prechod"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "Mriežky"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "Hypnotika"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "Doom"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "Opona"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "Zasnené"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "Mušie oko"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "Sekcie"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "Roztopenie"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "Premena"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "Otočenie strany"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "Rozmočenie"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "Rozpixelovanie"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "Polkové bodky"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "Hviezda"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "Štvorce"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "Štvorcové zotretie"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "Stlačenie do stredu"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "Prehodenie"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "Vlnky"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "Kvapka"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "Vietor"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "Základné"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "Pokročilé"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "Animácia"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "Prechod"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "Zmiešané"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "Vľavo"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "Vpravo"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "V strede"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "Subwoofer"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "Ľavý zadný"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "Pravý zadný"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "Ľavý stredný"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "Pravý stredný"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "Zadný stredný"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "Ľavá strana"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "Pravá strana"

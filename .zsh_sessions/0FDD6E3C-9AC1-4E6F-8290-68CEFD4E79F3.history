@@ -1,0 +1,46 @@
+ln -s /Users/logan/IDAHO-VAULT/.hermes /Users/logan/.hermes
+ln -s /Users/logan/IDAHO-VAULT/.zsh_sessions /Users/logan/.zsh_sessions
+ln -s /Users/logan/IDAHO-VAULT/.claude /Users/logan/.claude
+ln -s /Users/logan/IDAHO-VAULT/.gemini /Users/logan/.gemini
+ln -s /Users/logan/IDAHO-VAULT/. /Users/logan/.
+ln -s /Users/logan/IDAHO-VAULT/.copilot /Users/logan/.copilot
+ln -s /Users/logan/IDAHO-VAULT/.codex /Users/logan/.codex
+ln -s /Users/logan/IDAHO-VAULT/.aikido /Users/logan/.aikido
+ln -s /Users/logan/IDAHO-VAULT/.npm /Users/logan/.npm
+ln -s /Users/logan/IDAHO-VAULT/.cache /Users/logan/.cache
+ln -s /Users/logan/IDAHO-VAULT/.local /Users/logan/.local
+ln -s /Users/logan/IDAHO-VAULT/.ssh /Users/logan/.ssh
+ln -s /Users/logan/.tmp /Users/logan/IDAHO-VAULT/.tmp\
+ln -s /Users/logan/.temp /Users/logan/IDAHO-VAULT/.temp\
+ln -s /Users/logan/.state /Users/logan/IDAHO-VAULT/.state\
+ln -s /Users/logan/.config /Users/logan/IDAHO-VAULT/.config
+ln -s /Users/logan/IDAHO-VAULT/.tmp /Users/logan/.tmp \
+ln -s /Users/logan/IDAHO-VAULT/.temp /Users/logan/.temp \
+ln -s /Users/logan/IDAHO-VAULT/.state /Users/logan/.state \
+ln -s /Users/logan/IDAHO-VAULT/.config /Users/logan/.config
+del /Users/logan/Trash && ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Trash
+rm /Users/logan/Trash && ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Trash
+ln -s â€ƒ¼/Users/logan/IDAHO-VAULT/.vibeâ€ƒ½ â€ƒ¼/Users/logan/.vibeâ€ƒ½
+ln -s /Users/logan/IDAHO-VAULT/.vibe /Users/logan/.vibe
+ln -s /Users/logan/IDAHO-VAULT/.vibe /Users/logan/.vibe\
+ln -s /Users/logan/IDAHO-VAULT/.mistral /Users/logan/.mistral\
+ln -s /Users/logan/IDAHO-VAULT/node_modules /Users/logan/node_modules\
+ln -s /Users/logan/IDAHO-VAULT/.studio-projects /Users/logan/StudioProjects\
+del /Users/logan/Trash && ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Calibre Library\
+/Users/logan/IDAHO-VAULT/.calibre-library
+ln -s /Users/logan/IDAHO-VAULT/.vibe /Users/logan/.vibe\
+ln -s /Users/logan/IDAHO-VAULT/.mistral /Users/logan/.mistral\
+ln -s /Users/logan/IDAHO-VAULT/node_modules /Users/logan/node_modules\
+ln -s /Users/logan/IDAHO-VAULT/.studio-projects /Users/logan/StudioProjects\
+rm /Users/logan/Trash && ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Calibre Library\
+/Users/logan/IDAHO-VAULT/.calibre-library
+ln -s /Users/logan/IDAHO-VAULT/.trash /Users/logan/Trash
+ln -s /Users/logan/Trash /Users/logan/IDAHO-VAULT/.trash
+ln -s /Users/logan/Trash /Users/logan/IDAHO-VAULT/.trash
+cd IDAHO-VAULT
+claude remote-control
+claude /login
+brew update claude-code
+brew upgrade openclaw
+brew trust openclaw/tap
+brew upgrade openclaw

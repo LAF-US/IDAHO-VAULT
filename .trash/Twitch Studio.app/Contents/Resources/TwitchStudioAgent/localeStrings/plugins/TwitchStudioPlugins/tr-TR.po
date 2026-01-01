@@ -1,0 +1,1039 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Twitch Bildirimleri"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "İzleyicilerinizle anında etkileşim kurmak için ekran düzenlerinde takip, abone, cheer, paylaşım ve baskınlar için duyarlı uyarıları kullanın."
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "Ayarlar"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "Ms cinsinden Ses Gecikmesi"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "Sesin kaç milisaniye gecikmesini istiyorsunuz?"
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "Ses Gecikmesi"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "Boyut"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "Bulanıklaştırma"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "Kenarlık Rengi"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "Köşe Yuvarlatma"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "Kenarlık"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "Parlaklık"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "Kontrast"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "Parlaklık ve Kontrast"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "Ek Seçenekler"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "Özel sayfa çözünürlüğü"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "Sesi etkinleştir"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "Görünür olduğunda tekrar yükle"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "Bu ayarı etkinleştirmek Twitch Studio'nun bellek kullanımını azaltabilir fakat öte yandan sahne aktif olduğunda tarayıcı kaynaklarının tekrar yüklenmesine"
+" neden olur."
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "Web sayfası"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "Bağlantıyı buraya yapıştırın"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "url adresini buraya yazın"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "Tarayıcı Kaynağı"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "Sahnenize bir web sayfası (twitch.tv gibi) iliştirin."
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "Tarayıcı işleyicisi çöktü"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "Rengi otomatik algıla"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "Silinecek renk"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "Benzerlik"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "Kenar Yumuşaklığı"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "Kenar Rengi Düzeltme"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "Yeşil Perde Efekti"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "Varsayılan"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "Siyah Beyaz"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "Siyah Beyaz 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "Düşük"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "Soluk"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "Soluk 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "Mürekkep"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "LoFi"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "Pro"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "Pro 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "Canlı"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "Eskitme"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "Yüksek"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "X-Ray"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "Özel"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "Filtre Seçimi"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "Renk Filtresi"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "Uygulanacak renk filtresini seçin"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "Renkler"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "Sol Üst"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "Sağ Üst"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "Sol Alt"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "Sağ Alt"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "Renk Gradyanı"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "Düz renklerin kullanıldığı ekran düzeninize ilave bir karakter katmak için renk geçişleri ekleyin."
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "Renk"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "Düz Renk"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "Ekran düzeninizdeki diğer öğeleri vurgulamak veya gizlemek için düz renk kullanın."
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "Gelişmiş Ayarlar"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "Başlangıç Süresi"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "Sıkıştırıcının etkinleştirildiğinde tam olarak devreye girmesi için geçen süre"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "Salma Süresi"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "Sıkıştırıcının kapatıldığında tam olarak devreden çıkması için geçen süre"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "Otomatik düzeltme kazanımı"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "Sıkıştırma işleminden sonra ne kadar düzeltme kazanımı olacağını otomatik olarak belirler"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "Düzeltme Kazanımı"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "Sıkıştırmadan sonra uygulanan kazanım"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "Oran"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "Giriş değeri eşiğin üstünde olduğunda sıkıştırma oranı"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "Eşik"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "Giriş bu değerin üzerine çıktığında sıkıştırıcı devreye girer"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "Sıkıştırıcı"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "Resim Dosyası"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "Bir resim seç"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "Resimler"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "Resim"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "Ekran düzeninize resim yerleştirin. Yaygın kullanılan çoğu dosya türü desteklenmektedir. Animasyonlu .PNG'ler ve .GIF'ler için bunun yerine bir medya katmanı"
+" kullanın."
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "Medya"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "Ekran düzeninize istediğiniz medya dosyasını yerleştirin. Yaygın kullanılan çoğu medya dosyası türü desteklenmektedir."
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "NDI Kaynağı"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "Ek Özellikler"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "Donanım Hızlandırma"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "Belli NDI kaynaklarını gösterirken daha iyi performans için"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "Açık Eşik"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "Giriş bu değerin üzerine çıktığında gürültü geçidi devreden çıkarak sesi açar"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "Gecikme"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "Açık eşiğin ne kadar altında gürültü geçidi devreye girip çıkarak sesi kapatana kadar ses açık kalacak"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "Ses geçidinin devreden çıkarak giriş sesinin açılması için geçen zaman"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "Tutma Süresi"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "Ses seviyesi eşiğin altına düştükten sonra sesin kapanmasına kadar geçecek süre"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "Ses geçidinin devreye girerek sesi kapatması için geçer süre"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "Gürültü Geçidi"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "Düşük"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "Orta"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "Yüksek"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "Çok Yüksek"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "Gürültü Giderici"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "Matlık"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "Cihaz"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "Mono'ya Mix"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "İmleci yakala"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "Fare imleci gösterilsin mi?"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "Tüm Ekran"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "Monitör {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "Seçilen web kamerası bulunamadı. Takılı olduğundan emin olun."
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "Zaten kullanımda"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "Bilinmeyen hata"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "Tam Ekran Uygulama"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "Varsayılan Mikrofon"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "Masaüstü Sesi"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "Masaüstü Sesine Çıkış"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "Yakalama kartındaki sesi hoparlörlerinizden dinleyin."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "Yakalama Formatı"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "En iyi web kamerası ayarlarını otomatik olarak belirle"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "En iyi yakalama kartı ayarlarını otomatik olarak belirle"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "Otomatik Optimize Et"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "Çözünürlük"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "Saniye Başına Kare (FPS)"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "Capture Card"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "Bağlantısı kesilmiş cihaz"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "Yok"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "Ayıkla"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "Web Kamerası Sorunu Bildir"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "Web Kamerası"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "Ekran düzeninize yakalanan web kamerası görüntüsünü yerleştirin. Bu katmanı eklemeden önce kameranın bağlı olduğundan emin olun."
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "Benzer pencereleri yakala"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "Bu ayarı etkinleştirmek Twitch Studio'nun benzer ad taşıyan diğer pencereleri yakalamasını önler."
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "Masaüstü Yakalama"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "Erişim reddedildi"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "Zaten başlatılmış"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "Tam Ekran Uygulamayı Yakala"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "Pencere"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "Oyun Yakalama"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "Uygulama Sesi Yayını"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "Cihazı Yenile"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "Ses Girişi"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "Piksel Formatı"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "Piksel Başına Bit"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "Web kameranızın takılı olduğundan ve başka bir uygulama tarafından kullanılmadığından emin olun."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "Yakalama kartınızın takılı olduğundan ve başka bir uygulama tarafından kullanılmadığından emin olun."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "Cihaz Seçenekleri"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "Görünmediğinde bu cihazı devre dışı bırak."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "Açık konuma getirilirse, mevcut sahnede kullanılmayan aygıttan görüntü yakalama durdurulur."
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "Pencere Yakalama"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "Bu ayar etkinleştirildiğinde yakalanan uygulama penceresinde fare imleci görüntülenir."
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "Uyumluluk"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "Uyumluluk yakalama"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "Uyumluluk modu normalde çalışmayan bir uygulamayı da yakalayabilmenizi sağlayabilir. Bu yüksek işlemci kullanımına neden olabilir."
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "Varsayılan Hoparlörler"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "Ekran Paylaşım Kaynağı"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "Ekran Paylaşım"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "İstediğiniz uygulama, pencere veya yakalama kartını yakalayın."
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "Ana Ekran Paylaşım"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "Bu ekran paylaşımına benzer fakat farklı ekran düzenleri arasında paylaşılabilir. Ana ekran paylaşımınızdaki değişiklikler bu katmanı kullanan her ekran"
+" düzenine yansıtılır."
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "Metin"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "Buraya metin girin"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "Yazı Tipi"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "Ekran düzeninize özelleştirilebilir metinler ekleyin."
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "Papyon"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "Daire"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "Soluklaşma"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "Kalp"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "Fırıldak"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "Saat"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "İçe kaydırma"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "Yamulma"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "Süpürme"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "Yakınlaştır"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "Yanma"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "Yakınlaş-Uzaklaş"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "Renk evreleri"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "Yatay-dikey tarama"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "Spiral"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "Çöküş"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "Açılan kapı"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "Hayal"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "Sinek gözü"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "Dama"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "Erime"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "Dönüşüm"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "Sayfa kıvırma"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "Sıvı yayılım"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "Pixelleşme"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "Benekli perde"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "Yıldız"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "Karesel"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "Karesel süpürme"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "Sıkıştırma"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "Kutu"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "Dalgalanma"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "Su damlası"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "Rüzgar"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "Temel"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "Animasyon"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "Geçiş"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "Karışık"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "Sol"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "Sağ"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "Orta"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "Subwoofer"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "Sol arka"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "Sağ arka"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "Sol orta"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "Sağ orta"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "Orta arka"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "Sol yan"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "Sağ yan"

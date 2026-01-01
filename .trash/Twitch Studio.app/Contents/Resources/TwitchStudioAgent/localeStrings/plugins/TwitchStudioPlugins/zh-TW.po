@@ -1,0 +1,1036 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Twitch 通知"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "在版面配置中，使用互動式追隨、訂閱、Cheer、轉播及揪團通知，即時與觀眾互動。"
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "設定"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "音訊延遲 (毫秒)"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "毫秒"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "這是您想要延遲音訊的毫秒秒數。"
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "音訊延遲"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "大小"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "模糊"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "邊框色彩"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "像素"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "圓角"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "邊框"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "亮度"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "對比"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "亮度與對比"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "其他選項"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "自訂頁面解析度"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "開啟音效"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "顯示頁面時重新載入"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "啟用這項設定可能可以降低 Twitch Studio 的記憶體使用量，但會在使用場景時重新載入瀏覽器來源"
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "網頁"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "把連結貼在這裡"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "在此輸入 URL"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "瀏覽器來源"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "在您的場景中嵌入網頁，例如 Twitch.tv！"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "瀏覽器轉譯器當機"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "自動偵測色彩"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "移除色彩"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "相似度"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "邊緣透明度"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "邊緣色彩校正"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "綠幕效果"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "預設"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "黑白"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "黑白 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "冷"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "褪色"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "褪色 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "水墨"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "低保真度"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "專業"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "專業 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "鮮明"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "復古"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "溫"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "X 光"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "自訂"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "濾鏡選擇"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "色彩濾鏡"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "選擇要套用的色彩濾鏡"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "色彩"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "左上"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "右上"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "左下"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "右下"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "色彩漸層"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "如果單色設計無法展現您的個性，也可以新增色彩漸層。"
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "色彩"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "單色"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "在版面配置上新增單色，隱藏或強化其他版面配置元素。"
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "進階選項"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "起音時間"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "壓縮器啟動到發揮功能所需的時間"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "釋音時間"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "壓縮器停用到功能失效所需的時間"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "自動音量補償"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "壓縮後自動判斷需要補償的音量"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "音量補償"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "分貝"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "壓縮後補償的音量"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "比例"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "輸入音量超過閾值時的壓縮比例"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "閾值"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "輸入音量一旦超過這個數值，壓縮器就會啟動"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "壓縮器"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "圖片檔案"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "選擇圖片"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "圖片"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "影像"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "在版面配置中放置圖片。系統支援一般常見的圖片檔案類型。動態 .PNG 及 .GIF 圖檔請改用媒體圖層。"
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "媒體"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "在版面配置中放置媒體檔案。系統支援多數常見的媒體檔案類型。"
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "NDI 來源"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "其他屬性"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "硬體加速"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "提升特定 NDI 來源的顯示效能"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "開放閾值"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "輸入音量一旦超過這個數值，雜訊過濾就會停用並開啟音效"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "遲滯"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "音量要低於開放閾值多少，雜訊過濾才會啟動並關閉音效"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "雜訊過濾停用、輸入音訊淡入所需的時間。"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "延續時間"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "音訊音量低於閾值後，音訊持續播放的時間"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "雜訊過濾啟動、輸入音訊淡出所需的時間。"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "雜訊過濾"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "低"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "適中"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "高"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "很高"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "噪音抑制"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "不透明"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "裝置"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "混音至單聲道"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "擷取游標"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "是否顯示滑鼠游標"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "整個螢幕"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "顯示器 {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "找不到選取的網路攝影機。請確認裝置已連接。"
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "已使用"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "未知錯誤"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "全螢幕模式的應用程式"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "預設麥克風"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "桌面音訊"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "輸出至桌面音訊"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "透過喇叭聆聽擷取卡的音訊。"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "擷取格式"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "自動決定最佳網路攝影機設定"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "自動決定最佳影像擷取卡設定"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "自動最佳化"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "解析度"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "每秒影格數"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "影像擷取卡"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "已中斷連線的設備"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "無"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "排除錯誤"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "回報網路攝影機問題"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "網路攝影機"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "在版面配置中擷取網路攝影機。新增圖層前，請確認已連接網路攝影機。"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "擷取類似視窗"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "啟用這項設定可避免 Twitch Studio 擷取類似名稱的其他視窗"
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "桌面擷取"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "存取遭拒"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "已完成初始化"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "擷取全螢幕模式的應用程式"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "視窗"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "遊戲擷取"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "應用程式音訊串流"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "重新整理裝置"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "音訊輸入"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "像素格式"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "每像素位元數"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "再次確認您的網路攝影機已連接，且無其他應用程式正在使用。"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "再次確認您的影像擷取卡已連接，且無其他應用程式正在使用。"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "裝置選項"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "看不見時停用這部裝置。"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "目前的版面配置若未使用裝置畫面，就會停止擷取裝置畫面。"
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "視窗擷取"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "啟用這項設定可在您擷取的應用程式中顯示您的滑鼠游標"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "相容性"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "相容性擷取"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "相容性模式能讓您擷取一般無法擷取的 App。可能會增加 CPU 的使用量。"
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "預設喇叭"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "麥克風"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "畫面分享來源"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "畫面分享"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "擷取應用程式、視窗、顯示器或影像擷取卡。"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "主畫面分享"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "這和畫面分享很類似，不過可以在多個版面配置之間分享。主畫面分享的變更，也會影響到使用這個圖層的各個版面配置。"
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "文字"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "在此輸入文字"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "字型"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "在版面配置新增可自訂文字。"
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "蝴蝶結"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "圓圈"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "淡出"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "愛心"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "風車"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "逆時針"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "推入"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "翻頁變形"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "擦去"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "放大"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "暖色漸變"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "變焦縮放"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "色彩強化"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "隨機十字"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "漩渦變形"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "直條"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "開門"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "波浪"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "模糊方塊"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "分割旋轉"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "隨機線條"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "扭曲變形"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "翻頁"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "隨機擴散"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "馬賽克"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "圓點"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "星星"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "方塊"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "震動方塊"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "壓縮"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "圖庫切換"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "水波"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "漣漪"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "風吹"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "基本"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "進階"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "動畫"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "轉換"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "混合"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "靠左"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "靠右"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "置中"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "重低音喇叭"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "左後方"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "右後方"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "左側中央"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "右側中央"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "後側中央"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "左側"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "右側"

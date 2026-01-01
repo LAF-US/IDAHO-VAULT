@@ -1,0 +1,252 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-01 18:10-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Assets.cpp:18
+msgid "Alert 1"
+msgstr "Alerta 1"
+
+#. Assets.cpp:24
+msgid "Alert 2"
+msgstr "Alerta 2"
+
+#. Assets.cpp:30
+msgid "Alert 3"
+msgstr "Alerta 3"
+
+#. Assets.cpp:36
+msgid "Alert 4"
+msgstr "Alerta 4"
+
+#. Assets.cpp:42
+msgid "Alert 5"
+msgstr "Alerta 5"
+
+#. Assets.cpp:54
+msgid "Wallpaper 1"
+msgstr "Imagine de fundal 1"
+
+#. Assets.cpp:61
+msgid "Wallpaper 2"
+msgstr "Imagine de fundal 2"
+
+#. Assets.cpp:68
+msgid "Wallpaper 3"
+msgstr "Imagine de fundal 3"
+
+#. Assets.cpp:75
+msgid "Wallpaper 4"
+msgstr "Imagine de fundal 4"
+
+#. Assets.cpp:82
+msgid "Wallpaper 5"
+msgstr "Imagine de fundal 5"
+
+#. Assets.cpp:89
+msgid "Wallpaper 6"
+msgstr "Imagine de fundal 6"
+
+#. Assets.cpp:96
+msgid "Wallpaper 7"
+msgstr "Imagine de fundal 7"
+
+#. Assets.cpp:103
+msgid "Wallpaper 8"
+msgstr "Imagine de fundal 8"
+
+#. Assets.cpp:110
+msgid "Wallpaper 9"
+msgstr "Imagine de fundal 9"
+
+#. Assets.cpp:117
+msgid "Wallpaper 10"
+msgstr "Imagine de fundal 10"
+
+#. Assets.cpp:124
+msgid "Wallpaper 11"
+msgstr "Imagine de fundal 11"
+
+#. Assets.cpp:131
+msgid "Wallpaper 12"
+msgstr "Imagine de fundal 12"
+
+#. Assets.cpp:138
+msgid "Pattern 1"
+msgstr "Model 1"
+
+#. Assets.cpp:145
+msgid "Pattern 2"
+msgstr "Model 2"
+
+#. Assets.cpp:152
+msgid "Pattern 3"
+msgstr "Model 3"
+
+#. Assets.cpp:159
+msgid "Pattern 4"
+msgstr "Model 4"
+
+#. Assets.cpp:166
+msgid "Pattern 5"
+msgstr "Model 5"
+
+#. Assets.cpp:173
+msgid "Pattern 6"
+msgstr "Model 6"
+
+#. Assets.cpp:180
+msgid "Pattern 7"
+msgstr "Model 7"
+
+#. Assets.cpp:187
+msgid "Pattern 8"
+msgstr "Model 8"
+
+#. Assets.cpp:194
+msgid "Pattern 9"
+msgstr "Model 9"
+
+#. Assets.cpp:201
+msgid "Pattern 10"
+msgstr "Model 10"
+
+#. Assets.cpp:208
+msgid "Pattern 11"
+msgstr "Model 11"
+
+#. Assets.cpp:215
+msgid "Pattern 12"
+msgstr "Model 12"
+
+#. BroadcastServiceImpl.cpp:610
+msgid "Capture Layers"
+msgstr "Straturi de captură"
+
+#. BroadcastServiceImpl.cpp:611
+msgid "Additional Layers"
+msgstr "Straturi suplimentare"
+
+#. BroadcastServiceImpl.cpp:665
+msgid "Layer"
+msgstr "Strat"
+
+#. BroadcastServiceImpl.cpp:665
+#. LayoutManager.cpp:614
+msgid " copy"
+msgstr " copiere"
+
+#. NotificationsServiceImpl.cpp:88
+msgid ""
+"Your version of Windows 10 (1809) has known issues that affect stream "
+"quality. Please update Windows to a newer version for the best streaming "
+"experience."
+msgstr "Versiunea de Windows 10 (1809) pe care o folosești are probleme cunoscute care afectează calitatea redării în flux. Pentru a beneficia de cea mai bună"
+" experiență de streaming, actualizează Windows la o versiune mai nouă."
+
+#. NotificationsServiceImpl.cpp:94
+msgid "Learn more"
+msgstr "Află mai multe"
+
+#. NotificationsServiceImpl.cpp:98
+msgid "OK"
+msgstr "OK"
+
+#. NotificationsServiceImpl.cpp:125
+msgid ""
+"Looks like we're having some trouble with your connection. Your stream is "
+"offline."
+msgstr "Se pare că întâmpinăm probleme cu conexiunea ta. Redarea ta în flux este offline."
+
+#. NotificationsServiceImpl.cpp:128
+msgid ""
+"Looks like we're having some trouble with your connection. Attempting to "
+"reconnect..."
+msgstr "Se pare că întâmpinăm probleme cu conexiunea ta. Se încearcă reconectarea..."
+
+#. NotificationsServiceImpl.cpp:143
+msgid "Connection issues"
+msgstr "Probleme de conexiune"
+
+#. NotificationsServiceImpl.cpp:173
+msgid ""
+"We ran into an issue while encoding, your stream is offline. This is a known "
+"issue that we are working hard to track down and apologize for the "
+"inconvenience! You can help us with this by submitting a bug report, and "
+"selecting \"Encoder failure\" in the dropdown menu. Thank you!"
+msgstr "Am întâmpinat o problemă în timp ce codificam; redarea în flux este offline. Este o problemă cunoscută pe care încercăm să o localizăm. Ne cerem scuze"
+" pentru neplăceri! Ne poți ajuta în această privință prin trimiterea unui raport de eroare, selectând „Eroare codificare\" din meniul derulant. Îți mulțumim!"
+
+#. NotificationsServiceImpl.cpp:178
+msgid "Encoding issues"
+msgstr "Probleme de codificare"
+
+#. PermissionsServiceImpl.cpp:24
+msgid "Microphone"
+msgstr "Microfon"
+
+#. PermissionsServiceImpl.cpp:27
+msgid "Webcam"
+msgstr "Cameră web"
+
+#. PermissionsServiceImpl.cpp:30
+msgid "Screen Recording"
+msgstr "Înregistrare ecran"
+
+#. PermissionsServiceImpl.cpp:33
+msgid "System Audio"
+msgstr "Sistem audio"
+
+#. PermissionsServiceImpl.cpp:36
+msgid "Hotkey Capture"
+msgstr "Captură prin taste rapide"
+
+#. PermissionsServiceImpl.cpp:39
+msgid "Advanced Audio Mixer"
+msgstr "Advanced Audio Mixer"
+
+#. PermissionsServiceImpl.cpp:46
+msgid "Install"
+msgstr "Instalare"
+
+#. PermissionsServiceImpl.cpp:49
+msgid "Installing"
+msgstr "Instalare"
+
+#. PermissionsServiceImpl.cpp:52
+msgid "Installed"
+msgstr "Instalat"
+
+#. PermissionsServiceImpl.cpp:55
+msgid "Uninstalling"
+msgstr "Dezinstalare"
+
+#. PermissionsServiceImpl.cpp:59
+msgid "Update"
+msgstr "Actualizare"
+
+#. PermissionsServiceImpl.cpp:66
+msgid "Need Help?"
+msgstr "Ai nevoie de ajutor?"
+
+#. AudioManager.cpp:161
+msgid "Default Mic"
+msgstr "Microfon implicit"
+
+#. AudioManager.cpp:162
+msgid "Default Speakers"
+msgstr "Difuzoare implicite"

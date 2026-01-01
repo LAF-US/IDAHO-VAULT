@@ -1,0 +1,1037 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Twitch-hälytykset"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "Voit aktivoida katsojia hetkessä käyttämällä asetteluissa reagoivia seuranta-, tilaus-, hurraus-, jako- ja raidihälytyksiä."
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "Asetukset"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "Äänen viive (ms)"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "Millisekunneissa ilmoitettu aika, jonka haluat viivyttää ääntä."
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "Äänen viive"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "Koko"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "Sumennus"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "Reunan väri"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "Pyöreys"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "Reunus"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "Kirkkaus"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "Kontrasti"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "Kirkkaus ja kontrasti"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "Lisäasetukset"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "Oma sivutarkkuus"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "Ota ääni käyttöön"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "Lataa uudelleen kun näkyvissä"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "Tämän asetuksen käyttäminen voi vähentää Twitch Studion muistinkäyttöä, mutta aiheuttaa selainlähteiden uuden lataamisen, kun näkymä tulee aktiiviseksi."
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "Verkkosivu"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "Kopioi linkki tähän"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "URL-osoite tulee tähän"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "Selainlähde"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "Upota näkymääsi verkkosivu, kuten Twitch.tv!"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "Selaimen sivunlataaja kaatui"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "Värin automaattinen tunnistus"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "Poistettava väri"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "Samankaltaisuus"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "Reunan läpinäkyvyys"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "Reunan värikorjaus"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "Vihreä tausta ‑tehoste"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "Oletus"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "Mustavalkoinen"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "Mustavalkoinen 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "Kylmä"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "Haalistunut"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "Haalistunut 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "Muste"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "Lo-fi"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "Pro"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "Pro 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "Voimakas"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "Vintage"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "Lämmin"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "Röntgen"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "Mukautettu"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "Suodattimen valinta"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "Värisuodatin"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "Valitse käytettävä värisuodatin"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "Värit"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "Ylävasen"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "Yläoikea"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "Alavasen"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "Alaoikea"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "Liukuväri"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "Lisää asetteluusi liukuväri, kun kaipaat enemmän persoonallisuutta, johon yksittäiset värit eivät riitä."
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "Väri"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "Yhtenäinen väri"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "Lisää asetteluusi yksittäinen väri, jolla voi piilottaa tai korostaa muita asettelun elementtejä."
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "Lisäasetukset"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "Nousuaika"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "Aktivoitu kompressori saavuttaa täyden vaikutuksensa vasta tämän ajan kuluttua."
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "Vapautusaika"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "Sammutetun kompressorin vaikutus lakkaa täysin vasta tämän ajan kuluttua."
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "Automaattinen täydennysvahvistus"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "Määrittää automaattisesti, paljonko täydennysvahvistusta käytetään kompressoinnin jälkeen."
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "Täydennysvahvistus"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "Kompression jälkeen käytetty vahvistus."
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "Suhde"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "Kompressiosuhde, kun tulo ylittää kynnysarvon."
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "Kynnysarvo"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "Kun tulo ylittää tämän voimakkuuden, kompressori käynnistyy."
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "Kompressori"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "Kuvatiedosto"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "Valitse kuva"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "Kuvat"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "Kuva"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "Aseta asetteluusi kuvia. Toiminto tukee yleisimpiä kuvatiedostotyyppejä. Käytä animoituja .PNG- ja .GIF-tiedostoja varten mediakerrosta tämän sijaan."
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "Media"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "Aseta asetteluusi mediatiedostoja. Toiminto tukee yleisimpiä mediatiedostotyyppejä."
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "NDI-lähde"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "Lisäominaisuudet"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "Laitteistokiihdytys"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "Parantaa suorituskykyä näytettäessä tiettyjä NDI-lähteitä."
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "Avaamisen kynnysarvo"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "Kun tulo ylittää tämän voimakkuuden, meluportti sammuu ja kytkee äänen."
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "Hystereesi"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "Miten kauas avoimen kynnysarvon alapuolelle voimakkuus voi laskea, ennen kuin meluportti käynnistyy ja katkaisee äänen."
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "Miten kauan meluportin sammuminen kestää, jolloin tuloääni voimistuu."
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "Pitoaika"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "Miten kauan äänen tulee pysyä päällä, kun voimakkuus on pudonnut kynnysarvon alapuolelle."
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "Miten kauan meluportin käynnistyminen kestää, jolloin tuloääni hiljenee."
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "Meluportti"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "Pieni"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "Kohtalainen"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "Korkea"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "Hyvin korkea"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "Melunvaimennin"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "Läpinäkyvyys"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "Laite"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "Miksaa monoksi"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "Kaappaa osoitin"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "Näytetäänkö hiiren osoitin"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "Koko näyttö"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "Monitori {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "Valittua verkkokameraa ei löydy. Varmista, että olet kytkenyt kameran."
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "Laite on jo käytössä"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "Tuntematon virhe"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "Koko näytön tilassa oleva sovellus"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "Oletusmikrofoni"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "Työpöydän ääni"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "Ulostulo työpöydän äänentoistosta"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "Kuuntele kaappauskortilta tulevaa ääntä kaiuttimiesi kautta."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "Kaappausformaatti"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "Määritä parhaat verkkokameran asetukset automaattisesti."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "Määritä parhaat videonkaappauskortin asetukset automaattisesti."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "Automaattinen optimointi"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "Resoluutio"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "Kuvaa sekunnissa"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "Videonkaappauskortti"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "Laitteen yhteys katkaistu"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "Ei mitään"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "Vianmääritys"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "Ilmoita verkkokameraongelmasta"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "Verkkokamera"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "Lisää asetteluusi verkkokameran kuva. Varmista, että se on kytketty, ennen kuin lisäät tämän kerroksen."
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "Samankaltaisten ikkunoiden kaappaus"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "Tämä asetus estää Twitch Studiota sieppaamasta muita ikkunoita, joilla on samankaltainen nimi."
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "Työpöydän tallennus"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "Käyttö estetty"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "Laite on jo alustettu"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "Tallenna koko näytön tilassa oleva sovellus"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "Ikkuna"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "Pelitallennus"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "Sovellusäänilähetys"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "Päivitä laite"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "Äänitulo"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "Pikseliformaatti"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "Bittiä pikseliä kohti"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "Tarkista, että verkkokamera on kytketty ja että toinen sovellus ei jo käytä sitä."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "Tarkista, että videonkaappauskortti on kytketty ja että toinen sovellus ei jo käytä sitä."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "Laiteasetukset"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "Kytke laite pois käytöstä, kun se ei ole näkyvissä."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "Jos asetus on käytössä, laite lopettaa tallennuksen, kun sitä ei käytetä aktiivisessa asettelussa."
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "Ikkunan tallennus"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "Tämä asetus näyttää hiiresi osoittimen sovelluksessa, jota sieppaat"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "Yhteensopivuus"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "Yhteensopiva tallennus"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "Yhteensopivuustilassa saatat pystyä tallentamaan sovellusta, joka ei normaalisti toimi. Tämä saattaa kuormittaa suoritinta."
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "Oletuskaiuttimet"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "Mikrofoni"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "Näytön jakolähde"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "Näytön jako"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "Tallenna mikä tahansa sovellus, ikkuna, näyttö tai tallennuskortti."
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "Päänäytön jako"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "Tämä toimii samaan tapaan kuin näytön jakaminen, mutta sisältöä voi käyttää useissa asetteluissa. Päänäytön jakomuutokset heijastuvat jokaiseen asetteluun,"
+" jossa käytetään tätä kerrosta."
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "Teksti"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "Kirjoita tähän jotakin tekstiä."
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "Kirjasin"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "Lisää asetteluusi muokattavaa tekstiä."
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "Rusetti"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "Ympyrä"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "Häivytys"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "Sydän"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "Väkkärä"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "Viisari"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "Kuvaliuku"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "Vääristys"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "Pyyhkäisy"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "Zoomaus"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "Poltto"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "Epätarkennus"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "Väriliu'utus"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "Ristiviivat"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "Syrjäytys"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "Luhistus"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "Oviaukko"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "Unimainen"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "Kärpäsen silmä"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "Ruutukääntö"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "Sulatus"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "Muunnos"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "Sivun kääntö"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "Perlin"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "Pikselöinti"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "Täpläverho"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "Tähti"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "Neliöt"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "Neliöpyyhkäisy"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "Puristus"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "Vaihto"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "Väreily"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "Loiskahdus"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "Tuuli"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "Perus"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "Lisäasetukset"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "Animaatio"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "Siirtymä"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "Yhdistetty"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "Vasemmalla"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "Oikealla"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "Keskellä"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "Subwoofer"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "Takavasen"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "Takaoikea"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "Vasen keski"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "Oikea keski"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "Takakeski"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "Vasen sivu"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "Oikea sivu"

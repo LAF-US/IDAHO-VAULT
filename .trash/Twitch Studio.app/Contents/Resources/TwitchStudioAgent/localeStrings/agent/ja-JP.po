@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-01 18:10-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Assets.cpp:18
+msgid "Alert 1"
+msgstr "アラート1"
+
+#. Assets.cpp:24
+msgid "Alert 2"
+msgstr "アラート2"
+
+#. Assets.cpp:30
+msgid "Alert 3"
+msgstr "アラート3"
+
+#. Assets.cpp:36
+msgid "Alert 4"
+msgstr "アラート4"
+
+#. Assets.cpp:42
+msgid "Alert 5"
+msgstr "アラート5"
+
+#. Assets.cpp:54
+msgid "Wallpaper 1"
+msgstr "壁紙1"
+
+#. Assets.cpp:61
+msgid "Wallpaper 2"
+msgstr "壁紙2"
+
+#. Assets.cpp:68
+msgid "Wallpaper 3"
+msgstr "壁紙3"
+
+#. Assets.cpp:75
+msgid "Wallpaper 4"
+msgstr "壁紙4"
+
+#. Assets.cpp:82
+msgid "Wallpaper 5"
+msgstr "壁紙5"
+
+#. Assets.cpp:89
+msgid "Wallpaper 6"
+msgstr "壁紙6"
+
+#. Assets.cpp:96
+msgid "Wallpaper 7"
+msgstr "壁紙7"
+
+#. Assets.cpp:103
+msgid "Wallpaper 8"
+msgstr "壁紙8"
+
+#. Assets.cpp:110
+msgid "Wallpaper 9"
+msgstr "壁紙9"
+
+#. Assets.cpp:117
+msgid "Wallpaper 10"
+msgstr "壁紙10"
+
+#. Assets.cpp:124
+msgid "Wallpaper 11"
+msgstr "壁紙11"
+
+#. Assets.cpp:131
+msgid "Wallpaper 12"
+msgstr "壁紙12"
+
+#. Assets.cpp:138
+msgid "Pattern 1"
+msgstr "パターン1"
+
+#. Assets.cpp:145
+msgid "Pattern 2"
+msgstr "パターン2"
+
+#. Assets.cpp:152
+msgid "Pattern 3"
+msgstr "パターン3"
+
+#. Assets.cpp:159
+msgid "Pattern 4"
+msgstr "パターン4"
+
+#. Assets.cpp:166
+msgid "Pattern 5"
+msgstr "パターン5"
+
+#. Assets.cpp:173
+msgid "Pattern 6"
+msgstr "パターン6"
+
+#. Assets.cpp:180
+msgid "Pattern 7"
+msgstr "パターン7"
+
+#. Assets.cpp:187
+msgid "Pattern 8"
+msgstr "パターン8"
+
+#. Assets.cpp:194
+msgid "Pattern 9"
+msgstr "パターン9"
+
+#. Assets.cpp:201
+msgid "Pattern 10"
+msgstr "パターン10"
+
+#. Assets.cpp:208
+msgid "Pattern 11"
+msgstr "パターン11"
+
+#. Assets.cpp:215
+msgid "Pattern 12"
+msgstr "パターン12"
+
+#. BroadcastServiceImpl.cpp:610
+msgid "Capture Layers"
+msgstr "キャプチャーレイヤー"
+
+#. BroadcastServiceImpl.cpp:611
+msgid "Additional Layers"
+msgstr "追加のレイヤー"
+
+#. BroadcastServiceImpl.cpp:665
+msgid "Layer"
+msgstr "レイヤー"
+
+#. BroadcastServiceImpl.cpp:665
+#. LayoutManager.cpp:614
+msgid " copy"
+msgstr " コピー"
+
+#. NotificationsServiceImpl.cpp:88
+msgid ""
+"Your version of Windows 10 (1809) has known issues that affect stream "
+"quality. Please update Windows to a newer version for the best streaming "
+"experience."
+msgstr "お使いのバージョンのWindows 10 (1809)には配信のクオリティに影響する既知の問題があります。最高の配信体験を得るために、新しいバージョンのWindowsに更新してください。"
+
+#. NotificationsServiceImpl.cpp:94
+msgid "Learn more"
+msgstr "さらに詳しく"
+
+#. NotificationsServiceImpl.cpp:98
+msgid "OK"
+msgstr "OK"
+
+#. NotificationsServiceImpl.cpp:125
+msgid ""
+"Looks like we're having some trouble with your connection. Your stream is "
+"offline."
+msgstr "接続に問題があるようです。あなたの配信はオフラインです。"
+
+#. NotificationsServiceImpl.cpp:128
+msgid ""
+"Looks like we're having some trouble with your connection. Attempting to "
+"reconnect..."
+msgstr "接続に問題があるようです。再接続中…"
+
+#. NotificationsServiceImpl.cpp:143
+msgid "Connection issues"
+msgstr "接続の問題"
+
+#. NotificationsServiceImpl.cpp:173
+msgid ""
+"We ran into an issue while encoding, your stream is offline. This is a known "
+"issue that we are working hard to track down and apologize for the "
+"inconvenience! You can help us with this by submitting a bug report, and "
+"selecting \"Encoder failure\" in the dropdown menu. Thank you!"
+msgstr "エンコード中に問題が発生しました。配信はオフラインとなっています。これは既知の問題であり現在原因を調査中です。ご不便をおかけして申し訳ございません。ドロップダウンメニューから「エンコードエラー」を選択してバグ報告をお送りいただければ問題の調査に役立ちます。よろしくお願いいたします。"
+
+#. NotificationsServiceImpl.cpp:178
+msgid "Encoding issues"
+msgstr "エンコードの問題"
+
+#. PermissionsServiceImpl.cpp:24
+msgid "Microphone"
+msgstr "マイク"
+
+#. PermissionsServiceImpl.cpp:27
+msgid "Webcam"
+msgstr "ウェブカメラ"
+
+#. PermissionsServiceImpl.cpp:30
+msgid "Screen Recording"
+msgstr "画面の録画"
+
+#. PermissionsServiceImpl.cpp:33
+msgid "System Audio"
+msgstr "システムオーディオ"
+
+#. PermissionsServiceImpl.cpp:36
+msgid "Hotkey Capture"
+msgstr "ホットキーのキャプチャー"
+
+#. PermissionsServiceImpl.cpp:39
+msgid "Advanced Audio Mixer"
+msgstr "高度なオーディオミキサー"
+
+#. PermissionsServiceImpl.cpp:46
+msgid "Install"
+msgstr "インストール"
+
+#. PermissionsServiceImpl.cpp:49
+msgid "Installing"
+msgstr "インストール"
+
+#. PermissionsServiceImpl.cpp:52
+msgid "Installed"
+msgstr "インストール済み"
+
+#. PermissionsServiceImpl.cpp:55
+msgid "Uninstalling"
+msgstr "アンインストール中"
+
+#. PermissionsServiceImpl.cpp:59
+msgid "Update"
+msgstr "アップデート"
+
+#. PermissionsServiceImpl.cpp:66
+msgid "Need Help?"
+msgstr "お困りですか？"
+
+#. AudioManager.cpp:161
+msgid "Default Mic"
+msgstr "デフォルトのマイク"
+
+#. AudioManager.cpp:162
+msgid "Default Speakers"
+msgstr "デフォルトのスピーカー"

@@ -1,0 +1,5 @@
+/* */
+"NSMicrophoneUsageDescription" = "İzleyiciler sesinizi duysun!";
+
+/* */
+"NSCameraUsageDescription" = "Web kameranızı yayına ekleyin!";

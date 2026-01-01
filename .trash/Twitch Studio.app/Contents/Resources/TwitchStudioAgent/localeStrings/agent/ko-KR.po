@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-01 18:10-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Assets.cpp:18
+msgid "Alert 1"
+msgstr "알림 1"
+
+#. Assets.cpp:24
+msgid "Alert 2"
+msgstr "알림 2"
+
+#. Assets.cpp:30
+msgid "Alert 3"
+msgstr "알림 3"
+
+#. Assets.cpp:36
+msgid "Alert 4"
+msgstr "알림 4"
+
+#. Assets.cpp:42
+msgid "Alert 5"
+msgstr "알림 5"
+
+#. Assets.cpp:54
+msgid "Wallpaper 1"
+msgstr "배경화면 1"
+
+#. Assets.cpp:61
+msgid "Wallpaper 2"
+msgstr "배경화면 2"
+
+#. Assets.cpp:68
+msgid "Wallpaper 3"
+msgstr "배경화면 3"
+
+#. Assets.cpp:75
+msgid "Wallpaper 4"
+msgstr "배경화면 4"
+
+#. Assets.cpp:82
+msgid "Wallpaper 5"
+msgstr "배경화면 5"
+
+#. Assets.cpp:89
+msgid "Wallpaper 6"
+msgstr "배경화면 6"
+
+#. Assets.cpp:96
+msgid "Wallpaper 7"
+msgstr "배경화면 7"
+
+#. Assets.cpp:103
+msgid "Wallpaper 8"
+msgstr "배경화면 8"
+
+#. Assets.cpp:110
+msgid "Wallpaper 9"
+msgstr "배경화면 9"
+
+#. Assets.cpp:117
+msgid "Wallpaper 10"
+msgstr "배경화면 10"
+
+#. Assets.cpp:124
+msgid "Wallpaper 11"
+msgstr "배경화면 11"
+
+#. Assets.cpp:131
+msgid "Wallpaper 12"
+msgstr "배경화면 12"
+
+#. Assets.cpp:138
+msgid "Pattern 1"
+msgstr "패턴 1"
+
+#. Assets.cpp:145
+msgid "Pattern 2"
+msgstr "패턴 2"
+
+#. Assets.cpp:152
+msgid "Pattern 3"
+msgstr "패턴 3"
+
+#. Assets.cpp:159
+msgid "Pattern 4"
+msgstr "패턴 4"
+
+#. Assets.cpp:166
+msgid "Pattern 5"
+msgstr "패턴 5"
+
+#. Assets.cpp:173
+msgid "Pattern 6"
+msgstr "패턴 6"
+
+#. Assets.cpp:180
+msgid "Pattern 7"
+msgstr "패턴 7"
+
+#. Assets.cpp:187
+msgid "Pattern 8"
+msgstr "패턴 8"
+
+#. Assets.cpp:194
+msgid "Pattern 9"
+msgstr "패턴 9"
+
+#. Assets.cpp:201
+msgid "Pattern 10"
+msgstr "패턴 10"
+
+#. Assets.cpp:208
+msgid "Pattern 11"
+msgstr "패턴 11"
+
+#. Assets.cpp:215
+msgid "Pattern 12"
+msgstr "패턴 12"
+
+#. BroadcastServiceImpl.cpp:610
+msgid "Capture Layers"
+msgstr "레이어 캡처"
+
+#. BroadcastServiceImpl.cpp:611
+msgid "Additional Layers"
+msgstr "추가 레이어"
+
+#. BroadcastServiceImpl.cpp:665
+msgid "Layer"
+msgstr "레이어"
+
+#. BroadcastServiceImpl.cpp:665
+#. LayoutManager.cpp:614
+msgid " copy"
+msgstr " 복사"
+
+#. NotificationsServiceImpl.cpp:88
+msgid ""
+"Your version of Windows 10 (1809) has known issues that affect stream "
+"quality. Please update Windows to a newer version for the best streaming "
+"experience."
+msgstr "Windows 10 (1809) 버전에는 방송 품질에 영향을 주는 문제가 있습니다. 최상의 방송 환경을 위해 Windows를 최신 버전으로 업데이트하세요."
+
+#. NotificationsServiceImpl.cpp:94
+msgid "Learn more"
+msgstr "자세히 알아보기"
+
+#. NotificationsServiceImpl.cpp:98
+msgid "OK"
+msgstr "확인"
+
+#. NotificationsServiceImpl.cpp:125
+msgid ""
+"Looks like we're having some trouble with your connection. Your stream is "
+"offline."
+msgstr "연결에 문제가 발생한 것 같습니다. 방송이 오프라인 상태입니다."
+
+#. NotificationsServiceImpl.cpp:128
+msgid ""
+"Looks like we're having some trouble with your connection. Attempting to "
+"reconnect..."
+msgstr "연결에 문제가 발생한 것 같습니다. 재연결 중..."
+
+#. NotificationsServiceImpl.cpp:143
+msgid "Connection issues"
+msgstr "연결 문제"
+
+#. NotificationsServiceImpl.cpp:173
+msgid ""
+"We ran into an issue while encoding, your stream is offline. This is a known "
+"issue that we are working hard to track down and apologize for the "
+"inconvenience! You can help us with this by submitting a bug report, and "
+"selecting \"Encoder failure\" in the dropdown menu. Thank you!"
+msgstr "인코딩 중에 문제가 발생하여 방송이 오프라인 상태입니다. 현재 문제 해결을 위해 조사 중입니다. 불편을 드려 죄송합니다! 버그를 신고하고 드롭다운 메뉴에서 \"인코더 오류\"를 선택해 저희를 도와주실 수 있습니다. 감사합니다!"
+
+#. NotificationsServiceImpl.cpp:178
+msgid "Encoding issues"
+msgstr "인코딩 문제"
+
+#. PermissionsServiceImpl.cpp:24
+msgid "Microphone"
+msgstr "마이크"
+
+#. PermissionsServiceImpl.cpp:27
+msgid "Webcam"
+msgstr "웹캠"
+
+#. PermissionsServiceImpl.cpp:30
+msgid "Screen Recording"
+msgstr "화면 녹화"
+
+#. PermissionsServiceImpl.cpp:33
+msgid "System Audio"
+msgstr "시스템 오디오"
+
+#. PermissionsServiceImpl.cpp:36
+msgid "Hotkey Capture"
+msgstr "단축키 캡처"
+
+#. PermissionsServiceImpl.cpp:39
+msgid "Advanced Audio Mixer"
+msgstr "고급 오디오 믹서"
+
+#. PermissionsServiceImpl.cpp:46
+msgid "Install"
+msgstr "설치"
+
+#. PermissionsServiceImpl.cpp:49
+msgid "Installing"
+msgstr "설치"
+
+#. PermissionsServiceImpl.cpp:52
+msgid "Installed"
+msgstr "설치함"
+
+#. PermissionsServiceImpl.cpp:55
+msgid "Uninstalling"
+msgstr "제거 중"
+
+#. PermissionsServiceImpl.cpp:59
+msgid "Update"
+msgstr "업데이트"
+
+#. PermissionsServiceImpl.cpp:66
+msgid "Need Help?"
+msgstr "도움이 필요하신가요?"
+
+#. AudioManager.cpp:161
+msgid "Default Mic"
+msgstr "기본 마이크"
+
+#. AudioManager.cpp:162
+msgid "Default Speakers"
+msgstr "기본 스피커"

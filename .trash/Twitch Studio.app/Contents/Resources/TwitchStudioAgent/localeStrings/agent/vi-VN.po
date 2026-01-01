@@ -1,0 +1,253 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-01 18:10-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Assets.cpp:18
+msgid "Alert 1"
+msgstr "Thông báo 1"
+
+#. Assets.cpp:24
+msgid "Alert 2"
+msgstr "Thông báo 2"
+
+#. Assets.cpp:30
+msgid "Alert 3"
+msgstr "Thông báo 3"
+
+#. Assets.cpp:36
+msgid "Alert 4"
+msgstr "Thông báo 4"
+
+#. Assets.cpp:42
+msgid "Alert 5"
+msgstr "Thông báo 5"
+
+#. Assets.cpp:54
+msgid "Wallpaper 1"
+msgstr "Ảnh nền 1"
+
+#. Assets.cpp:61
+msgid "Wallpaper 2"
+msgstr "Ảnh nền 2"
+
+#. Assets.cpp:68
+msgid "Wallpaper 3"
+msgstr "Ảnh nền 3"
+
+#. Assets.cpp:75
+msgid "Wallpaper 4"
+msgstr "Ảnh nền 4"
+
+#. Assets.cpp:82
+msgid "Wallpaper 5"
+msgstr "Ảnh nền 5"
+
+#. Assets.cpp:89
+msgid "Wallpaper 6"
+msgstr "Ảnh nền 6"
+
+#. Assets.cpp:96
+msgid "Wallpaper 7"
+msgstr "Ảnh nền 7"
+
+#. Assets.cpp:103
+msgid "Wallpaper 8"
+msgstr "Ảnh nền 8"
+
+#. Assets.cpp:110
+msgid "Wallpaper 9"
+msgstr "Ảnh nền 9"
+
+#. Assets.cpp:117
+msgid "Wallpaper 10"
+msgstr "Ảnh nền 10"
+
+#. Assets.cpp:124
+msgid "Wallpaper 11"
+msgstr "Ảnh nền 11"
+
+#. Assets.cpp:131
+msgid "Wallpaper 12"
+msgstr "Ảnh nền 12"
+
+#. Assets.cpp:138
+msgid "Pattern 1"
+msgstr "Họa tiết 1"
+
+#. Assets.cpp:145
+msgid "Pattern 2"
+msgstr "Họa tiết 2"
+
+#. Assets.cpp:152
+msgid "Pattern 3"
+msgstr "Họa tiết 3"
+
+#. Assets.cpp:159
+msgid "Pattern 4"
+msgstr "Họa tiết 4"
+
+#. Assets.cpp:166
+msgid "Pattern 5"
+msgstr "Họa tiết 5"
+
+#. Assets.cpp:173
+msgid "Pattern 6"
+msgstr "Họa tiết 6"
+
+#. Assets.cpp:180
+msgid "Pattern 7"
+msgstr "Họa tiết 7"
+
+#. Assets.cpp:187
+msgid "Pattern 8"
+msgstr "Họa tiết 8"
+
+#. Assets.cpp:194
+msgid "Pattern 9"
+msgstr "Họa tiết 9"
+
+#. Assets.cpp:201
+msgid "Pattern 10"
+msgstr "Họa tiết 10"
+
+#. Assets.cpp:208
+msgid "Pattern 11"
+msgstr "Họa tiết 11"
+
+#. Assets.cpp:215
+msgid "Pattern 12"
+msgstr "Họa tiết 12"
+
+#. BroadcastServiceImpl.cpp:610
+msgid "Capture Layers"
+msgstr "Các lớp ghi hình"
+
+#. BroadcastServiceImpl.cpp:611
+msgid "Additional Layers"
+msgstr "Các lớp bổ sung"
+
+#. BroadcastServiceImpl.cpp:665
+msgid "Layer"
+msgstr "Lớp"
+
+#. BroadcastServiceImpl.cpp:665
+#. LayoutManager.cpp:614
+msgid " copy"
+msgstr " sao chép"
+
+#. NotificationsServiceImpl.cpp:88
+msgid ""
+"Your version of Windows 10 (1809) has known issues that affect stream "
+"quality. Please update Windows to a newer version for the best streaming "
+"experience."
+msgstr "Phiên bản Windows 10 (1809) có các vấn đề đã được xác nhận, có khả năng ảnh hưởng đến chất lượng truyền trực tiếp. Vui lòng cập nhật Windows lên phiên"
+" bản mới hơn để có trải nghiệm truyền trực tiếp tốt nhất."
+
+#. NotificationsServiceImpl.cpp:94
+msgid "Learn more"
+msgstr "Tìm hiểu thêm"
+
+#. NotificationsServiceImpl.cpp:98
+msgid "OK"
+msgstr "OK"
+
+#. NotificationsServiceImpl.cpp:125
+msgid ""
+"Looks like we're having some trouble with your connection. Your stream is "
+"offline."
+msgstr "Có vẻ như chúng tôi đang gặp sự cố với kết nối của bạn. Chương trình truyền trực tiếp đang ngoại tuyến."
+
+#. NotificationsServiceImpl.cpp:128
+msgid ""
+"Looks like we're having some trouble with your connection. Attempting to "
+"reconnect..."
+msgstr "Có vẻ như chúng tôi đang gặp sự cố với kết nối của bạn. Đang thử kết nối lại..."
+
+#. NotificationsServiceImpl.cpp:143
+msgid "Connection issues"
+msgstr "Sự cố kết nối"
+
+#. NotificationsServiceImpl.cpp:173
+msgid ""
+"We ran into an issue while encoding, your stream is offline. This is a known "
+"issue that we are working hard to track down and apologize for the "
+"inconvenience! You can help us with this by submitting a bug report, and "
+"selecting \"Encoder failure\" in the dropdown menu. Thank you!"
+msgstr "Chúng tôi gặp phải sự cố khi đang mã hóa, chương trình truyền trực tiếp của bạn đang ngoại tuyến. Đây là một sự cố đã được xác định và chúng tôi đang nỗ"
+" lực để theo dõi và xin lỗi bạn về sự bất tiện này! Bạn có thể giúp chúng tôi bằng cách gửi báo cáo lỗi và chọn \"Lỗi bộ mã hóa\" trong menu thả xuống."
+" Cảm ơn bạn!"
+
+#. NotificationsServiceImpl.cpp:178
+msgid "Encoding issues"
+msgstr "Sự cố về mã hóa"
+
+#. PermissionsServiceImpl.cpp:24
+msgid "Microphone"
+msgstr "Micrô"
+
+#. PermissionsServiceImpl.cpp:27
+msgid "Webcam"
+msgstr "Webcam"
+
+#. PermissionsServiceImpl.cpp:30
+msgid "Screen Recording"
+msgstr "Ghi hình màn hình"
+
+#. PermissionsServiceImpl.cpp:33
+msgid "System Audio"
+msgstr "Âm thanh hệ thống"
+
+#. PermissionsServiceImpl.cpp:36
+msgid "Hotkey Capture"
+msgstr "Ghi hình phím tắt"
+
+#. PermissionsServiceImpl.cpp:39
+msgid "Advanced Audio Mixer"
+msgstr "Bộ trộn âm thanh nâng cao"
+
+#. PermissionsServiceImpl.cpp:46
+msgid "Install"
+msgstr "Cài đặt"
+
+#. PermissionsServiceImpl.cpp:49
+msgid "Installing"
+msgstr "Đang cài đặt"
+
+#. PermissionsServiceImpl.cpp:52
+msgid "Installed"
+msgstr "Đã cài đặt"
+
+#. PermissionsServiceImpl.cpp:55
+msgid "Uninstalling"
+msgstr "Đang gỡ cài đặt"
+
+#. PermissionsServiceImpl.cpp:59
+msgid "Update"
+msgstr "Cập nhật"
+
+#. PermissionsServiceImpl.cpp:66
+msgid "Need Help?"
+msgstr "Bạn cần giúp đỡ?"
+
+#. AudioManager.cpp:161
+msgid "Default Mic"
+msgstr "Micrô mặc định"
+
+#. AudioManager.cpp:162
+msgid "Default Speakers"
+msgstr "Loa mặc định"

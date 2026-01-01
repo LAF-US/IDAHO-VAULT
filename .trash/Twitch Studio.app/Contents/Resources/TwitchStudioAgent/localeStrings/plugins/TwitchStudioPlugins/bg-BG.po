@@ -1,0 +1,1039 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Известия в Twitch"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "Използвайте адаптивни сигнали за следване, абониране, поощряване, хостване и нашествия в своите оформления, за да общувате незабавно с вашите зрители."
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "Настройки"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "Забавяне на звука в ms"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "Това показва колко време бихте искали да забавите звука в милисекунди"
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "Забавяне на звука"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "Размер"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "Размазване"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "Цвят на границата"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "Заобляне"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "Граница"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "Яркост"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "Контраст"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "Яркост и контраст"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "Допълнителни опции"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "Резолюция на персонализираната страница"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "Активиране на звука"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "Презареждане, когато е видимо"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "Активирането на тази настройка може да намали използването на паметта от Twitch Studio, но ще доведе до презареждане на източниците на браузъра, когато"
+" сцената е активна"
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "Уеб страница"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "Поставете връзката тук"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "URL адресът ще бъде тук"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "Източник на браузъра"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "Вградете уеб страница в сцената си, като например Twitch.tv!"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "Рендърът на браузъра претърпя срив"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "Автоматично засичане на цвят"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "Цвят за премахване"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "Сходство"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "Прозрачност на ръбовете"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "Корекция на цвета на ръбовете"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "Ефект на зелен екран"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "По подразбиране"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "Черно и бяло"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "Черно и бяло 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "Студен"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "Избледнели"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "Избледнели 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "Мастилени"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "LoFi"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "Професионални"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "Професионални 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "Наситени"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "Винтидж"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "Топъл"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "Рентген"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "Персонализиран"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "Избор на филтър"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "Цветови филтър"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "Изберете цветови филтър, който да приложите"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "Цветове"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "Горе вляво"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "Горе вдясно"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "Долу вляво"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "Долу вдясно"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "Цветен градиент"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "Добавете цветен градиент към оформлението си, когато плътните цветове не внасят достатъчно индивидуалност във вашия дизайн."
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "Цвят"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "Плътен цвят"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "Добавете плътен цвят към оформлението си, за да скриете или подобрите другите си елементи на оформлението."
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "Разширени опции"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "Време на атака"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "Времето, необходимо за пълно прилагане на компресора, когато бъде активиран"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "Време на затваряне"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "Времето, необходимо за спиране на прилагането на компресора, когато бъде дезактивиран"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "Автоматична компенсация на усилването"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "Автоматично определя каква компенсация на усилването да се прилага след компресиране"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "Компенсация на усилването"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "Усилването, приложено след компресия"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "Съотношение"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "Съотношението на компресия, когато входният сигнал е над прага"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "Праг"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "Когато входният сигнал е над тази сила на звука, компресорът се активира"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "Компресор"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "Файл с изображение"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "Изберете изображение"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "Изображения"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "Изображение"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "Поставете изображения в оформлението си. Поддържат се повечето от най-често срещаните типове файлове с изображения. За анимирани .PNGs и .GIF файлове използвайте"
+" мултимедиен слой вместо този."
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "Мултимедийни файлове"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "Поставете всички мултимедийни файлове в оформлението си. Поддържат се повечето от най-често срещаните типове файлове с изображения."
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "Източник на NDI"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "Допълнителни свойства"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "Хардуерно ускорение"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "За по-добра производителност при показване на определени източници на NDI"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "Отворен праг"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "Когато входният сигнал е над тази сила на звука, гейтът за шум ще се дезактивира и ще включи аудиото"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "Хистерезис"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "Колко под прага за отваряне може да падне силата на звука, преди гейтът за шум да се активира и да изключи аудиото"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "Колко време отнема на гейта за шум да се дезактивира, позволявайки на входния аудио сигнал да се увеличи плавно"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "Време на задържане"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "Колко дълго аудиото трябва да остане включено, след като силата на звука е спаднала под прага"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "Колко време отнема на гейта за шум да се активира, позволявайки на входния аудио сигнал да избледнее плавно"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "Гейт за шум"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "Ниско"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "Модериране"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "Високо"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "Много високо"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "Ограничител за шум"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "Непрозрачност"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "Устройство"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "Смесване в моно"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "Заснемане на курсора"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "Дали да се показва курсорът на мишката"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "Целият екран"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "Монитор {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "Избраната уеб камера не е намерена. Уверете се, че е включена."
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "Вече се използва"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "Неизвестна грешка"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "Приложение на цял екран"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "Микрофон по подразбиране"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "Аудио от настолния компютър"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "Изход към десктоп аудио"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "Слушайте аудиото от картата за записване през високоговорителите."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "Заснемане на формата"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "Автоматично определяне на най-добрите настройки на уеб камерата"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "Автоматично определяне на най-добрите настройки на картата за заснемане"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "Автоматично оптимизиране"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "Резолюция"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "Кадри в секунда"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "Карта за заснемане"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "Прекъснато устройство"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "Няма"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "Отстраняване на грешки"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "Съобщаване за проблем с уеб камерата"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "Уеб камера"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "Заснемете уеб камера в своето оформление. Уверете се, че е включена, преди да добавите този слой."
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "Заснемане на подобни прозорци"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "Активирането на тази настройка ще попречи на Twitch Studio да заснема други прозорци с подобно име"
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "Заснемане на работния плот"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "Достъпът е отказан"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "Вече е инициализирано"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "Заснемане на приложение на цял екран"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "Прозорец"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "Заснемане на игра"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "Аудио поток на приложението"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "Обновяване на устройството"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "Аудио вход"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "Формат на пикселите"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "Битове на пиксел"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "Проверете отново дали вашата уеб камера е включена и вече не се използва от друго приложение."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "Проверете отново дали вашата карта за заснемане е включена и вече не се използва от друго приложение."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "Опции на устройството"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "Дезактивирайте това устройство, когато не е видимо."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "Това ще спре заснемането от това устройство, когато не се използва в текущото оформление."
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "Заснемане на прозорец"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "Активирането на тази настройка ще показва курсора на мишката ви в приложението, което заснемате"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "Съвместимост"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "Заснемане със съвместимост"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "Режимът на съвместимост може да ви позволи да заснемете приложение, което обикновено не работи. Това може да увеличи потреблението на процесора."
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "Високоговорители по подразбиране"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "Микрофон"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "Източник на споделяне на екрана"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "Споделяне на екрана"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "Заснемете всяко приложение, прозорец, монитор или карта за заснемане."
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "Споделяне на основния екран"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "Това е подобно на споделянето на екрана, но може да бъде споделено в различни оформления. Промените в основния ви дял на екрана ще бъдат отразени върху"
+" всяко оформление чрез този слой."
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "Текст"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "Сложете текст тук"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "Шрифт"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "Добавете текст с възможност за персонализиране към оформлението си."
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "Папионка"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "Кръг"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "Избледняване"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "Сърце"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "Въртележка"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "Радиален/ъглов"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "Плъзгане"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "Огъване"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "Изтриване"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "Мащабиране"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "Изгаряне"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "Кръстосано увеличение"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "Цветова фаза"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "Кръстосана щриховка"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "Отместване"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "Гибел"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "Портал"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "Мечтателен"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "Око на муха"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "Обръщане на решетка"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "Разтапяне"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "Метаморфоза"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "Прелистване"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "Перлин"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "Пикселизиране"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "Завеса на точки"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "Звезда"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "Квадрати"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "Квадратно изтриване"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "Стискане"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "Размяна"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "Вълничка"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "Водна капка"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "Вятър"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "Основен"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "Разширени"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "Анимация"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "Преход"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "Смесено"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "Ляво"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "Дясно"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "Центриране"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "Субуфер"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "Ляв, отзад"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "Десен, отзад"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "Ляв, централен"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "Десен, централен"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "Централен, отзад"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "Лява страна"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "Дясна страна"

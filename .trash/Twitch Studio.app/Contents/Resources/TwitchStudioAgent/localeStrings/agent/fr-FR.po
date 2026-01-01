@@ -1,0 +1,252 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-10-01 18:10-0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Assets.cpp:18
+msgid "Alert 1"
+msgstr "Alerte 1"
+
+#. Assets.cpp:24
+msgid "Alert 2"
+msgstr "Alerte 2"
+
+#. Assets.cpp:30
+msgid "Alert 3"
+msgstr "Alerte 3"
+
+#. Assets.cpp:36
+msgid "Alert 4"
+msgstr "Alerte 4"
+
+#. Assets.cpp:42
+msgid "Alert 5"
+msgstr "Alerte 5"
+
+#. Assets.cpp:54
+msgid "Wallpaper 1"
+msgstr "Fond d’écran 1"
+
+#. Assets.cpp:61
+msgid "Wallpaper 2"
+msgstr "Fond d’écran 2"
+
+#. Assets.cpp:68
+msgid "Wallpaper 3"
+msgstr "Fond d'écran 3"
+
+#. Assets.cpp:75
+msgid "Wallpaper 4"
+msgstr "Fond d'écran 4"
+
+#. Assets.cpp:82
+msgid "Wallpaper 5"
+msgstr "Fond d'écran 5"
+
+#. Assets.cpp:89
+msgid "Wallpaper 6"
+msgstr "Fond d'écran 6"
+
+#. Assets.cpp:96
+msgid "Wallpaper 7"
+msgstr "Fond d'écran 7"
+
+#. Assets.cpp:103
+msgid "Wallpaper 8"
+msgstr "Fond d'écran 8"
+
+#. Assets.cpp:110
+msgid "Wallpaper 9"
+msgstr "Fond d'écran 9"
+
+#. Assets.cpp:117
+msgid "Wallpaper 10"
+msgstr "Fond d'écran 10"
+
+#. Assets.cpp:124
+msgid "Wallpaper 11"
+msgstr "Fond d'écran 11"
+
+#. Assets.cpp:131
+msgid "Wallpaper 12"
+msgstr "Fond d'écran 12"
+
+#. Assets.cpp:138
+msgid "Pattern 1"
+msgstr "Motif 1"
+
+#. Assets.cpp:145
+msgid "Pattern 2"
+msgstr "Motif 2"
+
+#. Assets.cpp:152
+msgid "Pattern 3"
+msgstr "Motif 3"
+
+#. Assets.cpp:159
+msgid "Pattern 4"
+msgstr "Motif 4"
+
+#. Assets.cpp:166
+msgid "Pattern 5"
+msgstr "Motif 5"
+
+#. Assets.cpp:173
+msgid "Pattern 6"
+msgstr "Motif 6"
+
+#. Assets.cpp:180
+msgid "Pattern 7"
+msgstr "Motif 7"
+
+#. Assets.cpp:187
+msgid "Pattern 8"
+msgstr "Motif 8"
+
+#. Assets.cpp:194
+msgid "Pattern 9"
+msgstr "Motif 9"
+
+#. Assets.cpp:201
+msgid "Pattern 10"
+msgstr "Motif 10"
+
+#. Assets.cpp:208
+msgid "Pattern 11"
+msgstr "Motif 11"
+
+#. Assets.cpp:215
+msgid "Pattern 12"
+msgstr "Motif 12"
+
+#. BroadcastServiceImpl.cpp:610
+msgid "Capture Layers"
+msgstr "Capture de calques"
+
+#. BroadcastServiceImpl.cpp:611
+msgid "Additional Layers"
+msgstr "Calques supplémentaires"
+
+#. BroadcastServiceImpl.cpp:665
+msgid "Layer"
+msgstr "Calque"
+
+#. BroadcastServiceImpl.cpp:665
+#. LayoutManager.cpp:614
+msgid " copy"
+msgstr " Copier"
+
+#. NotificationsServiceImpl.cpp:88
+msgid ""
+"Your version of Windows 10 (1809) has known issues that affect stream "
+"quality. Please update Windows to a newer version for the best streaming "
+"experience."
+msgstr "Des problèmes connus de votre version de Windows 10 (1809) affectent la qualité de stream. Veuillez mettre à jour Windows vers une version plus récente"
+" pour une expérience du stream optimale."
+
+#. NotificationsServiceImpl.cpp:94
+msgid "Learn more"
+msgstr "En savoir plus"
+
+#. NotificationsServiceImpl.cpp:98
+msgid "OK"
+msgstr "O.K."
+
+#. NotificationsServiceImpl.cpp:125
+msgid ""
+"Looks like we're having some trouble with your connection. Your stream is "
+"offline."
+msgstr "Il semblerait que nous rencontrons actuellement des difficultés avec votre connexion. Votre stream est hors ligne."
+
+#. NotificationsServiceImpl.cpp:128
+msgid ""
+"Looks like we're having some trouble with your connection. Attempting to "
+"reconnect..."
+msgstr "Il semblerait que nous rencontrions actuellement des difficultés avec votre connexion. Tentative de reconnexion..."
+
+#. NotificationsServiceImpl.cpp:143
+msgid "Connection issues"
+msgstr "Problèmes de connexion"
+
+#. NotificationsServiceImpl.cpp:173
+msgid ""
+"We ran into an issue while encoding, your stream is offline. This is a known "
+"issue that we are working hard to track down and apologize for the "
+"inconvenience! You can help us with this by submitting a bug report, and "
+"selecting \"Encoder failure\" in the dropdown menu. Thank you!"
+msgstr "Nous avons rencontré un problème lors de l'encodage, votre stream est hors-ligne. Il s'agit d'un problème connu que nous nous efforçons de régler. Veuillez"
+" nous excuser pour la gêne occasionnée ! Vous pouvez nous aider en signalant ce bug et en sélectionnant \"Échec d'encodage\" dans le menu déroulant. Merci !"
+
+#. NotificationsServiceImpl.cpp:178
+msgid "Encoding issues"
+msgstr "Problèmes d'encodage"
+
+#. PermissionsServiceImpl.cpp:24
+msgid "Microphone"
+msgstr "Microphone"
+
+#. PermissionsServiceImpl.cpp:27
+msgid "Webcam"
+msgstr "Webcam"
+
+#. PermissionsServiceImpl.cpp:30
+msgid "Screen Recording"
+msgstr "Enregistrement d'écran"
+
+#. PermissionsServiceImpl.cpp:33
+msgid "System Audio"
+msgstr "Son du système"
+
+#. PermissionsServiceImpl.cpp:36
+msgid "Hotkey Capture"
+msgstr "Capture de raccourcis"
+
+#. PermissionsServiceImpl.cpp:39
+msgid "Advanced Audio Mixer"
+msgstr "Gestionnaire audio avancé"
+
+#. PermissionsServiceImpl.cpp:46
+msgid "Install"
+msgstr "Installer"
+
+#. PermissionsServiceImpl.cpp:49
+msgid "Installing"
+msgstr "Installation"
+
+#. PermissionsServiceImpl.cpp:52
+msgid "Installed"
+msgstr "Installée"
+
+#. PermissionsServiceImpl.cpp:55
+msgid "Uninstalling"
+msgstr "Désinstallation"
+
+#. PermissionsServiceImpl.cpp:59
+msgid "Update"
+msgstr "Mettre à jour"
+
+#. PermissionsServiceImpl.cpp:66
+msgid "Need Help?"
+msgstr "Besoin d'aide ?"
+
+#. AudioManager.cpp:161
+msgid "Default Mic"
+msgstr "Microphone par défaut"
+
+#. AudioManager.cpp:162
+msgid "Default Speakers"
+msgstr "Haut-parleurs par défaut"

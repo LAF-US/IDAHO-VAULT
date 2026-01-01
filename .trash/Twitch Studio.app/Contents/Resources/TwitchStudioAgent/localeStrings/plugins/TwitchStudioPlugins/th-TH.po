@@ -1,0 +1,1036 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: th_TH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "การแจ้งเตือนของ Twitch"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "ใช้การแจ้งเตือนแบบตอบสนองกับการติดตาม, การสมัครสมาชิก, Cheer, โฮสต์ และบุกช่องในเค้าโครงของคุณเพื่อดึงดูดผู้ชมของคุณได้ทันที"
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "ความล่าช้าของเสียงเป็นมิลลิวินาที"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "นี่คือระยะเวลาที่คุณต้องการหน่วงเวลาเสียงเป็นมิลลิวินาที"
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "ความล่าช้าของเสียง"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "ขนาด"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "เบลอ"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "สีเส้นขอบ"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "มุมโค้ง"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "เส้นขอบ"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "ความสว่าง"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "คอนทราสต์"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "ความสว่างและคอนทราสต์"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "ตัวเลือกเพิ่มเติม"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "ความละเอียดของเพจที่กำหนดเอง"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "เปิดใช้งานเสียง"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "รีโหลดเมื่อมองเห็นได้"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "การเปิดใช้งานการตั้งค่านี้จะลดการใช้หน่วยความจำของ Twitch Studio แต่จะทำให้แหล่งที่มาเบราว์เซอร์ทำการรีโหลดเมื่อฉากทำงานอยู่"
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "หน้าเว็บ"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "วางลิงก์ที่นี่"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "ใส่ url ที่นี่"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "แหล่งที่มาของเบราว์เซอร์"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "ฝังหน้าเว็บไว้ในฉากของคุณ เช่น Twitch.tv!"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "ตัวเรนเดอร์เบราว์เซอร์ขัดข้อง"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "ตรวจจับสีอัตโนมัติ"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "สีที่จะลบ"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "ความคล้ายคลึง"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "ความโปร่งใสของขอบ"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "การแก้ไขสีขอบ"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "เอฟเฟกต์ฉากเขียว"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "ค่าตั้งต้น"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "ขาวดำ"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "ขาวดำ 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "ระดับต่ำ"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "เลือน"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "เลือน 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "หมึก"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "โลไฟ"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "โปร"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "โปร 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "สดใส"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "วินเทจ"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "ระดับกลาง"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "เอ็กซเรย์"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "แบบกำหนดเอง"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "การเลือกตัวกรอง"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "ตัวกรองสี"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "เลือกตัวกรองสีเพื่อนำไปใช้"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "สี"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "ซ้ายบน"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "ขวาบน"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "ซ้ายล่าง"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "ขวาล่าง"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "การไล่ระดับสี"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "เพิ่มการไล่ระดับสีให้เค้าโครงของคุณเมื่อสีทึบไม่เพียงพอจะสื่อถึงบุคลิกภาพที่คุณออกแบบ"
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "สี"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "สีทึบ"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "เพิ่มสีทึบให้กับเค้าโครงของคุณเพื่อซ่อนหรือเสริมองค์ประกอบอื่นๆ ของเค้าโครงคุณ"
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "ตัวเลือกขั้นสูง"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "Attack Time"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "เวลาที่ต้องใช้เพื่อให้ compressor ทำงานเต็มที่เมื่อเปิดใช้งานแล้ว"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "Release Time"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "เวลาที่ต้องใช้เพื่อให้ compressor หยุดทำงานเมื่อปิดใช้งานแล้ว"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "make-up gain อัตโนมัติ"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "กำหนดโดยอัตโนมัติว่าจะใช้ make-up gain เท่าใดหลังทำการบีบอัด"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "Make-up Gain"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "Gain ที่ปรับใช้หลังการบีบอัด"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "Ratio"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "อัตราส่วนการกดสัญญาณเมื่ออินพุตสูงกว่า threshold"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "Threshold"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "compressor จะทำงานเมื่ออินพุตสูงกว่าระดับเสียงนี้"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "Compressor"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "ไฟล์รูปภาพ"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "เลือกรูปภาพ"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "รูปภาพ"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "ภาพ"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "วางภาพในเค้าโครงของคุณ รองรับไฟล์ภาพทั่วไปส่วนใหญ่ สำหรับภาพเคลื่อนไหว .PNG และ .GIF ให้ใช้เลเยอร์สื่อแทนอันนี้"
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "สื่อ"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "วางไฟล์สื่อใดๆ ในเค้าโครงของคุณ รองรับไฟล์สื่อทั่วไปส่วนใหญ่"
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "แหล่ง NDI"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "คุณสมบัติเพิ่มเติม"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "การเร่งฮาร์ดแวร์"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "เพื่อประสิทธิภาพการแสดงผลแหล่ง BDI บางแหล่งที่ดีขึ้น"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "เปิด Threshold"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "เมื่ออินพุตสูงกว่าระดับเสียงนี้ noise gate จะปิดการทำงานแล้วเปิดเสียง"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "ฮิสเทอรีซิส"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "ระดับเสียงสามารถต่ำกว่าระดับเปิด threshold ได้มากเพียงใดก่อนที่ noise gate จะเริ่มทำงานและปิดเสียง"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "ต้องใช้เวลานานเพียงใดกว่าที่ noise gate จะปิดการทำงาน ปล่อยให้เสียงอินพุตค่อยๆ แทรกเข้ามา"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "Hold Time"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "เสียงควรจะคงอยู่อีกเป็นเวลานานเพียงใดหลังจากระดับเสียงตกลงไปต่ำกว่า threshold"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "ต้องใช้เวลานานเพียงใดกว่าที่ noise gate จะเปิดการทำงาน ปล่อยให้เสียงอินพุตค่อยๆ เบาลงจนหายไป"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "Noise Gate"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "ต่ำ"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "ปรับลด"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "สูง"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "สูงมาก"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "Noise Suppressor"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "ความทึบ"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "อุปกรณ์"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "รวมเสียงเป็นโมโน"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "เคอร์เซอร์จับภาพ"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "เลือกว่าจะให้แสดงเคอร์เซอร์ของเมาส์หรือไม่"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "ทั้งจอ"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "หน้าจอ {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "ไม่พบเว็บแคมที่เลือก ตรวจสอบให้แน่ใจว่าเสียบไว้"
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "กำลังใช้อยู่"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "ข้อผิดพลาดที่ไม่ทราบสาเหตุ"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "แอปพลิเคชันเต็มหน้าจอ"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "ไมค์เริ่มต้น"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "เสียงเดสก์ท็อป"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "ส่งออกไปยังเสียงเดสก์ท็อป"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "ฟังเสียงจากการ์ดจับภาพผ่านลำโพงของคุณ"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "รูปแบบการจับภาพ"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "กำหนดการตั้งค่าเว็บแคมที่ดีที่สุดโดยอัตโนมัติ"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "กำหนดการตั้งค่าการ์ดจับภาพที่ดีที่สุดโดยอัตโนมัติ"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "ปรับให้เหมาะสมโดยอัตโนมัติ"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "ความละเอียด"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "เฟรมต่อวินาที"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "การ์ดจับภาพ"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "อุปกรณ์ที่ยังไม่ได้เชื่อมต่อ"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "ไม่มี"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "แก้จุดบกพร่อง"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "รายงานปัญหาเว็บแคม"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "เว็บแคม"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "จับภาพเว็บแคมในเค้าโครงของคุณ กรุณาตรวจสอบให้แน่ใจว่าเสียบเว็บแคมเอาไว้ก่อนเพิ่มเลเยอร์นี้"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "จับภาพหน้าต่างที่คล้ายกัน"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "การเปิดใช้งานการตั้งค่านี้จะป้องกันไม่ให้ Twitch Studio จับภาพหน้าต่างอื่นที่ชื่อคล้ายกัน"
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "จับภาพเดสก์ท็อป"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "ถูกปฏิเสธการเข้าถึง"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "เริ่มไปแล้ว"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "แอปพลิเคชันจับภาพเต็มหน้าจอ"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "หน้าต่าง"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "จับภาพเกม"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "สตรีมเสียงแอปพลิเคชัน"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "รีเฟรชอุปกรณ์"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "เสียงเข้า"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "รูปแบบพิกเซล"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "บิตต่อพิกเซล"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "ตรวจสอบอีกครั้งว่าเว็บแคมของคุณเสียบอยู่ และไม่ได้มีแอปพลิเคชันอื่นใช้งานอยู่"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "ตรวจสอบอีกครั้งว่าการ์ดจับภาพของคุณเสียบอยู่ และไม่ได้มีแอปพลิเคชันอื่นใช้งานอยู่"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "ตัวเลือกอุปกรณ์"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "ปิดใช้งานอุปกรณ์นี้เมื่อไม่เห็นอุปกรณ์"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "การดำเนินการนี้ทำให้อุปกรณ์หยุดจับภาพเมื่อไม่ได้ใช้งานในเลย์เอาต์ปัจจุบัน"
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "จับภาพหน้าต่าง"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "การเปิดใช้งานการตั้งค่านี้จะแสดงเคอร์เซอร์เมาส์ในแอปที่คุณกำลังจับภาพ"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "ความเข้ากันได้"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "จับภาพความเข้ากันได้"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "โหมดความเข้ากันได้อาจทำให้คุณจับภาพแอปที่ปกติจะไม่ทำงาน สิ่งนี้อาจเพิ่มการใช้งาน CPU"
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "ลำโพงเริ่มต้น"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "ไมโครโฟน"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "แหล่งแบ่งปันขึ้นหน้าจอ"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "แบ่งปันขึ้นหน้าจอ"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "จับภาพแอป หน้าต่าง จอภาพ หรือการ์ดจับภาพใดๆ"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "แบ่งปันหน้าตาหลัก"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "สิ่งนี้คล้ายกับการแชร์หน้าจอ แต่สามารถแชร์ข้ามได้หลายเลย์เอาต์ ใช้เลเยอร์นี้ทำให้การเปลี่ยนแปลงการแชร์หน้าจอหลักของคุณจะปรากฏในแต่ละเค้าโครง"
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "ข้อความ"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "ใส่ข้อความที่นี่"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "แบบอักษร"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "เพิ่มข้อความที่ปรับแต่งได้ในเค้าโครงของคุณ"
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "โบว์"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "วงกลม"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "สีอ่อน"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "หัวใจ"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "วงล้อ"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "รัศมี/มุม"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "สไลด์"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "วาร์ป"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "กวาด"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "ซูม"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "เผา"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "ซูมข้าม"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "เฟสสี"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "สานข้าม"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "เปลี่ยนที่ทาง"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "สลาย"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "เปิดประตู"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "ฝัน"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "ตาแมลงวัน"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "พลิกเป็นช่อง"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "ละลาย"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "เปลี่ยนรูป"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "ม้วนหน้า"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "เพอร์ลิน"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "พิกเซล"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "ม่านโพลกาด็อต"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "ดาว"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "สี่เหลี่ยมจัตุรัส"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "กวาดสี่เหลี่ยมจัตุรัส"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "บีบ"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "สลับ"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "กระเพื่อม"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "หยดน้ำ"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "ลม"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "พื้นฐาน"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "ขั้นสูง"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "แอนิเมชัน"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "การเปลี่ยนผ่าน"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "รวม"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "ซ้าย"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "ขวา"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "กึ่งกลาง"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "ซับวูฟเฟอร์"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "หลังซ้าย"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "หลังขวา"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "กลางซ้าย"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "กลางขวา"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "หลังกลาง"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "ด้านซ้าย"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "ด้านขวา"

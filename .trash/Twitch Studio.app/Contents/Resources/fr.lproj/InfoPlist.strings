@@ -1,0 +1,5 @@
+/* */
+"NSMicrophoneUsageDescription" = "Laissez vos spectateurs vous entendre !";
+
+/* */
+"NSCameraUsageDescription" = "Ajoutez une webcam à votre stream !";

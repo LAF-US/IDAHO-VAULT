@@ -1,0 +1,715 @@
+{
+  "classes": {
+    "fps": {
+      "hidesCursor": true
+    },
+    "root": {
+      "alwaysUseRawWindowSize": false,
+      "drawInPresent": false,
+      "enabled": true,
+      "extraVerbose": false,
+      "fpsBoost": false,
+      "hidesCursor": false,
+      "name": "Unknown",
+      "overrideViewportSize": false,
+      "pseudoOverlay": false,
+      "queuedWindowHookDeletion": true,
+      "restrictCursor": false,
+      "useCursorHooks": false,
+      "useD3D11SoftwareMode": true
+    }
+  },
+  "games": [
+    {
+      "executables": [
+        "explorer"
+      ],
+      "properties": {
+        "enabled": false,
+        "name": "File Explorer"
+      }
+    },
+    {
+      "executables": [
+        "chrome",
+        "firefox",
+        "MicrosoftEdge",
+        "opera"
+      ],
+      "properties": {
+        "enabled": false,
+        "name": "Internet Browsers"
+      },
+      "compatibilityCapture": true
+    },
+    {
+      "executables": [
+        "steam",
+        "battle.net",
+        "uplay",
+        "origin"
+      ],
+      "properties": {
+        "enabled": false,
+        "name": "Game Launchers"
+      }
+    },
+    {
+      "executables": [
+        "slack",
+        "Discord",
+        "Code",
+        "RemotePlay",
+        "TwitchStudioUI",
+        "electron",
+        "XboxApp",
+        "twitchui",
+        "streamlabs obs"
+      ],
+      "properties": {
+        "enabled": false,
+        "name": "Compatibility Apps"
+      },
+      "compatibilityCapture": true
+    },
+    {
+      "executables": [
+        "spotify",
+        "clipstudiopaint",
+        "medibangpaintpro",
+        "dnplayer",
+        "bluestacks"
+      ],
+      "properties": {
+        "enabled": false,
+        "name": "Window Capture Apps"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "ArmA2OA"
+      ],
+      "id": 19604,
+      "properties": {
+        "name": "ArmA II"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "arma3",
+        "arma3_x64"
+      ],
+      "id": 31750,
+      "properties": {
+        "name": "Arma 3"
+      }
+    },
+    {
+      "executables": [
+        "bitsquid_win32_dev"
+      ],
+      "id": 26079,
+      "properties": {
+        "name": "Magicka"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "bf4"
+      ],
+      "id": 66402,
+      "properties": {
+        "name": "Battlefield 4"
+      }
+    },
+    {
+      "executables": [
+        "borderlands2"
+      ],
+      "id": 32345,
+      "properties": {
+        "name": "Borderlands 2"
+      }
+    },
+    {
+      "executables": [
+        "Brawlhalla"
+      ],
+      "id": 460316,
+      "properties": {
+        "name": "Brawlhalla"
+      }
+    },
+    {
+      "executables": [
+        "CivilizationV_DX11",
+        "CivilizationV_Tablet",
+        "CivilizationV"
+      ],
+      "id": 27103,
+      "properties": {
+        "name": "Civilization V"
+      }
+    },
+    {
+      "executables": [
+        "csgo"
+      ],
+      "id": 32399,
+      "properties": {
+        "name": "CS",
+        "restrictCursor": true,
+        "useCursorHooks": true
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "DarkSoulslll"
+      ],
+      "id": 490292,
+      "properties": {
+        "name": "Dark Souls 3"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "dayz",
+        "DayZ_x64"
+      ],
+      "id": 65632,
+      "properties": {
+        "name": "DayZ"
+      }
+    },
+    {
+      "executables": [
+        "Diablo III",
+        "Diablo III64"
+      ],
+      "id": 313558,
+      "properties": {
+        "name": "Diablo 3"
+      }
+    },
+    {
+      "executables": [
+        "dota2"
+      ],
+      "id": 29595,
+      "properties": {
+        "name": "DOTA 2"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "Evolve"
+      ],
+      "id": 110761,
+      "properties": {
+        "gamePluginDirectInputFilter": true,
+        "name": "Evolve"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "GTA5"
+      ],
+      "id": 32982,
+      "properties": {
+        "name": "Grand Theft Auto V"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "h1z1"
+      ],
+      "id": 511815,
+      "properties": {
+        "name": "H1Z1"
+      }
+    },
+    {
+      "executables": [
+        "Hearthstone"
+      ],
+      "id": 138585,
+      "properties": {
+        "name": "Hearthstone"
+      }
+    },
+    {
+      "executables": [
+        "heroesofthestorm",
+        "heroesofthestorm_x64"
+      ],
+      "id": 32959,
+      "properties": {
+        "name": "Heroes of the Storm",
+        "overrideViewportSize": true,
+        "queuedWindowHookDeletion": true
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "hl2"
+      ],
+      "id": 18846,
+      "properties": {
+        "name": "Garry's Mod"
+      },
+      "requiredFiles": [
+        "garrysmod\\garrysmod.ver"
+      ]
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "hl2"
+      ],
+      "id": 16676,
+      "properties": {
+        "name": "Team Fortress 2"
+      },
+      "requiredFiles": [
+        "tf\\resource\\tf2.ttf"
+      ]
+    },
+    {
+      "executables": [
+        "javaw",
+        "java"
+      ],
+      "id": 27471,
+      "properties": {
+        "commandLine": "net.minecraft.client.main.Main,cpw.mods.fml.common.launcher.FMLTweaker,net.minecraft.launchwrapper.Launch,net.minecraft.launcher.Main",
+        "name": "Minecraft"
+      }
+    },
+    {
+      "executables": [
+        "League of Legends",
+        "LeagueOfLegends"
+      ],
+      "id": 21779,
+      "properties": {
+        "gamePluginDirectInputFilter": true,
+        "name": "League of Legends"
+      }
+    },
+    {
+      "executables": [
+        "lolclient"
+      ],
+      "id": 21779,
+      "properties": {
+        "fpsBoost": false,
+        "gamePluginLoLLauncher": true,
+        "name": "League of Legends Launcher",
+        "pseudoOverlay": true
+      }
+    },
+    {
+      "executables": [
+        "LeagueClient",
+        "LeagueClientUx"
+      ],
+      "id": 21779,
+      "properties": {
+        "fpsBoost": false,
+        "gamePluginLeagueClient": true,
+        "name": "League of Legends Launcher",
+        "pseudoOverlay": true,
+        "enabled": false
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "left4dead2"
+      ],
+      "id": 24193,
+      "properties": {
+        "name": "Left 4 Dead 2"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "Overwatch"
+      ],
+      "id": 488552,
+      "properties": {
+        "gamePluginDirectInputFilter": true,
+        "name": "Overwatch",
+        "useLLHooks": true
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "Paladins",
+        "ShippingPC-ChaosGame"
+      ],
+      "id": 491115,
+      "properties": {
+        "name": "Paladins"
+      }
+    },
+    {
+      "executables": [
+        "PathOfExile",
+        "PathOfExile_x64",
+        "PathOfExileSteam",
+        "PathOfExile_x64Steam"
+      ],
+      "id": 29307,
+      "properties": {
+        "name": "Path Of Exile"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "PlanetSide2_x86",
+        "PlanetSide2_x64"
+      ],
+      "id": 26175,
+      "properties": {
+        "name": "PlanetSide 2"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "RainbowSix"
+      ],
+      "id": 460630,
+      "properties": {
+        "name": "Rainbow Six Siege"
+      }
+    },
+    {
+      "executables": [
+        "RainbowSix_Vulkan"
+      ],
+      "id": 460630,
+      "properties": {
+        "name": "Rainbow Six Siege"
+      }
+    },
+    {
+      "executables": [
+        "RobocraftClient"
+      ],
+      "id": 414999,
+      "properties": {
+        "alwaysUseRawWindowSize": true,
+        "name": "Robocraft"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "RocketLeague"
+      ],
+      "id": 30921,
+      "properties": {
+        "name": "Rocket League"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "ShooterGame"
+      ],
+      "id": 489635,
+      "properties": {
+        "name": "ARK"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "Smite",
+        "ShippingPC-BattleGame"
+      ],
+      "id": 32507,
+      "properties": {
+        "name": "Smite"
+      }
+    },
+    {
+      "executables": [
+        "sc2",
+        "sc2_x64"
+      ],
+      "id": 490422,
+      "properties": {
+        "name": "StarCraft II",
+        "overrideViewportSize": true
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "starwarsbattlefront"
+      ],
+      "id": 490887,
+      "properties": {
+        "name": "Star Wars Battlefront"
+      }
+    },
+    {
+      "executables": [
+        "Strife"
+      ],
+      "id": 9697,
+      "properties": {
+        "name": "Strife"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "thedivision"
+      ],
+      "id": 369579,
+      "properties": {
+        "name": "The Division"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "TslGame"
+      ],
+      "id": 493057,
+      "properties": {
+        "name": "PLAYERUNKNOWN'S BATTLEGROUNDS"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "Trove"
+      ],
+      "id": 412756,
+      "properties": {
+        "name": "Trove"
+      }
+    },
+    {
+      "executables": [
+        "wow",
+        "wow-64",
+        "wowb",
+        "wowb-64",
+        "wowt",
+        "wowt-64"
+      ],
+      "id": 18122,
+      "properties": {
+        "gamePluginWoW": true,
+        "name": "World of Warcraft"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "WorldOfTanks"
+      ],
+      "id": 27546,
+      "properties": {
+        "name": "World of Tanks"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "WorldOfWarships"
+      ],
+      "id": 32502,
+      "properties": {
+        "name": "World of Warships"
+      }
+    },
+    {
+      "executables": [
+        "archeage"
+      ],
+      "id": 30924,
+      "properties": {
+        "name": "ArcheAge"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        " Torchlight2"
+      ],
+      "id": 29043,
+      "properties": {
+        "name": "Torchlight 2"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "Gw2"
+      ],
+      "id": 19357,
+      "properties": {
+        "name": "Guild Wars 2"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "payday2_win32_release"
+      ],
+      "id": 65997,
+      "properties": {
+        "name": "Payday 2"
+      }
+    },
+    {
+      "classes": [
+        "fps"
+      ],
+      "executables": [
+        "RustClient"
+      ],
+      "id": 263490,
+      "properties": {
+        "name": "Rust"
+      }
+    },
+    {
+      "executables": [
+        "Terraria"
+      ],
+      "id": 31376,
+      "properties": {
+        "name": "Terraria"
+      }
+    },
+    {
+      "executables": [
+        "exefile"
+      ],
+      "id": 13263,
+      "properties": {
+        "name": "EVE Online"
+      }
+    },
+    {
+      "executables": [
+        "destiny2"
+      ],
+      "id": 497057,
+      "properties": {
+        "enabled": false,
+        "name": "Destiny 2"
+      }
+    },
+    {
+      "executables": [
+        "Awesomenauts"
+      ],
+      "id": 31742,
+      "properties": {
+        "name": "Awesomenauts"
+      }
+    },
+    {
+      "executables": [
+        "dontstarve_steam"
+      ],
+      "id": 67763,
+      "properties": {
+        "name": "Don't Starve"
+      }
+    },
+    {
+      "executables": [
+        "streetfighterv"
+      ],
+      "id": 488615,
+      "properties": {
+        "name": "Street Fighter V"
+      }
+    },
+    {
+      "executables": [
+        "detroitbecomehuman"
+      ],
+      "id": 497480,
+      "properties": {
+        "name": "Detroit: Become Human"
+      }
+    }
+  ]
+}

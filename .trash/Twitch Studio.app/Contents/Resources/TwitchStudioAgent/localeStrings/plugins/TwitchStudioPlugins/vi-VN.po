@@ -1,0 +1,1039 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Thông báo của Twitch"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "Sử dụng các thông báo theo dõi, đăng ký theo dõi, cheer, phát lại và chuyển luồng người xem có tính phản hồi nhanh trong bố cục của bạn để tương tác tức"
+" thì với người xem."
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "Cài đặt"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "Độ trễ âm thanh tính bằng ms"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "Đây là thời lượng bạn muốn làm trễ âm thanh theo đơn vị phần nghìn giây"
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "Độ trễ âm thanh"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "Kích thước"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "Mờ"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "Màu viền"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "Bo tròn"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "Viền"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "Độ sáng"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "Độ tương phản"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "Độ sáng & độ tương phản"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "Tùy chọn khác"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "Tùy chỉnh độ phân giải trang"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "Bật tiếng"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "Tải lại khi hiển thị"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "Bật chế độ cài đặt này có thể giảm mức sử dụng bộ nhớ của Twitch Studio, nhưng sẽ khiến các nguồn của trình duyệt tải lại khi cảnh hoạt động"
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "Trang web"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "Hãy dán đường liên kết vào đây"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "Nhập url vào đây"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "Nguồn trình duyệt"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "Nhúng trang web vào bối cảnh của bạn, ví dụ như Twitch.tv!"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "Bộ kết xuất của trình duyệt bị lỗi"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "Tự động phát hiện màu"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "Màu muốn xóa"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "Độ đồng màu"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "Mờ viền"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "Hiệu chỉnh màu viền"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "Hiệu ứng màn xanh"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "Mặc định"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "Đen trắng"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "Đen trắng 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "Lạnh"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "Phai"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "Phai 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "Mực"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "LoFi"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "Pro"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "Pro 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "Sống động"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "Hoài cổ"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "Ấm"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "X-Ray"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "Chọn bộ lọc"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "Bộ lọc màu"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "Hãy chọn bộ lọc màu để áp dụng"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "Màu sắc"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "Góc trái bên trên"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "Góc phải bên trên"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "Góc trái bên dưới"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "Góc phải bên dưới"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "Gradient màu"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "Thêm một dải màu vào bố cục của bạn khi màu thuần không có đủ cá tính cho thiết kế của bạn."
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "Màu"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "Màu đơn"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "Thêm màu thuần vào bố cục của bạn để ẩn hoặc làm nổi bật các phần tử bố cục khác."
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "Tùy chọn nâng cao"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "Thời gian tác động"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "Thời gian cần để bộ nén tác động hoàn toàn khi được kích hoạt"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "Thời gian ngừng tác động"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "Thời gian cần để bộ nén dừng tác động khi được bỏ kích hoạt"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "Khuếch đại tái tạo tự động"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "Tự động xác định mức độ khuếch đại tái tạo âm thanh cần tác động sau khi nén"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "Khuếch đại tái tạo"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "Mức độ khuếch đại được áp dụng sau khi nén"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "Tỉ lệ"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "Tỉ lệ nén khi đầu vào cao hơn ngưỡng"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "Ngưỡng"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "Khi đầu vào cao hơn âm lượng này, bộ nén sẽ kích hoạt"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "Bộ nén"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "Tệp ảnh"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "Chọn một ảnh"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "Ảnh"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "Ảnh"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "Đặt hình ảnh vào bố cục của bạn. Các loại tập tin ảnh phổ biến nhất đều được hỗ trợ. Với ảnh động PNG và GIF, hãy sử dụng lớp đa phương tiện thay vì sử"
+" dụng loại này."
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "Media"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "Đặt bất kỳ tập tin đa phương tiện nào vào bố cục của bạn. Các loại tập tin đa phương tiện phổ biến nhất đều được hỗ trợ."
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "Nguồn NDI"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "Các thuộc tính khác"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "Gia tốc phần cứng"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "Để đạt hiệu năng cao hơn khi hiển thị các nguồn NDI nhất định"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "Ngưỡng mở"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "Khi đầu vào cao hơn mức âm lượng này, cổng ngăn ồn sẽ bỏ kích hoạt và bật âm thanh"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "Độ trễ"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "Khoảng cách dưới ngưỡng mở của mức âm lượng trước khi cổng ngăn ồn kích hoạt và tắt âm thanh"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "Thời gian cần thiết để cổng ngăn ồn kích hoạt, cho phép âm thanh đầu to dần"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "Thời gian giữ"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "Thời gian âm thanh được giữ sau khi mức âm lượng đã giảm xuống dưới ngưỡng"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "Thời gian cần thiết để cổng ngăn ồn kích hoạt, cho phép âm thanh nhỏ dần"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "Cổng ngăn ồn"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "Thấp"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "Điều hành"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "Cao"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "Rất cao"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "Bộ triệt ồn"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr "Độ mờ đục"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "Thiết bị"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "Chuyển thành mono"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "Ghi hình con trỏ"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "Cho phép ghi hình hoặc không ghi hình con trỏ"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "Toàn bộ màn hình"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "Màn hình {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "Không tìm thấy webcam được chọn. Đảm bảo rằng webcam đã được cắm vào."
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "Đã sử dụng"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "Lỗi không xác định"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "Ứng dụng toàn màn hình"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "Micrô mặc định"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "Âm thanh trên máy tính để bàn"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "Xuất ra âm thanh trên máy tính để bàn"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "Nghe âm thanh từ card ghi hình thông qua loa của bạn."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "Định dạng ghi hình"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "Tự động xác định cài đặt webcam phù hợp nhất"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "Tự động xác định cài đặt card ghi hình phù hợp nhất"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "Tự động tối ưu"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "Độ phân giải"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "Khung hình trên giây"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "Thẻ ghi hình"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "Thiết bị đã bị ngắt kết nối"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "Không có"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "Gỡ lỗi"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "Báo cáo sự cố webcam"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "Webcam"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "Ghi hình webcam trong bố cục của bạn. Đảm bảo rằng thiết bị được cắm vào trước khi thêm lớp này."
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "Ghi hình các cửa sổ tương tự"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "Bật cài đặt này sẽ ngăn Twitch Studio ghi hình các cửa sổ khác có tên tương tự"
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "Chụp ảnh màn hình"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "Truy cập bị từ chối"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "Đã khởi tạo"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "Chụp ứng dụng toàn màn hình"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "Cửa sổ"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "Thu kết xuất từ game"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "Luồng âm thanh của ứng dụng"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "Làm mới thiết bị"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "Đầu vào âm thanh"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "Định dạng điểm ảnh"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "Bit trên điểm ảnh"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "Kiểm tra để đảm bảo rằng bạn đã cắm webcam và webcam không bị ứng dụng khác sử dụng."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "Kiểm tra để đảm bảo rằng card ghi hình của bạn đã được cắm và không bị ứng dụng khác sử dụng."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "Tùy chọn của thiết bị"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "Bỏ kích hoạt thiết bị này khi bị ẩn."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "Thao tác này sẽ dừng ghi hình từ thiết bị này khi thiết bị không được sử dụng trong bố cục hiện tại."
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "Thu từ cửa sổ"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "Bật cài đặt này sẽ hiển thị con trỏ chuột của bạn trong ứng dụng mà bạn đang ghi hình"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "Tính tương thích"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "Ghi hình tương thích"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "Chế độ tương thích có thể cho phép bạn ghi hình ứng dụng thường không ghi hình được. Điều này có thể làm tăng mức sử dụng CPU."
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "Loa mặc định"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "Micrô"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "Nguồn chia sẻ màn hình"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "Chia sẻ màn hình"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "Ghi hình bất kỳ ứng dụng, cửa sổ, màn hình hoặc card ghi hình."
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "Chia sẻ màn hình chính"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "Tính năng này tương tự như chia sẻ màn hình, nhưng bạn có thể chia sẻ qua nhiều bố cục. Các thay đổi đối với chia sẻ màn hình chính sẽ được thể hiện trên"
+" mỗi bố cục nhờ sử dụng lớp này."
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "Văn bản"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "Hãy nhập văn bản vào đây"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "Phông"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "Thêm văn bản tùy chỉnh vào bố cục của bạn."
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "Thắt nơ"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "Vòng tròn"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "Mờ dần"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "Trái tim"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "Chong chóng"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "Xòe quạt"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "Trượt"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "Bóp méo"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "Xóa"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "Phóng to"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "Lưu hình"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "Phóng nhòe"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "Chuyển màu"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "Kẻ ô"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "Dịch chuyển"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "Đổ sụp"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "Mở cửa"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "Mơ màng"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "Mắt nhòe"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "Lật ô"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "Tan chảy"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "Biến đổi"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "Cuộn trang"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "Perlin"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "Hóa điểm ảnh"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "Màn chấm Polka"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "Hình sao"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "Ô vuông"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "Xóa ô vuông"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "Ép mỏng"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "Hoán đổi"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "Gợn sóng"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "Giọt nước rơi"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "Gió thổi"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "Cơ bản"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "Nâng cao"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "Hoạt họa"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "Chuyển cảnh"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "Được trộn"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "Trái"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "Phải"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "Giữa"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "Loa siêu trầm"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "Phía sau bên trái"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "Phía sau bên phải"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "Ở giữa bên trái"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "Ở giữa bên phải"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "Phía sau ở giữa"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "Cạnh trái"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "Cạnh phải"

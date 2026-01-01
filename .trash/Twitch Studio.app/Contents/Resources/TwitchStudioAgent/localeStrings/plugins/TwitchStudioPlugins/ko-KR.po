@@ -1,0 +1,1036 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Spotlight package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Spotlight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-03-01 11:46-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. LOC Layer Name
+#. alerts\Alerts.h:16
+msgid "Twitch Alerts"
+msgstr "Twitch 경고"
+
+#. alerts\Alerts.h:21
+msgid ""
+"Use responsive follow, subscribe, cheer, host, and raid alerts in your "
+"layouts to instantly engage with your viewers."
+msgstr "레이아웃에서 응답 가능한 팔로우, 정기구독, 응원, 호스트, 레이드 알림을 사용해 시청자와 즉시 소통하세요."
+
+#. audiodelay\AudioDelay.cpp:78
+#. blur\Blur.cpp:100
+#. border\BorderFilter.cpp:32
+#. brightnesscontrast\BrightnessContrast.cpp:94
+#. chromakey\ChromaKey.cpp:158
+#. noisegate\NoiseGate.cpp:38
+#. noisesuppressor\NoiseSuppressor.cpp:52
+#. opacity\Opacity.cpp:119
+msgid "Settings"
+msgstr "설정"
+
+#. audiodelay\AudioDelay.cpp:130
+msgid "Audio Delay in ms"
+msgstr "오디오 지연 시간(ms)"
+
+#. audiodelay\AudioDelay.cpp:134
+#. compressor\Compressor.cpp:46
+#. compressor\Compressor.cpp:57
+#. noisegate\NoiseGate.cpp:78
+#. noisegate\NoiseGate.cpp:90
+#. noisegate\NoiseGate.cpp:102
+msgid "ms"
+msgstr "ms"
+
+#. audiodelay\AudioDelay.cpp:135
+msgid "This is how long you would like to delay the audio in milliseconds"
+msgstr "원하는 밀리세컨드 단위의 오디오 지연 시간입니다."
+
+#. LOC Layer Name
+#. audiodelay\AudioDelay.h:25
+msgid "Audio Delay"
+msgstr "오디오 지연 시간"
+
+#. blur\Blur.cpp:106
+#. border\BorderFilter.cpp:35
+msgid "Size"
+msgstr "크기"
+
+#. LOC Layer Name
+#. blur\Blur.h:29
+msgid "Blur"
+msgstr "블러"
+
+#. border\BorderFilter.cpp:34
+msgid "Border Color"
+msgstr "테두리 색"
+
+#. border\BorderFilter.cpp:35
+#. border\BorderFilter.cpp:37
+msgid "px"
+msgstr "px"
+
+#. border\BorderFilter.cpp:37
+msgid "Rounding"
+msgstr "원형 정도"
+
+#. LOC Layer Name
+#. border\BorderFilter.h:28
+msgid "Border"
+msgstr "테두리"
+
+#. brightnesscontrast\BrightnessContrast.cpp:100
+msgid "Brightness"
+msgstr "밝기"
+
+#. brightnesscontrast\BrightnessContrast.cpp:111
+msgid "Contrast"
+msgstr "명암"
+
+#. LOC Layer Name
+#. brightnesscontrast\BrightnessContrast.h:30
+msgid "Brightness & Contrast"
+msgstr "밝기 및 명암"
+
+#. browsersource\BrowserSource.cpp:32
+msgid "Additional Options"
+msgstr "추가 옵션"
+
+#. browsersource\BrowserSource.cpp:38
+msgid "Custom page resolution"
+msgstr "사용자 지정 페이지 해상도"
+
+#. browsersource\BrowserSource.cpp:59
+msgid "Enable sound"
+msgstr "사운드 사용"
+
+#. browsersource\BrowserSource.cpp:66
+msgid "Reload when visible"
+msgstr "보이면 다시 로드"
+
+#. browsersource\BrowserSource.cpp:67
+msgid ""
+"Enabling this setting may reduce Twitch Studio memory usage, but will cause "
+"browser sources to reload when the scene is active"
+msgstr "이 설정을 활성화하면 Twitch Studio 메모리 사용량을 줄일 수 있지만, 장면이 활성화될 때 브라우저 소스가 다시 로드됩니다"
+
+#. browsersource\BrowserSource.cpp:74
+msgid "Webpage"
+msgstr "웹페이지"
+
+#. browsersource\BrowserSource.cpp:80
+msgid "Paste link here"
+msgstr "이곳에 링크를 붙여넣으세요"
+
+#. browsersource\BrowserSource.cpp:81
+msgid "url goes here"
+msgstr "URL 입력"
+
+#. LOC Layer Name
+#. browsersource\BrowserSource.h:21
+msgid "Browser Source"
+msgstr "브라우저 소스"
+
+#. browsersource\BrowserSource.h:26
+msgid "Embed a webpage in your scene, like Twitch.tv!"
+msgstr "Twitch.tv처럼 장면에 웹페이지를 삽입하세요!"
+
+#. browsersource\OffscreenPlugin.cpp:109
+msgid "Browser Renderer Crashed"
+msgstr "Browser Renderer 충돌"
+
+#. chromakey\ChromaKey.cpp:160
+msgid "Auto-Detect Color"
+msgstr "색 자동 감지"
+
+#. chromakey\ChromaKey.cpp:161
+msgid "Color to Remove"
+msgstr "제거할 색"
+
+#. chromakey\ChromaKey.cpp:163
+msgid "Similarity"
+msgstr "유사성"
+
+#. chromakey\ChromaKey.cpp:168
+msgid "Edge Transparency"
+msgstr "가장자리 투명도"
+
+#. chromakey\ChromaKey.cpp:179
+msgid "Edge Color Correction"
+msgstr "가장자리 색 보정"
+
+#. LOC Layer Name
+#. chromakey\ChromaKey.h:32
+msgid "Green Screen Effect"
+msgstr "그린 스크린 효과"
+
+#. colorfilter\ColorFilter.cpp:18
+msgid "Default"
+msgstr "기본값"
+
+#. colorfilter\ColorFilter.cpp:19
+msgid "Black And White"
+msgstr "흑백"
+
+#. colorfilter\ColorFilter.cpp:20
+msgid "Black And White 2"
+msgstr "흑백 2"
+
+#. colorfilter\ColorFilter.cpp:21
+msgid "Cold"
+msgstr "낮음"
+
+#. colorfilter\ColorFilter.cpp:22
+msgid "Faded"
+msgstr "서서히 사라지기"
+
+#. colorfilter\ColorFilter.cpp:23
+msgid "Faded 2"
+msgstr "서서히 사라지기 2"
+
+#. colorfilter\ColorFilter.cpp:24
+msgid "Ink"
+msgstr "잉크"
+
+#. colorfilter\ColorFilter.cpp:25
+msgid "LoFi"
+msgstr "로파이"
+
+#. colorfilter\ColorFilter.cpp:26
+msgid "Pro"
+msgstr "Pro"
+
+#. colorfilter\ColorFilter.cpp:27
+msgid "Pro 2"
+msgstr "Pro 2"
+
+#. colorfilter\ColorFilter.cpp:28
+msgid "Vibrant"
+msgstr "생생하게"
+
+#. colorfilter\ColorFilter.cpp:29
+msgid "Vintage"
+msgstr "빈티지"
+
+#. colorfilter\ColorFilter.cpp:30
+msgid "Warm"
+msgstr "중간"
+
+#. colorfilter\ColorFilter.cpp:31
+msgid "X-Ray"
+msgstr "X-Ray"
+
+#. colorfilter\ColorFilter.cpp:32
+msgid "Custom"
+msgstr "사용자 지정"
+
+#. colorfilter\ColorFilter.cpp:283
+msgid "Filter Selection"
+msgstr "필터 선택"
+
+#. LOC Layer Name
+#. colorfilter\ColorFilter.cpp:302
+#. colorfilter\ColorFilter.h:28
+msgid "Color Filter"
+msgstr "색 필터"
+
+#. colorfilter\ColorFilter.cpp:303
+#. colorfilter\ColorFilter.cpp:305
+msgid "Select color filter to apply"
+msgstr "적용할 색 필터를 선택하세요"
+
+#. colorgradient\ColorGradient.cpp:89
+#. colorinput\ColorInput.cpp:32
+msgid "Colors"
+msgstr "색"
+
+#. colorgradient\ColorGradient.cpp:91
+msgid "Top Left"
+msgstr "좌측 상단"
+
+#. colorgradient\ColorGradient.cpp:93
+msgid "Top Right"
+msgstr "우측 상단"
+
+#. colorgradient\ColorGradient.cpp:95
+msgid "Bottom Left"
+msgstr "좌측 하단"
+
+#. colorgradient\ColorGradient.cpp:97
+msgid "Bottom Right"
+msgstr "우측 하단"
+
+#. LOC Layer Name
+#. colorgradient\ColorGradient.h:35
+msgid "Color Gradient"
+msgstr "색 그라데이션"
+
+#. colorgradient\ColorGradient.h:40
+msgid ""
+"Add a color gradient to your layout when solid colors don't have enough "
+"personality for your design."
+msgstr "단색으로 디자인의 특색을 살리기에 부족하면 레이아웃에 그라데이션을 추가해보세요."
+
+#. colorinput\ColorInput.cpp:34
+#. text\Text.cpp:102
+msgid "Color"
+msgstr "색"
+
+#. LOC Layer Name
+#. colorinput\ColorInput.h:34
+msgid "Solid Color"
+msgstr "단색"
+
+#. colorinput\ColorInput.h:39
+msgid ""
+"Add a solid color to your layout to hide or enhance your other layout "
+"elements."
+msgstr "레이아웃에 단색을 추가해 다른 레이아웃 요소를 숨기거나 강조해주세요."
+
+#. compressor\Compressor.cpp:36
+#. noisegate\NoiseGate.cpp:56
+msgid "Advanced Options"
+msgstr "고급 옵션"
+
+#. compressor\Compressor.cpp:42
+#. noisegate\NoiseGate.cpp:74
+msgid "Attack Time"
+msgstr "개방 준비 시간"
+
+#. compressor\Compressor.cpp:47
+msgid "Time it takes for the compressor to fully apply when activated"
+msgstr "컴프레서가 활성화하고 완전히 적용되는 데 걸리는 시간입니다"
+
+#. compressor\Compressor.cpp:53
+#. noisegate\NoiseGate.cpp:98
+msgid "Release Time"
+msgstr "폐쇄 준비 시간"
+
+#. compressor\Compressor.cpp:58
+msgid "Time it takes for the compressor to stop applying when deactivated"
+msgstr "컴프레서가 비활성화되고 적용이 중단되는 데 걸리는 시간입니다"
+
+#. compressor\Compressor.cpp:64
+msgid "Auto make-up gain"
+msgstr "자동 증폭"
+
+#. compressor\Compressor.cpp:65
+msgid ""
+"Automatically determine how much make-up gain to apply after compressing"
+msgstr "압축 후에 적용할 증폭 크기를 자동으로 정해줍니다"
+
+#. compressor\Compressor.cpp:75
+msgid "Make-up Gain"
+msgstr "증폭"
+
+#. compressor\Compressor.cpp:79
+#. compressor\Compressor.cpp:108
+#. noisegate\NoiseGate.cpp:48
+#. noisegate\NoiseGate.cpp:66
+msgid "dB"
+msgstr "dB"
+
+#. compressor\Compressor.cpp:80
+msgid "Gain applied after compression"
+msgstr "압축 후에 적용된 증폭입니다"
+
+#. compressor\Compressor.cpp:93
+msgid "Ratio"
+msgstr "비율"
+
+#. compressor\Compressor.cpp:98
+msgid "Compression ratio when the input is above the threshold"
+msgstr "입력이 역치값을 넘어설 때의 압축 비율입니다"
+
+#. compressor\Compressor.cpp:104
+msgid "Threshold"
+msgstr "역치값"
+
+#. compressor\Compressor.cpp:109
+msgid "When the input is above this volume, the compressor activates"
+msgstr "입력이 이 크기를 초과하면 컴프레서가 작동됩니다"
+
+#. LOC Layer Name
+#. compressor\Compressor.h:21
+msgid "Compressor"
+msgstr "컴프레서"
+
+#. imagesource\ImageSource.cpp:36
+msgid "Image File"
+msgstr "이미지 파일"
+
+#. imagesource\ImageSource.cpp:42
+msgid "Choose an image"
+msgstr "이미지 선택"
+
+#. imagesource\ImageSource.cpp:43
+msgid "Images"
+msgstr "이미지"
+
+#. LOC Layer Name
+#. imagesource\ImageSource.h:24
+msgid "Image"
+msgstr "이미지"
+
+#. imagesource\ImageSource.h:29
+msgid ""
+"Place images in your layout. Most common image file types are supported. For "
+"animated .PNGs and .GIFs, use a media layer instead of this one."
+msgstr "레이아웃에 이미지를 놓으세요. 대부분의 이미지 파일 형식을 지원합니다. 애니메이션 PNG나 GIF 파일은 미디어 레이어를 사용하세요."
+
+#. LOC Layer Name
+#. media\Media.h:14
+#. media\MediaVideo.h:15
+msgid "Media"
+msgstr "미디어"
+
+#. media\Media.h:20
+#. media\MediaAudio.h:26
+#. media\MediaVideo.h:21
+msgid ""
+"Place any media files in your layout. Most common media file types are "
+"supported."
+msgstr "레이아웃에 미디어 파일을 놓으세요. 대부분의 미디어 파일 형식을 지원합니다."
+
+#. LOC Layer Name
+#. media\MediaAudio.h:20
+msgid "MediaAudio"
+msgstr "MediaAudio"
+
+#. LOC Layer Name
+#. NDI\NDIAudioSource.h:21
+#. NDI\NDISource.cpp:33
+#. NDI\NDISource.h:19
+msgid "NDI Source"
+msgstr "NDI 소스"
+
+#. NDI\NDIDevice.cpp:103
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:42
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:48
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:357
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:228
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:43
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:185
+msgid "Additional Properties"
+msgstr "추가 속성"
+
+#. NDI\NDIDevice.cpp:109
+#. NDI\NDISource.cpp:47
+msgid "Hardware Acceleration"
+msgstr "하드웨어 가속"
+
+#. NDI\NDIDevice.cpp:110
+#. NDI\NDISource.cpp:48
+msgid "For better performance displaying certain NDI sources"
+msgstr "특정 NDI 소스 표시를 위해 성능을 개선합니다"
+
+#. noisegate\NoiseGate.cpp:44
+msgid "Open Threshold"
+msgstr "개방 역치값"
+
+#. noisegate\NoiseGate.cpp:49
+msgid ""
+"When the input goes above this volume, the noise gate will deactivate and "
+"turn on the audio"
+msgstr "입력이 이 크기를 초과하면 노이즈 게이트가 비활성화되고 오디오가 켜집니다"
+
+#. noisegate\NoiseGate.cpp:62
+msgid "Hysteresis"
+msgstr "이력"
+
+#. noisegate\NoiseGate.cpp:67
+msgid ""
+"How far below the open threshold the volume can go before the noise gate "
+"activates and turn off the audio"
+msgstr "노이즈 게이트가 활성화되고 오디오가 꺼지기 전에 최대한 내려갈 수 있는 개방 역치값의 크기입니다"
+
+#. noisegate\NoiseGate.cpp:79
+msgid ""
+"How long it takes for the noise gate to deactivate, letting the input audio "
+"fade in"
+msgstr "노이즈 게이트가 비활성화되어 입력 오디오가 '페이드 인'되는 데 걸리는 시간입니다"
+
+#. noisegate\NoiseGate.cpp:86
+msgid "Hold Time"
+msgstr "개방 유지 시간"
+
+#. noisegate\NoiseGate.cpp:91
+msgid ""
+"How long the audio should stay on after the volume has dropped below the "
+"threshold"
+msgstr "볼륨이 역치값 아래로 내려간 이후 오디오가 유지되는 시간입니다"
+
+#. noisegate\NoiseGate.cpp:103
+msgid ""
+"How long it takes for the noise gate to activate, letting the audio fade out"
+msgstr "노이즈 게이트가 활성화되어 오디오가 '페이드 아웃'되는 데 걸리는 시간입니다"
+
+#. LOC Layer Name
+#. noisegate\NoiseGate.h:22
+msgid "Noise Gate"
+msgstr "노이즈 게이트"
+
+#. noisesuppressor\NoiseSuppressor.cpp:24
+msgid "Low"
+msgstr "낮음"
+
+#. noisesuppressor\NoiseSuppressor.cpp:25
+msgid "Moderate"
+msgstr "보통"
+
+#. noisesuppressor\NoiseSuppressor.cpp:26
+msgid "High"
+msgstr "높음"
+
+#. noisesuppressor\NoiseSuppressor.cpp:27
+msgid "Very High"
+msgstr "매우 높음"
+
+#. LOC Layer Name
+#. noisesuppressor\NoiseSuppressor.h:30
+msgid "Noise Suppressor"
+msgstr "노이즈 서프레서"
+
+#. LOC Layer Name
+#. opacity\Opacity.cpp:125
+#. opacity\Opacity.h:30
+msgid "Opacity"
+msgstr " 불투명"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:111
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:78
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:258
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:124
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:89
+#. platform\windows\maestro\MaestroStreamSource.cpp:106
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:299
+msgid "Device"
+msgstr "장치"
+
+#. platform\mac\audiocapture\PlatformDefaultAudioSource.cpp:117
+#. platform\mac\audiocapture\PlatformSystemAudioInput.cpp:84
+#. platform\windows\audio\PlatformDefaultAudioSource.cpp:130
+#. platform\windows\audio\PlatformSystemAudioInput.cpp:95
+msgid "Mixdown To Mono"
+msgstr "믹스다운에서 모노로"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:48
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:54
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:371
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:234
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:49
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:199
+msgid "Capture cursor"
+msgstr "커서 캡처"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.cpp:49
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.mm:55
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:372
+#. platform\windows\desktopduplicator\DuplicatorDisplay.cpp:235
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.cpp:50
+msgid "Whether the mouse cursor should be shown"
+msgstr "마우스 커서 캡처 여부"
+
+#. platform\mac\desktopduplicator\DuplicatorDisplay.h:22
+#. platform\windows\desktopduplicator\DuplicatorDisplay.h:41
+msgid "Entire Screen"
+msgstr "전체 화면"
+
+#. platform\mac\desktopduplicator\DuplicatorSelector.mm:61
+#. platform\windows\desktopduplicator\DuplicatorSelector.cpp:65
+msgid "Monitor {}"
+msgstr "모니터 {}"
+
+#. platform\mac\DeviceInitializationError.mm:12
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:66
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:137
+msgid "Selected webcam not found. Make sure it is plugged in."
+msgstr "선택한 웹캠을 찾을 수 없습니다. 연결되었는지 확인해보세요."
+
+#. platform\mac\DeviceInitializationError.mm:15
+#. platform\windows\DeviceInitializationError.cpp:18
+msgid "Already in use"
+msgstr "이미 사용 중"
+
+#. platform\mac\DeviceInitializationError.mm:18
+#. platform\windows\DeviceInitializationError.cpp:21
+msgid "Unknown error"
+msgstr "알 수 없는 오류"
+
+#. platform\mac\fullscreencapture\FullscreenCaptureDevice.h:26
+#. platform\windows\fullscreencapture\FullscreenCaptureDevice.h:25
+msgid "Fullscreen Application"
+msgstr "전체 화면 애플리케이션"
+
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:175
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:234
+msgid "Default Mic"
+msgstr "기본 마이크"
+
+#. LOC Layer Name
+#. platform\mac\macaudio\PlatformAudioDeviceSelector.cpp:185
+#. platform\mac\maestro\MaestroSelector.mm:193
+#. platformaudio\PlatformDefaultAudioSource.h:89
+#. platformaudio\PlatformSystemAudioInput.h:78
+msgid "Desktop Audio"
+msgstr "데스크톱 오디오"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:353
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:602
+msgid "Output to Desktop Audio"
+msgstr "데스크톱 오디오로 출력"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:354
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:603
+msgid "Listen to the audio from the capture card through your speakers."
+msgstr "스피커를 통해 캡처 카드의 오디오를 들으세요."
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:361
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:569
+msgid "Capture Format"
+msgstr "캡처 형식"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:369
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:613
+msgid "Automatically determine best webcam settings"
+msgstr "자동으로 가장 적합한 웹캠 설정을 찾습니다"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:370
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:615
+msgid "Automatically determine best capture card settings"
+msgstr "자동으로 가장 적합한 캡처 카드 설정을 찾습니다"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:375
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:621
+msgid "Auto Optimize"
+msgstr "자동 최적화"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:398
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:661
+msgid "Resolution"
+msgstr "해상도"
+
+#. platform\mac\mediacapture\VideoCaptureDevice.mm:418
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:692
+msgid "Frames Per Second"
+msgstr "초당 프레임"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsAuxAudioCaptureInput.h:24
+#. platform\windows\videocapture\WindowsAuxAudioCaptureInput.h:23
+msgid "Capture Card"
+msgstr "캡처 카드"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:212
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:18
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:254
+msgid "Disconnected device"
+msgstr "연결이 끓긴 장치"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:241
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:282
+#. transition\Transition.cpp:144
+#. include\plugin\helpers\Utilities.h:12
+msgid "None"
+msgstr "없음"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:276
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:323
+msgid "Debug"
+msgstr "디버그"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.cpp:282
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:329
+msgid "Report Webcam Issue"
+msgstr "웹캠 문제 보고"
+
+#. LOC Layer Name
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:27
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:30
+msgid "Webcam"
+msgstr "웹캠"
+
+#. platform\mac\videocapture\WindowsVideoCaptureInput.h:32
+#. platform\windows\videocapture\WindowsVideoCaptureInput.h:35
+msgid ""
+"Capture a webcam in your layout. Please make sure it's plugged in before "
+"adding this layer."
+msgstr "레이아웃에서 웹캠을 캡처하세요. 이 레이어에 추가하기 전에 연결되어 있는지 확인하세요."
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:363
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:191
+msgid "Capture similar windows"
+msgstr "비슷한 창 캡처"
+
+#. platform\mac\windowcapture\WindowCaptureDevice.mm:364
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:192
+msgid ""
+"Enabling this setting will prevent Twitch Studio from capturing other "
+"windows with a similar name"
+msgstr "이 설정을 활성화하면 Twitch Studio가 비슷한 이름의 다른 창을 캡처하는 걸 방지해줍니다."
+
+#. LOC Layer Name
+#. platform\windows\desktopduplicator\DesktopDuplicator.cpp:41
+#. platform\windows\desktopduplicator\DesktopDuplicator.h:24
+msgid "Desktop Capture"
+msgstr "데스크톱 캡처"
+
+#. platform\windows\DeviceInitializationError.cpp:11
+msgid "Access denied"
+msgstr "액세스 거부됨"
+
+#. platform\windows\DeviceInitializationError.cpp:14
+msgid "Already initialized"
+msgstr "이미 초기화됨"
+
+#. platform\windows\gamecapture\GameCapture.cpp:41
+msgid "Capture Fullscreen Application"
+msgstr "전체 화면 캡처 애플리케이션"
+
+#. platform\windows\gamecapture\GameCapture.cpp:70
+#. platform\windows\windowcapture\WindowCapture.cpp:59
+#. transition\Transition.cpp:93
+msgid "Window"
+msgstr "창"
+
+#. LOC Layer Name
+#. platform\windows\gamecapture\GameCapture.h:29
+msgid "Game Capture"
+msgstr "게임 캡처"
+
+#. LOC Layer Name
+#. platform\windows\maestro\MaestroStreamSource.h:26
+msgid "Application Audio Stream"
+msgstr "애플리케이션 오디오 방송"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:575
+#. platform\windows\videocapture\WindowsVideoCaptureInput.cpp:313
+msgid "Refresh Device"
+msgstr "장치 새로 고침"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:591
+msgid "Audio Input"
+msgstr "오디오 입력"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:725
+msgid "Pixel Format"
+msgstr "픽셀 형식"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:757
+msgid "Bits Per Pixel"
+msgstr "픽셀당 비트"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1398
+msgid ""
+"Double check your webcam is plugged-in and not already in use by another "
+"application."
+msgstr "웹캠이 올바로 연결되어 있는지 그리고 다른 애플리케이션에서 사용 중인지 확인하세요."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDevice.cpp:1401
+msgid ""
+"Double check your capture card is plugged-in and not already in use by "
+"another application."
+msgstr "캡처 카드가 올바로 연결되어 있는지 그리고 다른 애플리케이션에서 사용 중인지 확인하세요."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:149
+msgid "Device Options"
+msgstr "기기 옵션"
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:155
+msgid "Deactivate this device when not visible."
+msgstr "보이지 않으면 기기가 비활성화됩니다."
+
+#. platform\windows\videocapture\WindowsVideoCaptureDeviceHandle.cpp:156
+msgid ""
+"This will stop capturing from this device when it is not being used in the "
+"current layout."
+msgstr "현재 레이아웃에서 사용되지 않으면 장치에서 캡처를 중단합니다."
+
+#. LOC Layer Name
+#. platform\windows\windowcapture\WindowCapture.h:26
+msgid "Window Capture"
+msgstr "창 캡처"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:200
+msgid ""
+"Enabling this setting will display your mouse cursor in the app you are "
+"capturing"
+msgstr "이 설정을 활성화하면 캡처 중인 앱에 마우스 커서가 표시됩니다."
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:207
+msgid "Compatibility"
+msgstr "호환성"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:213
+msgid "Compatibility capture"
+msgstr "호환성 캡처"
+
+#. platform\windows\windowcapture\WindowCaptureDevice.cpp:214
+msgid ""
+"Compatibility mode may allow you to capture an app that normally doesn't "
+"work. This may increase CPU usage."
+msgstr "호환성 모드는 일반적으로 작동하지 않는 앱을 캡처할 수 있도록 해줄 수도 있습니다. CPU 사용량이 높아질 수 있습니다."
+
+#. platform\windows\windowsaudio\PlatformAudioDeviceSelector.cpp:244
+msgid "Default Speakers"
+msgstr "기본 스피커"
+
+#. LOC Layer Name
+#. platformaudio\PlatformDefaultAudioSource.h:63
+#. platformaudio\PlatformSystemAudioInput.h:56
+msgid "Microphone"
+msgstr "마이크"
+
+#. screenshare\ScreenShare.cpp:240
+#. screenshare\ScreenShare.cpp:291
+msgid "Screen Share Source"
+msgstr "화면 공유 소스"
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:92
+msgid "Screen Share"
+msgstr "화면 공유"
+
+#. screenshare\ScreenShare.h:97
+msgid "Capture any app, window, monitor, or capture card."
+msgstr "앱, 창, 모니터, 캡처 카드를 캡처하세요."
+
+#. LOC Layer Name
+#. screenshare\ScreenShare.h:114
+msgid "Main Screen Share"
+msgstr "메인 화면 공유"
+
+#. screenshare\ScreenShare.h:120
+msgid ""
+"This is similar to screen share but can be shared across multiple layouts. "
+"Changes to your main screen share will be reflected on each layout using "
+"this layer."
+msgstr "화면 공유와 비슷하지만, 여러 레이아웃에서 공유할 수 있습니다. 기본 화면 공유로 변경하면 이 레이어를 사용하는 각 레이어에 반영됩니다."
+
+#. LOC Layer Name
+#. text\Text.cpp:70
+#. text\Text.h:25
+msgid "Text"
+msgstr "텍스트"
+
+#. text\Text.cpp:72
+msgid "Put some text here"
+msgstr "텍스트를 입력하세요"
+
+#. text\Text.cpp:88
+msgid "Font"
+msgstr "폰트"
+
+#. text\Text.h:30
+msgid "Add customizable text to your layout."
+msgstr "레이아웃에 사용자 지정이 가능한 텍스트를 추가하세요."
+
+#. transition\Transition.cpp:86
+msgid "Bowtie"
+msgstr "나비넥타이"
+
+#. transition\Transition.cpp:87
+msgid "Circle"
+msgstr "원"
+
+#. transition\Transition.cpp:88
+msgid "Fade"
+msgstr "밝기 변화"
+
+#. transition\Transition.cpp:89
+msgid "Heart"
+msgstr "하트"
+
+#. transition\Transition.cpp:90
+msgid "Pinwheel"
+msgstr "바람개비"
+
+#. transition\Transition.cpp:91
+msgid "Radial/Angular"
+msgstr "반시계"
+
+#. transition\Transition.cpp:92
+msgid "Slide"
+msgstr "슬라이드"
+
+#. transition\Transition.cpp:94
+msgid "Warp"
+msgstr "왜곡"
+
+#. transition\Transition.cpp:95
+msgid "Wipe"
+msgstr "닦아내기"
+
+#. transition\Transition.cpp:96
+msgid "Zoom"
+msgstr "확대/축소"
+
+#. transition\Transition.cpp:103
+msgid "Burn"
+msgstr "연소"
+
+#. transition\Transition.cpp:104
+msgid "Cross zoom"
+msgstr "교차 확대"
+
+#. transition\Transition.cpp:105
+msgid "Color phase"
+msgstr "색상 변환"
+
+#. transition\Transition.cpp:106
+msgid "Crosshatch"
+msgstr "그물"
+
+#. transition\Transition.cpp:107
+msgid "Displacement"
+msgstr "변위"
+
+#. transition\Transition.cpp:108
+msgid "Doom"
+msgstr "파괴"
+
+#. transition\Transition.cpp:109
+msgid "Doorway"
+msgstr "문"
+
+#. transition\Transition.cpp:110
+msgid "Dreamy"
+msgstr "꿈"
+
+#. transition\Transition.cpp:111
+msgid "Flyeye"
+msgstr "곤충눈"
+
+#. transition\Transition.cpp:112
+msgid "Grid flip"
+msgstr "모눈 넘기기"
+
+#. transition\Transition.cpp:113
+msgid "Melt"
+msgstr "녹아내리기"
+
+#. transition\Transition.cpp:114
+msgid "Morph"
+msgstr "모핑"
+
+#. transition\Transition.cpp:115
+msgid "Page curl"
+msgstr "벗겨내기"
+
+#. transition\Transition.cpp:116
+msgid "Perlin"
+msgstr "번짐"
+
+#. transition\Transition.cpp:117
+msgid "Pixelize"
+msgstr "픽셀"
+
+#. transition\Transition.cpp:118
+msgid "Polka dot curtain"
+msgstr "물방울무늬 커튼"
+
+#. transition\Transition.cpp:119
+msgid "Star"
+msgstr "별"
+
+#. transition\Transition.cpp:120
+msgid "Squares"
+msgstr "사각형"
+
+#. transition\Transition.cpp:121
+msgid "Square wipe"
+msgstr "사각형 닦아내기"
+
+#. transition\Transition.cpp:122
+msgid "Squeeze"
+msgstr "압축"
+
+#. transition\Transition.cpp:123
+msgid "Swap"
+msgstr "교체"
+
+#. transition\Transition.cpp:124
+msgid "Ripple"
+msgstr "물결"
+
+#. transition\Transition.cpp:125
+msgid "Water drop"
+msgstr "물방울"
+
+#. transition\Transition.cpp:126
+msgid "Wind"
+msgstr "바람"
+
+#. transition\Transition.cpp:146
+msgid "Basic"
+msgstr "기본"
+
+#. transition\Transition.cpp:147
+msgid "Advanced"
+msgstr "고급"
+
+#. transition\Transition.cpp:256
+msgid "Animation"
+msgstr "애니메이션"
+
+#. transition\Transition.cpp:273
+msgid "Transition"
+msgstr "전환"
+
+#. include\plugin\helpers\Utilities.h:14
+msgid "Mixed"
+msgstr "혼합"
+
+#. include\plugin\helpers\Utilities.h:16
+msgid "Left"
+msgstr "왼쪽"
+
+#. include\plugin\helpers\Utilities.h:18
+msgid "Right"
+msgstr "오른쪽"
+
+#. include\plugin\helpers\Utilities.h:20
+msgid "Center"
+msgstr "중앙"
+
+#. include\plugin\helpers\Utilities.h:22
+msgid "Subwoofer"
+msgstr "서브우퍼"
+
+#. include\plugin\helpers\Utilities.h:24
+msgid "Left Rear"
+msgstr "왼쪽 뒤"
+
+#. include\plugin\helpers\Utilities.h:26
+msgid "Right Rear"
+msgstr "오른쪽 뒤"
+
+#. include\plugin\helpers\Utilities.h:28
+msgid "Left Center"
+msgstr "왼쪽 중앙"
+
+#. include\plugin\helpers\Utilities.h:30
+msgid "Right Center"
+msgstr "오른쪽 중앙"
+
+#. include\plugin\helpers\Utilities.h:32
+msgid "Center Rear"
+msgstr "중앙 뒤"
+
+#. include\plugin\helpers\Utilities.h:34
+msgid "Left Side"
+msgstr "왼쪽"
+
+#. include\plugin\helpers\Utilities.h:36
+msgid "Right Side"
+msgstr "오른쪽"
