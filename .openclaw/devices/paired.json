@@ -1,0 +1,133 @@
+{
+  "e9f7b7691d7754d9e91682655cff10d2f9ce8623f7628cb22345fa910fc4a87e": {
+    "deviceId": "e9f7b7691d7754d9e91682655cff10d2f9ce8623f7628cb22345fa910fc4a87e",
+    "publicKey": "eKxoM9Tj8gH7aYfTw8f4MwVTBV4905LMZwdvib-xfUQ",
+    "platform": "darwin",
+    "clientId": "cli",
+    "clientMode": "probe",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.pairing",
+      "operator.read",
+      "operator.admin"
+    ],
+    "approvedScopes": [
+      "operator.pairing",
+      "operator.read",
+      "operator.admin"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "P5clPgDPmgFu4Nwga_bd9cUwigO8QRj_mMFH5_VTh6Q",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1778709376684,
+        "rotatedAtMs": 1778798079434,
+        "lastUsedAtMs": 1781835706106
+      }
+    },
+    "createdAtMs": 1778709376684,
+    "approvedAtMs": 1778798079434,
+    "lastSeenAtMs": 1783742805786,
+    "lastSeenReason": "connect",
+    "displayName": "OpenClaw MCP"
+  },
+  "e40278a94d3e3cd9ee721477a6797106c27f496caab2eeccc521f340f7f3617f": {
+    "deviceId": "e40278a94d3e3cd9ee721477a6797106c27f496caab2eeccc521f340f7f3617f",
+    "publicKey": "Px2tHi0tb55WpshHcc5lomk6RSNn0PN_OStT-ZyUkDE",
+    "displayName": "Pixel 10 Pro",
+    "platform": "android",
+    "deviceFamily": "Android",
+    "clientId": "openclaw-android",
+    "clientMode": "node",
+    "role": "node",
+    "roles": [
+      "node",
+      "operator"
+    ],
+    "scopes": [
+      "operator.approvals",
+      "operator.read",
+      "operator.talk.secrets",
+      "operator.write"
+    ],
+    "approvedScopes": [
+      "operator.approvals",
+      "operator.read",
+      "operator.talk.secrets",
+      "operator.write"
+    ],
+    "tokens": {
+      "node": {
+        "token": "QWAFkAElJrQOQAhhgZ1z6Cc82eBTk3FQvCADSemY7Vw",
+        "role": "node",
+        "scopes": [],
+        "createdAtMs": 1783060336602,
+        "lastUsedAtMs": 1783560832346
+      },
+      "operator": {
+        "token": "1_Kt02_Q39VdMxjzl3gaQDo7S7uCEC4c5N4hq-EKPBA",
+        "role": "operator",
+        "scopes": [
+          "operator.approvals",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "createdAtMs": 1783060336602,
+        "lastUsedAtMs": 1783560832377
+      }
+    },
+    "createdAtMs": 1783060336602,
+    "approvedAtMs": 1783060336602,
+    "lastSeenAtMs": 1783560832821,
+    "lastSeenReason": "connect",
+    "remoteIp": "100.68.197.104"
+  },
+  "42b2bc8c176ca2463d33318f9b702fbc828a5243fc3227ad85033c95b888946f": {
+    "deviceId": "42b2bc8c176ca2463d33318f9b702fbc828a5243fc3227ad85033c95b888946f",
+    "publicKey": "rXRk3sYa3_ew5Sy7-7M8KFLFsOU3QYf2rB_VcmDq4I4",
+    "platform": "obsidian",
+    "clientId": "gateway-client",
+    "clientMode": "ui",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.write",
+      "operator.read"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.write",
+      "operator.read"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "RwK4kvCVe_iWFxTCsXtk1wQSCv2pRQnkso9rouqwAGM",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1783096676928
+      }
+    },
+    "createdAtMs": 1783096676928,
+    "approvedAtMs": 1783096676928,
+    "lastSeenAtMs": 1783689934956,
+    "lastSeenReason": "connect",
+    "remoteIp": "100.73.185.81"
+  }
+}

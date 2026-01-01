@@ -1,0 +1,773 @@
+{
+  "agent:main:main": {
+    "sessionId": "47625175-d520-4513-9332-e79e144f97c9",
+    "updatedAt": 1783501740930,
+    "sessionStartedAt": 1783478547202,
+    "lastInteractionAt": 1783501740930,
+    "systemSent": true,
+    "abortedLastRun": false,
+    "usageFamilyKey": "agent:main:main",
+    "usageFamilySessionIds": [
+      "ccbb73bb-f12c-497e-8868-13d5080274bd",
+      "332869c1-51c5-48ea-b25f-b5543692d581",
+      "2e69b066-5ea4-4cb1-9963-8fc99fdcf9ea",
+      "5c682b11-c36c-4a3b-b948-f441efa1a03b",
+      "3586054c-ce75-4fc2-a0df-bb93b41be549",
+      "236e3ef9-b99a-4cc3-9462-890057c6cc09",
+      "4768b2a4-c385-4aa4-8bd6-702167268dbe",
+      "a9d6cc5e-c3cc-4635-94fe-ea4a69c2bfab",
+      "f6e7b1a1-96a8-4a5f-8962-1a1b1ecd5b48",
+      "f68eb067-7460-47eb-b677-167cc5421179",
+      "12fa5df0-6215-4bb1-87db-5c77137fa443",
+      "cedfff18-8147-494e-9fcf-16e58e71e7f3",
+      "47625175-d520-4513-9332-e79e144f97c9"
+    ],
+    "modelOverride": "mistral-small-latest",
+    "providerOverride": "mistral",
+    "modelOverrideSource": "user",
+    "chatType": "direct",
+    "route": {
+      "channel": "webchat"
+    },
+    "deliveryContext": {
+      "channel": "webchat"
+    },
+    "lastChannel": "webchat",
+    "origin": {
+      "provider": "webchat",
+      "surface": "webchat",
+      "chatType": "direct",
+      "label": "Pixel 10 Pro"
+    },
+    "compactionCount": 0,
+    "totalTokens": 107653,
+    "totalTokensFresh": true,
+    "sessionFile": "/Users/logan/.openclaw/agents/main/sessions/47625175-d520-4513-9332-e79e144f97c9.jsonl",
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "1password",
+          "requiredEnv": []
+        },
+        {
+          "name": "apple-notes",
+          "requiredEnv": []
+        },
+        {
+          "name": "blogwatcher",
+          "requiredEnv": []
+        },
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "canvas"
+        },
+        {
+          "name": "clawhub"
+        },
+        {
+          "name": "diagram-maker"
+        },
+        {
+          "name": "gh-issues",
+          "primaryEnv": "GH_TOKEN",
+          "requiredEnv": []
+        },
+        {
+          "name": "gifgrep",
+          "requiredEnv": []
+        },
+        {
+          "name": "github",
+          "requiredEnv": []
+        },
+        {
+          "name": "gog",
+          "requiredEnv": []
+        },
+        {
+          "name": "healthcheck"
+        },
+        {
+          "name": "mcporter",
+          "requiredEnv": []
+        },
+        {
+          "name": "meme-maker",
+          "requiredEnv": []
+        },
+        {
+          "name": "nano-pdf",
+          "requiredEnv": []
+        },
+        {
+          "name": "node-connect"
+        },
+        {
+          "name": "node-inspect-debugger",
+          "requiredEnv": []
+        },
+        {
+          "name": "openhue",
+          "requiredEnv": []
+        },
+        {
+          "name": "oracle",
+          "requiredEnv": []
+        },
+        {
+          "name": "python-debugpy",
+          "requiredEnv": []
+        },
+        {
+          "name": "session-logs",
+          "requiredEnv": []
+        },
+        {
+          "name": "skill-creator"
+        },
+        {
+          "name": "songsee",
+          "requiredEnv": []
+        },
+        {
+          "name": "spike"
+        },
+        {
+          "name": "taskflow"
+        },
+        {
+          "name": "taskflow-inbox-triage"
+        },
+        {
+          "name": "things-mac",
+          "requiredEnv": []
+        },
+        {
+          "name": "video-frames",
+          "requiredEnv": []
+        },
+        {
+          "name": "weather"
+        },
+        {
+          "name": "xurl",
+          "requiredEnv": []
+        }
+      ],
+      "version": 1783499431325,
+      "promptFormatVersion": 1,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "0394c8472da342de0092d5e5ba9d4e367e9cf78f03f2a4ecb252ae38e72f8da3",
+        "bytes": 9440
+      }
+    },
+    "status": "failed",
+    "startedAt": 1783500999983,
+    "modelProvider": "mistral",
+    "model": "mistral-small-latest",
+    "contextTokens": 262144,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1783500758250,
+      "sessionId": "47625175-d520-4513-9332-e79e144f97c9",
+      "sessionKey": "agent:main:main",
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "workspaceDir": "/Users/logan/IDAHO-VAULT/.openclaw/workspace",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 36013,
+        "hash": "1664af4ab7485655e76cbefd0e280898b649f12cdccd13e29318c473e6267b96",
+        "projectContextChars": 11483,
+        "nonProjectContextChars": 24530
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/Users/logan/IDAHO-VAULT/.openclaw/workspace/AGENTS.md",
+          "missing": false,
+          "rawChars": 7789,
+          "injectedChars": 7789,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/Users/logan/IDAHO-VAULT/.openclaw/workspace/SOUL.md",
+          "missing": false,
+          "rawChars": 1797,
+          "injectedChars": 1797,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/Users/logan/IDAHO-VAULT/.openclaw/workspace/TOOLS.md",
+          "missing": false,
+          "rawChars": 910,
+          "injectedChars": 910,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/Users/logan/IDAHO-VAULT/.openclaw/workspace/IDENTITY.md",
+          "missing": false,
+          "rawChars": 203,
+          "injectedChars": 203,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/Users/logan/IDAHO-VAULT/.openclaw/workspace/USER.md",
+          "missing": false,
+          "rawChars": 341,
+          "injectedChars": 341,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/Users/logan/IDAHO-VAULT/.openclaw/workspace/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 243,
+          "injectedChars": 243,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 9438,
+        "hash": "927c26a65d33d8cc26006abffd8d92caa7b7a0ad641f2ecc6c0b9e82282e7efd",
+        "entries": [
+          {
+            "name": "1password",
+            "blockChars": 295
+          },
+          {
+            "name": "apple-notes",
+            "blockChars": 293
+          },
+          {
+            "name": "blogwatcher",
+            "blockChars": 274
+          },
+          {
+            "name": "browser-automation",
+            "blockChars": 371
+          },
+          {
+            "name": "canvas",
+            "blockChars": 289
+          },
+          {
+            "name": "clawhub",
+            "blockChars": 324
+          },
+          {
+            "name": "diagram-maker",
+            "blockChars": 297
+          },
+          {
+            "name": "gh-issues",
+            "blockChars": 320
+          },
+          {
+            "name": "gifgrep",
+            "blockChars": 274
+          },
+          {
+            "name": "github",
+            "blockChars": 291
+          },
+          {
+            "name": "gog",
+            "blockChars": 263
+          },
+          {
+            "name": "healthcheck",
+            "blockChars": 309
+          },
+          {
+            "name": "mcporter",
+            "blockChars": 297
+          },
+          {
+            "name": "meme-maker",
+            "blockChars": 282
+          },
+          {
+            "name": "nano-pdf",
+            "blockChars": 265
+          },
+          {
+            "name": "node-connect",
+            "blockChars": 312
+          },
+          {
+            "name": "node-inspect-debugger",
+            "blockChars": 308
+          },
+          {
+            "name": "openhue",
+            "blockChars": 253
+          },
+          {
+            "name": "oracle",
+            "blockChars": 311
+          },
+          {
+            "name": "python-debugpy",
+            "blockChars": 296
+          },
+          {
+            "name": "session-logs",
+            "blockChars": 284
+          },
+          {
+            "name": "skill-creator",
+            "blockChars": 290
+          },
+          {
+            "name": "songsee",
+            "blockChars": 282
+          },
+          {
+            "name": "spike",
+            "blockChars": 282
+          },
+          {
+            "name": "taskflow",
+            "blockChars": 312
+          },
+          {
+            "name": "taskflow-inbox-triage",
+            "blockChars": 322
+          },
+          {
+            "name": "things-mac",
+            "blockChars": 304
+          },
+          {
+            "name": "video-frames",
+            "blockChars": 260
+          },
+          {
+            "name": "weather",
+            "blockChars": 320
+          },
+          {
+            "name": "xurl",
+            "blockChars": 311
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 32826,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "summaryHash": "f8a1d7cf1ecfe02b1b5865c93387e6a5891e5079117b4fe18614b6f912521727",
+            "schemaChars": 304,
+            "schemaHash": "134f19bcabe3e29d63c5cebb38f1d2556759fd08adad6bc90a4b4d3cd1fb8441",
+            "propertiesCount": 3
+          },
+          {
+            "name": "edit",
+            "summaryChars": 326,
+            "summaryHash": "c498a85576e187d069e8e8ea4f70f81bddd57829600d385ef61c4359fd634c9e",
+            "schemaChars": 834,
+            "schemaHash": "457e8bb9f800b21be76c4fd8c0e3078bf07ee9bf93ac82f39944c171bd8f6d84",
+            "propertiesCount": 2
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "summaryHash": "cdb1c46027b22d1f1b923b47bfe297821d9fe589a9f9d92994961948060a4d89",
+            "schemaChars": 225,
+            "schemaHash": "e98a2484f667cf7c22d76ca103bf2022bf9113dc63fe38b899e71c328cb1e833",
+            "propertiesCount": 2
+          },
+          {
+            "name": "apply_patch",
+            "summaryChars": 132,
+            "summaryHash": "432bf38688a4f011d2b765a441ac07e1fdfa9faf2051679adee04abcd9332d93",
+            "schemaChars": 153,
+            "schemaHash": "05521268363ff4f191472c90d69ef08a503ba9acf1d2febc50b3ee68db32ab65",
+            "propertiesCount": 1
+          },
+          {
+            "name": "exec",
+            "summaryChars": 539,
+            "summaryHash": "4825198988fbfa8ebf5c2a8fbe3946da0be639b1e3b737ceaa4364195bba3f04",
+            "schemaChars": 1283,
+            "schemaHash": "2608ea36cf51376859b7204cda1bf1a2507134eb542097b9e8dbc8af617f216b",
+            "propertiesCount": 12
+          },
+          {
+            "name": "process",
+            "summaryChars": 456,
+            "summaryHash": "55297e65d460e0e1e06e7fad4cedb75ffda8fac9fa8b10aa06d6cead3c5a76ea",
+            "schemaChars": 1074,
+            "schemaHash": "a2d30a25569f409d7e8539844c89a088044535388b24031d014577b96ed27c5c",
+            "propertiesCount": 12
+          },
+          {
+            "name": "cron",
+            "summaryChars": 3820,
+            "summaryHash": "d3bc0032e9c0ba71e5983ee4d06bd4b70ea5170dcb5d85fbff1bd71f01b070f4",
+            "schemaChars": 8705,
+            "schemaHash": "830efafdf26c1cd1c32452d2baea3b8fc0c7b7b7269d9ab0a503aded48f88ab1",
+            "propertiesCount": 15
+          },
+          {
+            "name": "image_generate",
+            "summaryChars": 468,
+            "summaryHash": "d093313d17509b72795516c6ad7c92a9f1e8c7943239d570fd81347dc2557424",
+            "schemaChars": 2264,
+            "schemaHash": "1ff0d91a2a16769e27d71721f3307059944254c0567f9db718fe90e1665b088d",
+            "propertiesCount": 16
+          },
+          {
+            "name": "music_generate",
+            "summaryChars": 524,
+            "summaryHash": "67e4d3d73cbc844f2cc2ffb16cbbe3a6d4a58ec88a8cbe0bd0106515b6fec638",
+            "schemaChars": 1015,
+            "schemaHash": "e03b05b5176641e4edd24ddba66653b5f808eae6ab53c48c4c0d8cbe429bb577",
+            "propertiesCount": 10
+          },
+          {
+            "name": "video_generate",
+            "summaryChars": 307,
+            "summaryHash": "59fd08c3f2947e0394c7d1aae5219763bf201537bef536228c6c4fd63724e415",
+            "schemaChars": 2042,
+            "schemaHash": "ec3a2b299579c1c85d5cb3d5b18e1185c6bb62ca128aa508692098174393cb35",
+            "propertiesCount": 18
+          },
+          {
+            "name": "get_goal",
+            "summaryChars": 71,
+            "summaryHash": "58dea7906d9e17e5f89a75fea24597ee068d8a56af824370dc27f8501374d6e3",
+            "schemaChars": 33,
+            "schemaHash": "8243f0af367f188a376f2c17b5eabe872a2f7a979813e0d4e2be6d594c2aa259",
+            "propertiesCount": 0
+          },
+          {
+            "name": "create_goal",
+            "summaryChars": 155,
+            "summaryHash": "f01e3a63d673a410ba55213ce6bd3fa2b0d2279e8e780c18aa0cb5aa991b29b3",
+            "schemaChars": 267,
+            "schemaHash": "27ee794432736471bd76390e236cc7d7e98f8469a02656e7a27109041eea0f8c",
+            "propertiesCount": 2
+          },
+          {
+            "name": "update_goal",
+            "summaryChars": 212,
+            "summaryHash": "285201690e5f2456b4cdcd252ff391709b84d69538df61bad694d3c0cfc19958",
+            "schemaChars": 207,
+            "schemaHash": "c37894492eedfad02f1e7fe1488900765bfe547f3b3f34cefbab4f7f57441c2c",
+            "propertiesCount": 2
+          },
+          {
+            "name": "skill_workshop",
+            "summaryChars": 171,
+            "summaryHash": "577c1d2b8f56bf3e9dd5e00463bbce8b8bf4cf201da9b21b588dcaa3bc6ed8cf",
+            "schemaChars": 2273,
+            "schemaHash": "15481d6889a320a46728ee32304f0a2b510c0bcf77d445052c1ef2fa5dd5368b",
+            "propertiesCount": 13
+          },
+          {
+            "name": "update_plan",
+            "summaryChars": 163,
+            "summaryHash": "ea18cc44224e849c68cdf0a4839c295c1b20daf2699e2fc2be4c4e1552327455",
+            "schemaChars": 489,
+            "schemaHash": "50cb08b8a29e72637eb6720e6f5f3786783824537574f05ee9ae7a5f4ecacc4b",
+            "propertiesCount": 2
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 435,
+            "schemaHash": "c29c6b82c36a2d95a88c8944f129929b2621ee2af6d17b2ab101d4d7e9633d89",
+            "propertiesCount": 9
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 162,
+            "schemaHash": "ac33b8af2252262afe479236046f5a04bc018f1fcf24d1a8bf32743f0e867598",
+            "propertiesCount": 3
+          },
+          {
+            "name": "sessions_send",
+            "summaryChars": 282,
+            "summaryHash": "061e9ef3487676bb2a4fd4c0336bd973aaab5eea0725e7443c4cb17518cd1e78",
+            "schemaChars": 275,
+            "schemaHash": "f1fbaa412fe6b6aee102234c87c5aa140f39c9086f9bae6e1e9691309a602ffb",
+            "propertiesCount": 5
+          },
+          {
+            "name": "sessions_spawn",
+            "summaryChars": 578,
+            "summaryHash": "c75061234ba01a4eb29ca223c1c63a44935e9e555ef2ca280722ba9e844db86d",
+            "schemaChars": 1151,
+            "schemaHash": "9a91c7668463da8a66386260ce2ae97e7efe3bb93b9b6f03ac85102c354457e1",
+            "propertiesCount": 15
+          },
+          {
+            "name": "sessions_yield",
+            "summaryChars": 79,
+            "summaryHash": "f3782fc41c1522657e1d3494f486a2df998fed38a6b89dcf7f6934fb41424320",
+            "schemaChars": 60,
+            "schemaHash": "b1c4c753820bc3096d85ef7a266a14c9fbe12450536db58076b75bb61d14dbbb",
+            "propertiesCount": 1
+          },
+          {
+            "name": "subagents",
+            "summaryChars": 132,
+            "summaryHash": "1c2ffd38549c0444b118d43736fc4b875ea1aaabc446bbf8bc1fc4ee9180cca4",
+            "schemaChars": 122,
+            "schemaHash": "c4a241d2c3d46ba7985abfce4d3fcd63298ce81f89d49183c8f3d584c48d0c33",
+            "propertiesCount": 2
+          },
+          {
+            "name": "session_status",
+            "summaryChars": 278,
+            "summaryHash": "71177e543dc6235bad4b1a26761995681dcec27ab58dcb4f4f8a7fc9a7b2b5aa",
+            "schemaChars": 89,
+            "schemaHash": "d2995f3d69d126e98ac93eec3c2a9fe5556925bd7979a8e4b6b5a2bf62d329dd",
+            "propertiesCount": 2
+          },
+          {
+            "name": "web_search",
+            "summaryChars": 65,
+            "summaryHash": "b38e9b3c079beaa988d3c576303660b91a55c2e72f56351da04160529173273f",
+            "schemaChars": 991,
+            "schemaHash": "3879e368875d824b14e0e683f81408824e9a2a5850fa2f8514a68caebda54d18",
+            "propertiesCount": 12
+          },
+          {
+            "name": "web_fetch",
+            "summaryChars": 93,
+            "summaryHash": "8875afbb51bd63673e5e6836ca31eeda73914a464862665cd73b346e28d28fd5",
+            "schemaChars": 317,
+            "schemaHash": "d2d8ad58a1b84d849dd16142282aff6c5606f7b0e3d08405e1b740a6a79e6bcc",
+            "propertiesCount": 3
+          },
+          {
+            "name": "image",
+            "summaryChars": 119,
+            "summaryHash": "0eae16e4e16f86cc74ea64bdd48812b0a1d86577fee36dc4cf2c6e7974c83ef6",
+            "schemaChars": 350,
+            "schemaHash": "49bb766071c935edca8c2d0df47fc2109bbffe3d4ba32d0b19fe90ec873736ce",
+            "propertiesCount": 6
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 250,
+            "schemaHash": "088cd2a3d3a47b251429ff7c56844cdedd1c45c3af0fa8bfaf7aa795766976bf",
+            "propertiesCount": 4
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 241,
+            "schemaHash": "78f5d58460a82f9104deebad2f1873a8cde05d1ce7328b3ba4da6e994653e70a",
+            "propertiesCount": 4
+          },
+          {
+            "name": "obsidian__append_to_active_file",
+            "summaryChars": 53,
+            "summaryHash": "8e17b648da950ba4bee15faed4c3c89bd9170bd1d23690cac79ce72c8a0a2af8",
+            "schemaChars": 83,
+            "schemaHash": "8516d2e547e18ff7526a3e32c5ca406b8f0cb7760e8075b392e139be608c02df",
+            "propertiesCount": 1
+          },
+          {
+            "name": "obsidian__append_to_vault_file",
+            "summaryChars": 41,
+            "summaryHash": "6224dbd99e301421b70416c288f412a09e45994d90835ef127c92f0af4aa6f7d",
+            "schemaChars": 123,
+            "schemaHash": "5932e3f5a138ee34e2bec736c9a7152895674108f8d66773827950ceb4a10f2a",
+            "propertiesCount": 2
+          },
+          {
+            "name": "obsidian__create_vault_file",
+            "summaryChars": 58,
+            "summaryHash": "569bd7b46b72432f4fa51d2830c6d3f6c42b5ccc200559f3296b140d634e94de",
+            "schemaChars": 123,
+            "schemaHash": "5932e3f5a138ee34e2bec736c9a7152895674108f8d66773827950ceb4a10f2a",
+            "propertiesCount": 2
+          },
+          {
+            "name": "obsidian__delete_active_file",
+            "summaryChars": 45,
+            "summaryHash": "21aba92ee1a2d911bc21d4ae9eeb174e5a2c93e3a147e1311bc18866ecc68264",
+            "schemaChars": 59,
+            "schemaHash": "0913dbf9f2d7cac8ba580f4c93377bc87961d84b03a3f6bfa63ea1f9c623bb15",
+            "propertiesCount": 0
+          },
+          {
+            "name": "obsidian__delete_vault_file",
+            "summaryChars": 30,
+            "summaryHash": "5d10cdf11d98c95c9c1159345d4263338b6d2b6903ca96a551565b44460df0d8",
+            "schemaChars": 85,
+            "schemaHash": "3d588aadce510216cf1a0998b8d09bfad8040ef60bef8f0b1f04c8344d559b36",
+            "propertiesCount": 1
+          },
+          {
+            "name": "obsidian__execute_template",
+            "summaryChars": 53,
+            "summaryHash": "92eb66a781a149bbbbf4bc5ffad1e8ef9c7e466ce984a6740ae4be2e01ed22a9",
+            "schemaChars": 378,
+            "schemaHash": "d2a7d37df05d31a14957339ac54dc9f18f4ca529ef28075d5adaf22bef14873b",
+            "propertiesCount": 4
+          },
+          {
+            "name": "obsidian__fetch",
+            "summaryChars": 215,
+            "summaryHash": "8ed78acd8e3bf27cf331bb74ba441c6969a3850b6da8a72c7e1b93937c4a53bc",
+            "schemaChars": 323,
+            "schemaHash": "14c2e6387198d9943b340015e11e66bca6c04db7cae33fe8c016128345e7bcdb",
+            "propertiesCount": 4
+          },
+          {
+            "name": "obsidian__get_active_file",
+            "summaryChars": 160,
+            "summaryHash": "cb6964edc61fcf6e43af6c1a1c9efa12d09c417c76d09f5855b91cdc474eca91",
+            "schemaChars": 91,
+            "schemaHash": "1bc552c7cf8b56e571d882928faeba1ded5e3cba02bd807ccc45c59aab97e0fd",
+            "propertiesCount": 1
+          },
+          {
+            "name": "obsidian__get_server_info",
+            "summaryChars": 149,
+            "summaryHash": "66f4b5e2bbc5b1597f0d29a2e8db65d7c1b3edf8f359e5ae21e06b996b6d39b1",
+            "schemaChars": 59,
+            "schemaHash": "0913dbf9f2d7cac8ba580f4c93377bc87961d84b03a3f6bfa63ea1f9c623bb15",
+            "propertiesCount": 0
+          },
+          {
+            "name": "obsidian__get_vault_file",
+            "summaryChars": 42,
+            "summaryHash": "5717b8457accd635e0d4db8b12c830c7e194951b212d47a0a7693364b365bcb1",
+            "schemaChars": 144,
+            "schemaHash": "bbc17facc39d2d69e2771127b835ec7c80689780fdd5b7ecce4a53b7489318a5",
+            "propertiesCount": 2
+          },
+          {
+            "name": "obsidian__list_vault_files",
+            "summaryChars": 75,
+            "summaryHash": "89fedd3ef664f7f1f7a4993131e348096d770b0f497c0f94feaf20244053e94c",
+            "schemaChars": 62,
+            "schemaHash": "ae07681af650e617996a0ee3a2bff6f29ccab175828cbfaecc0a9df4db81d6ae",
+            "propertiesCount": 1
+          },
+          {
+            "name": "obsidian__patch_active_file",
+            "summaryChars": 113,
+            "summaryHash": "44afad12fc81503e065fffb5a324c28c6c3b56d42cfd2ee2dda138ef829aadde",
+            "schemaChars": 2185,
+            "schemaHash": "ad301c246007b590512781649cbabcd880755333f8267d0cad32da5e2d97c6fe",
+            "propertiesCount": 7
+          },
+          {
+            "name": "obsidian__patch_vault_file",
+            "summaryChars": 96,
+            "summaryHash": "56e556c53f995edd5c8ba8cb1754d2fecf67b85d0ac2cdfed7136e82ca387303",
+            "schemaChars": 2225,
+            "schemaHash": "d97a4fe85a676671a3fa9f2422eeec90408701a907cc006c51bb35aaa42b48e9",
+            "propertiesCount": 8
+          },
+          {
+            "name": "obsidian__prompts_get",
+            "summaryChars": 87,
+            "summaryHash": "988e4135ed7386747941b66a46b389d1806e4f6592c102a8838417627ddd6c25",
+            "schemaChars": 177,
+            "schemaHash": "6dab2e3539ad21ebb5401c191837d8bd6cd4d60e8380a59b364c1fbe3ca2e306",
+            "propertiesCount": 2
+          },
+          {
+            "name": "obsidian__prompts_list",
+            "summaryChars": 93,
+            "summaryHash": "209dba9682acae95438e3bfe2cac0433ddbcd661d93f0e07761b5c93c8ae356e",
+            "schemaChars": 33,
+            "schemaHash": "8243f0af367f188a376f2c17b5eabe872a2f7a979813e0d4e2be6d594c2aa259",
+            "propertiesCount": 0
+          },
+          {
+            "name": "obsidian__search_vault",
+            "summaryChars": 87,
+            "summaryHash": "0859b5326a1198bd33b2a6baec3ad058d4eff9054ef1e539ecc235db1ad18a34",
+            "schemaChars": 158,
+            "schemaHash": "627eae9bc3ec09ec27f5bdc819a6487fd933ac02e94f2c7b17e483490c8e871f",
+            "propertiesCount": 2
+          },
+          {
+            "name": "obsidian__search_vault_simple",
+            "summaryChars": 43,
+            "summaryHash": "6a4e21ae0fdfdac9719ed7ff9a6d0dcde5a04943126acb1e1973b1e6d6874433",
+            "schemaChars": 113,
+            "schemaHash": "96e2884b7a519bcf1dcc6d64b5565a5844cdfd2d41f7c331cc59d96585e048b9",
+            "propertiesCount": 2
+          },
+          {
+            "name": "obsidian__search_vault_smart",
+            "summaryChars": 57,
+            "summaryHash": "7cf1c1d008467e135f7d519779a83f00e2996e6694307234e7509fb3659b68e6",
+            "schemaChars": 585,
+            "schemaHash": "9e7d771374283bf52e6c972b0d14a99e43f4249786e140d8bbd0fe2b12821774",
+            "propertiesCount": 2
+          },
+          {
+            "name": "obsidian__show_file_in_obsidian",
+            "summaryChars": 139,
+            "summaryHash": "61df7b8d4b4d1538c8c87fac80fff3b3a26b62f425b81311669f35ff54130cf2",
+            "schemaChars": 126,
+            "schemaHash": "261b68fcee4eab47511618a0210088b00aeca642588194deb444deb16f1c909a",
+            "propertiesCount": 2
+          },
+          {
+            "name": "obsidian__update_active_file",
+            "summaryChars": 55,
+            "summaryHash": "f8dfe72111fbaeda787d90bda755fd190f70a76a4a5afa01cd1848cdd29b89ce",
+            "schemaChars": 83,
+            "schemaHash": "8516d2e547e18ff7526a3e32c5ca406b8f0cb7760e8075b392e139be608c02df",
+            "propertiesCount": 1
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 191,
+        "runtimeContextChars": 0
+      }
+    },
+    "inputTokens": 16992,
+    "outputTokens": 6970,
+    "cacheRead": 98256,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 6.7308e-9,
+    "verboseLevel": "on",
+    "thinkingLevel": "medium",
+    "endedAt": 1783501001402,
+    "runtimeMs": 1419
+  }
+}

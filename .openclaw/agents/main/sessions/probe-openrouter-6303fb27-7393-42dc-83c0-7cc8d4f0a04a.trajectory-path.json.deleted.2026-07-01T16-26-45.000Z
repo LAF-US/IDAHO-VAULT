@@ -1,0 +1,6 @@
+{
+  "traceSchema": "openclaw-trajectory-pointer",
+  "schemaVersion": 1,
+  "sessionId": "probe-openrouter-6303fb27-7393-42dc-83c0-7cc8d4f0a04a",
+  "runtimeFile": "/Users/logan/.openclaw/agents/main/sessions/probe-openrouter-6303fb27-7393-42dc-83c0-7cc8d4f0a04a.trajectory.jsonl"
+}

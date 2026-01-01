@@ -1,0 +1,23 @@
+DEBUG 2026/08/24 13:05:40.911239 Resolving logstash host, https://slack.com, v4.6.0
+DEBUG 2026/08/24 13:05:40.912322 system_id: 0d3601a5-29da-4599-9b16-90731b6adfd9
+DEBUG 2026/08/24 13:05:40.913289 user_agent: slack-cli/v4.6.0 (os: darwin) AI-Agent (name: claude-code, entry: claude-desktop)
+DEBUG 2026/08/24 13:05:40.915307 project_id: 92d6487e-d925-41ab-ac8e-e9765b52bd97
+DEBUG 2026/08/24 13:05:40.916276 active permanently enabled experiments: []
+DEBUG 2026/08/24 13:05:40.918746 active system experiments: []
+DEBUG 2026/08/24 13:05:40.926857 active project experiments: []
+DEBUG 2026/08/24 13:05:40.928604 active flag experiments: []
+DEBUG 2026/08/24 13:05:40.930037 reading credentials file
+DEBUG 2026/08/24 13:05:40.931029 found authorizations at .../.slack/credentials.json reading
+DEBUG 2026/08/24 13:05:40.935973 initialized SDK CLI config: {Runtime: Hooks:{BuildProject:{Command: Name:BuildProject} CheckUpdate:{Command: Name:CheckUpdate} Deploy:{Command: Name:Deploy} Doctor:{Command: Name:Doctor} GetHooks:{Command: Name:GetHooks} GetManifest:{Command: Name:GetManifest} GetTrigger:{Command: Name:GetTrigger} InstallUpdate:{Command: Name:InstallUpdate} Start:{Command: Name:Start}} Config:{Watch:{} SDKManagedConnection:false TriggerPaths:[] SupportedProtocols:[]} WorkingDirectory:}
+DEBUG 2026/08/24 13:05:40.938532 initialize runtime from auto-detect: Node.js (node)
+INFO 2026/08/24 13:05:40.939173 ------------------------------------
+INFO 2026/08/24 13:05:40.940000 Operating System (OS): [darwin]
+INFO 2026/08/24 13:05:40.940045 Command: [slack version]
+INFO 2026/08/24 13:05:40.940066 SessionID: [47a56a75-80ea-4f1d-98f8-d86cdf0d8e17]
+INFO 2026/08/24 13:05:40.940083 Slack-CLI-TraceID: [55eb0cfe30ed129d]
+INFO 2026/08/24 13:05:40.940098 Slack-CLI Version: [v4.6.0]
+INFO 2026/08/24 13:05:40.940113 System ID: [0d3601a5-29da-4599-9b16-90731b6adfd9]
+INFO 2026/08/24 13:05:40.940129 Project ID: [92d6487e-d925-41ab-ac8e-e9765b52bd97]
+DEBUG 2026/08/24 13:05:40.943548 Starting root command cleanup routine
+DEBUG 2026/08/24 13:05:40.948771 FlushToLogstash will POST https://slackb.com/events/cli payload: [{"context":{"ai_agent":"claude-code","arch":"amd64","bin":"slack","cli_version":"4.6.0","command":"version","command_canonical":"version","host":"7487cb70aa667357fc08e8c55dd3ddb9217a7aef31127b67a4f9c0b85fcaf954","os":"darwin","project_id":"92d6487e-d925-41ab-ac8e-e9765b52bd97","runtime":"Node.js","runtime_version":"node","session_id":"47a56a75-80ea-4f1d-98f8-d86cdf0d8e17","system_id":"0d3601a5-29da-4599-9b16-90731b6adfd9"},"data":{"app":{},"auth":{}},"event":"success","timestamp":1787598340946}]
+DEBUG 2026/08/24 13:05:41.381472 FlushToLogstash response status code: 200, body: ok

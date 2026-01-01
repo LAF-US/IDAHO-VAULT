@@ -1,0 +1,64 @@
+{
+  "e9f7b7691d7754d9e91682655cff10d2f9ce8623f7628cb22345fa910fc4a87e": {
+    "deviceId": "e9f7b7691d7754d9e91682655cff10d2f9ce8623f7628cb22345fa910fc4a87e",
+    "publicKey": "eKxoM9Tj8gH7aYfTw8f4MwVTBV4905LMZwdvib-xfUQ",
+    "platform": "darwin",
+    "clientId": "cli",
+    "clientMode": "probe",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.pairing",
+      "operator.read",
+      "operator.admin"
+    ],
+    "approvedScopes": [
+      "operator.pairing",
+      "operator.read",
+      "operator.admin"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "P5clPgDPmgFu4Nwga_bd9cUwigO8QRj_mMFH5_VTh6Q",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1778709376684,
+        "rotatedAtMs": 1778798079434
+      }
+    },
+    "createdAtMs": 1778709376684,
+    "approvedAtMs": 1778798079434
+  },
+  "45280bd682ac5c7a692c38e69ae48508db75607394f88f6465a250888c6cf348": {
+    "deviceId": "45280bd682ac5c7a692c38e69ae48508db75607394f88f6465a250888c6cf348",
+    "publicKey": "oNTvLrZ9LfynVda16rU7dkGU9Fe6OZg_j9wVsiwD06U",
+    "displayName": "Windows-ZBFURY",
+    "platform": "windows",
+    "deviceFamily": "Windows",
+    "clientId": "node-host",
+    "clientMode": "node",
+    "role": "node",
+    "roles": [
+      "node"
+    ],
+    "scopes": [],
+    "approvedScopes": [],
+    "tokens": {
+      "node": {
+        "token": "i7bYvTe9fZBfu96uZ8DsVN8hQ_PUFOEQuhedj0-Yc60",
+        "role": "node",
+        "scopes": [],
+        "createdAtMs": 1778994048622
+      }
+    },
+    "createdAtMs": 1778994048622,
+    "approvedAtMs": 1778994048622
+  }
+}

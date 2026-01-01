@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "lastGood": {
+    "openrouter": "openrouter:default"
+  },
+  "usageStats": {
+    "openrouter:default": {
+      "lastUsed": 1779175557790,
+      "errorCount": 0
+    }
+  }
+}

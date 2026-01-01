@@ -1,0 +1,150 @@
+{
+  "agent:main:main": {
+    "sessionId": "51d55245-3579-4502-b8ae-e3102df77107",
+    "updatedAt": 1782923090413,
+    "sessionStartedAt": 1779250978062,
+    "systemSent": true,
+    "abortedLastRun": false,
+    "chatType": "direct",
+    "sessionFile": "/Users/logan/.openclaw/agents/main/sessions/51d55245-3579-4502-b8ae-e3102df77107.jsonl",
+    "compactionCount": 0,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "1password",
+          "requiredEnv": []
+        },
+        {
+          "name": "apple-notes",
+          "requiredEnv": []
+        },
+        {
+          "name": "blogwatcher",
+          "requiredEnv": []
+        },
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "clawhub",
+          "requiredEnv": []
+        },
+        {
+          "name": "gemini",
+          "requiredEnv": []
+        },
+        {
+          "name": "gh-issues",
+          "primaryEnv": "GH_TOKEN",
+          "requiredEnv": []
+        },
+        {
+          "name": "gifgrep",
+          "requiredEnv": []
+        },
+        {
+          "name": "github",
+          "requiredEnv": []
+        },
+        {
+          "name": "gog",
+          "requiredEnv": []
+        },
+        {
+          "name": "healthcheck"
+        },
+        {
+          "name": "mcporter",
+          "requiredEnv": []
+        },
+        {
+          "name": "nano-pdf",
+          "requiredEnv": []
+        },
+        {
+          "name": "node-connect"
+        },
+        {
+          "name": "obsidian",
+          "requiredEnv": []
+        },
+        {
+          "name": "openhue",
+          "requiredEnv": []
+        },
+        {
+          "name": "oracle",
+          "requiredEnv": []
+        },
+        {
+          "name": "sam-tts",
+          "requiredEnv": []
+        },
+        {
+          "name": "session-logs",
+          "requiredEnv": []
+        },
+        {
+          "name": "skill-creator"
+        },
+        {
+          "name": "songsee",
+          "requiredEnv": []
+        },
+        {
+          "name": "taskflow"
+        },
+        {
+          "name": "taskflow-inbox-triage"
+        },
+        {
+          "name": "things-mac",
+          "requiredEnv": []
+        },
+        {
+          "name": "video-frames",
+          "requiredEnv": []
+        },
+        {
+          "name": "wacli",
+          "requiredEnv": []
+        },
+        {
+          "name": "weather",
+          "requiredEnv": []
+        },
+        {
+          "name": "xurl",
+          "requiredEnv": []
+        }
+      ],
+      "version": 0,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "9c4aaea0d2d6a9afaedd00363740b3ff039111d8593310a85f2eb7ece3af5b12",
+        "bytes": 8315
+      }
+    },
+    "status": "failed",
+    "startedAt": 1779250987978,
+    "inputTokens": 516,
+    "outputTokens": 11,
+    "cacheRead": 15801,
+    "cacheWrite": 0,
+    "estimatedCostUsd": 1.7130000000000002e-9,
+    "totalTokens": 16317,
+    "totalTokensFresh": true,
+    "authProfileOverrideCompactionCount": 0,
+    "endedAt": 1779250988195,
+    "runtimeMs": 217,
+    "lastInteractionAt": 1779250978201,
+    "pendingFinalDelivery": true,
+    "pendingFinalDeliveryText": "OPENCLAW_OPENROUTER_OK",
+    "pendingFinalDeliveryCreatedAt": 1779166606924,
+    "agentHarnessId": "pi",
+    "pendingFinalDeliveryLastAttemptAt": 1781834196511,
+    "pendingFinalDeliveryAttemptCount": 1323,
+    "pendingFinalDeliveryLastError": null
+  }
+}

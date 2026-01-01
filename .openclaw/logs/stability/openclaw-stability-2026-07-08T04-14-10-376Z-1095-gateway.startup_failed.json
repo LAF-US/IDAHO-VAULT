@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-08T04:14:10.376Z",
+  "reason": "gateway.startup_failed",
+  "process": {
+    "pid": 1095,
+    "platform": "darwin",
+    "arch": "x64",
+    "node": "24.15.0",
+    "uptimeMs": 26134
+  },
+  "host": {
+    "hostname": "<redacted-hostname>"
+  },
+  "error": {
+    "name": "Error",
+    "message": "Startup failed: required secrets are unavailable. SecretProviderResolutionError: Exec provider \"mistral_resolver\" produced no output for 5000ms."
+  },
+  "snapshot": {
+    "generatedAt": "2026-07-08T04:14:10.376Z",
+    "capacity": 1000,
+    "count": 0,
+    "dropped": 0,
+    "events": [],
+    "summary": {
+      "byType": {}
+    }
+  }
+}
