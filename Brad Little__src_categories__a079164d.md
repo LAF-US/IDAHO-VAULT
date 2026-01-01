@@ -1,0 +1,5 @@
+---
+tags:
+  - Statue
+category: "[[Statue]]"
+---
