@@ -1,0 +1,8 @@
+{
+  "attachmentFolderPath": "content/Images",
+  "showUnsupportedFiles": true,
+  "promptDelete": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "content",
+  "alwaysUpdateLinks": true
+}
