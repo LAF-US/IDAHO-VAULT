@@ -1,0 +1,19 @@
+0 verbose cli /Users/logan/.nvm/versions/node/v24.15.0/bin/node /Users/logan/.nvm/versions/node/v24.15.0/bin/npm
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/logan/.npmrc
+5 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/etc/npmrc
+6 verbose title npm ls
+7 verbose argv "ls" "--global" "--depth" "0"
+8 verbose logfile logs-max:10 dir:/Users/logan/.npm-cache/_logs/2026-07-01T17_00_35_370Z-
+9 verbose logfile /Users/logan/.npm-cache/_logs/2026-07-01T17_00_35_370Z-debug-0.log
+10 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose cwd /Users/logan
+14 verbose os Darwin 21.6.0
+15 verbose node v24.15.0
+16 verbose npm  v11.12.1
+17 verbose exit 0
+18 info ok

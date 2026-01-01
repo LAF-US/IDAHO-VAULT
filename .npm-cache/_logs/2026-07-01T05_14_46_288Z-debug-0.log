@@ -1,0 +1,22 @@
+0 verbose cli /Users/logan/.nvm/versions/node/v24.15.0/bin/node /Users/logan/.nvm/versions/node/v24.15.0/bin/npm
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/private/var/folders/zt/vklg8ffd4z9208m138y59m940000gn/T/openclaw-managed-peer-plan-F0IRCF/.npmrc
+5 silly config load:file:/Users/logan/.npmrc
+6 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--package-lock-only" "--force" "--omit" "dev" "--omit" "peer" "--loglevel" "error" "--ignore-scripts" "--workspaces" "false" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:/Users/logan/.npm-cache/_logs/2026-07-01T05_14_46_288Z-
+10 verbose logfile /Users/logan/.npm-cache/_logs/2026-07-01T05_14_46_288Z-debug-0.log
+11 warn using --force Recommended protections disabled.
+12 silly logfile start cleaning logs, removing 2 files
+13 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+14 silly logfile done cleaning log files
+15 silly idealTree buildDeps
+16 verbose cwd /private/var/folders/zt/vklg8ffd4z9208m138y59m940000gn/T/openclaw-managed-peer-plan-F0IRCF
+17 verbose os Darwin 21.6.0
+18 verbose node v24.15.0
+19 verbose npm  v11.12.1
+20 verbose exit 0
+21 info ok

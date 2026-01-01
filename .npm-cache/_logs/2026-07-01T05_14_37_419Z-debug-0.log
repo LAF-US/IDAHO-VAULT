@@ -1,0 +1,30 @@
+0 verbose cli /Users/logan/.nvm/versions/node/v24.15.0/bin/node /Users/logan/.nvm/versions/node/v24.15.0/bin/npm
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/logan/.openclaw/npm/projects/openclaw-firecrawl-plugin-69f7abcaaa/.npmrc
+5 silly config load:file:/Users/logan/.npmrc
+6 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--omit" "dev" "--omit" "peer" "--legacy-peer-deps" "--loglevel" "error" "--ignore-scripts" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:/Users/logan/.npm-cache/_logs/2026-07-01T05_14_37_419Z-
+10 verbose logfile /Users/logan/.npm-cache/_logs/2026-07-01T05_14_37_419Z-debug-0.log
+11 silly logfile start cleaning logs, removing 2 files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest @openclaw/firecrawl-plugin@2026.6.11
+16 silly packumentCache full:https://registry.npmjs.org/@openclaw%2ffirecrawl-plugin cache-miss
+17 http cache https://registry.npmjs.org/@openclaw%2ffirecrawl-plugin 21ms (cache hit)
+18 silly packumentCache full:https://registry.npmjs.org/@openclaw%2ffirecrawl-plugin set size:18264 disposed:false
+19 silly placeDep ROOT @openclaw/firecrawl-plugin@2026.6.11 OK for:  want: 2026.6.11
+20 silly reify moves {}
+21 http cache @openclaw/firecrawl-plugin@https://registry.npmjs.org/@openclaw/firecrawl-plugin/-/firecrawl-plugin-2026.6.11.tgz 0ms (cache hit)
+22 http cache @openclaw/firecrawl-plugin@https://registry.npmjs.org/@openclaw/firecrawl-plugin/-/firecrawl-plugin-2026.6.11.tgz 0ms (cache hit)
+23 silly ADD node_modules/@openclaw/firecrawl-plugin
+24 verbose cwd /Users/logan/.openclaw/npm/projects/openclaw-firecrawl-plugin-69f7abcaaa
+25 verbose os Darwin 21.6.0
+26 verbose node v24.15.0
+27 verbose npm  v11.12.1
+28 verbose exit 0
+29 info ok

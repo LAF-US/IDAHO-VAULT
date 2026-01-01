@@ -1,0 +1,17 @@
+0 verbose cli /Users/logan/.nvm/versions/node/v24.15.0/bin/node /Users/logan/.nvm/versions/node/v24.15.0/bin/npm
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/logan/.npmrc
+5 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/etc/npmrc
+6 verbose title npm config get globalconfig
+7 verbose argv "config" "get" "globalconfig"
+8 verbose logfile logs-max:10 dir:/Users/logan/.npm-cache/_logs/2026-07-01T05_14_30_413Z-
+9 verbose logfile /Users/logan/.npm-cache/_logs/2026-07-01T05_14_30_413Z-debug-0.log
+10 silly logfile start cleaning logs, removing 1 files
+11 verbose cwd /Users/logan
+12 verbose os Darwin 21.6.0
+13 verbose node v24.15.0
+14 verbose npm  v11.12.1
+15 verbose exit 0
+16 info ok

@@ -1,0 +1,18 @@
+0 verbose cli /usr/local/bin/node /usr/local/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/logan/IDAHO-VAULT/.npmrc
+5 silly config load:file:/Users/logan/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm exec xcodebuildmcp@latest mcp
+8 verbose argv "exec" "--yes" "--" "xcodebuildmcp@latest" "mcp"
+9 verbose logfile logs-max:10 dir:/Users/logan/.npm-cache/_logs/2026-07-09T04_40_41_176Z-
+10 verbose logfile /Users/logan/.npm-cache/_logs/2026-07-09T04_40_41_176Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+14 http fetch GET 200 https://registry.npmjs.org/npm 885ms
+15 http fetch GET 200 https://registry.npmjs.org/xcodebuildmcp 921ms (cache revalidated)
+16 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+17 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
