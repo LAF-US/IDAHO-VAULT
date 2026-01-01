@@ -1,0 +1,1097 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.kotlinx",
+    "module": "kotlinx-collections-immutable",
+    "version": "0.3.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlinx-collections-immutable-metadata-0.3.7.jar",
+          "url": "kotlinx-collections-immutable-0.3.7.jar",
+          "size": 31874,
+          "sha512": "52b923096cc636edb2ab30fa0d58df789ce759abc1da012331e6c6ee66cfbdf7a4abf9233b6b875347e9e4998c28c8f94feb504c8cc64de2e9566b99a43ca691",
+          "sha256": "34cccbf2f563a58731216882a16d5d946965e8e5879a16a13e4d2bd6ef8653e6",
+          "sha1": "2c6c65d0ece59470cbbb6fee61710e0c5cd191a7",
+          "md5": "43225b71c8124280876f7096571fab55"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "kotlinx-collections-immutable-kotlin-0.3.7-sources.jar",
+          "url": "kotlinx-collections-immutable-0.3.7-sources.jar",
+          "size": 70030,
+          "sha512": "b6b89c61581b1a7176a821daa7869b5293bca161f6e5972e78459f4073a7a9dfc54eda78d0d26567a9f9bd77ea0422547fe9096e56ae259210d40475167c0fda",
+          "sha256": "fcb604e50691dd16ec6cfed25cebcce409675313cc1bfcc9dd1ab8a77717bc8b",
+          "sha1": "8a24456c101a3584e1a27006e131a26fd3bf258a",
+          "md5": "6dd4aca2264bc12d80a0a55a8d06c50a"
+        }
+      ]
+    },
+    {
+      "name": "androidNativeArm32ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-androidnativearm32/0.3.7/kotlinx-collections-immutable-androidnativearm32-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-androidnativearm32",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "androidNativeArm32SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "android_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-androidnativearm32/0.3.7/kotlinx-collections-immutable-androidnativearm32-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-androidnativearm32",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "androidNativeArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-androidnativearm64/0.3.7/kotlinx-collections-immutable-androidnativearm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-androidnativearm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "androidNativeArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "android_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-androidnativearm64/0.3.7/kotlinx-collections-immutable-androidnativearm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-androidnativearm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "androidNativeX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-androidnativex64/0.3.7/kotlinx-collections-immutable-androidnativex64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-androidnativex64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "androidNativeX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "android_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-androidnativex64/0.3.7/kotlinx-collections-immutable-androidnativex64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-androidnativex64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "androidNativeX86ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_x86",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-androidnativex86/0.3.7/kotlinx-collections-immutable-androidnativex86-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-androidnativex86",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "androidNativeX86SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "android_x86",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-androidnativex86/0.3.7/kotlinx-collections-immutable-androidnativex86-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-androidnativex86",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iosarm64/0.3.7/kotlinx-collections-immutable-iosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iosarm64/0.3.7/kotlinx-collections-immutable-iosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iosarm64/0.3.7/kotlinx-collections-immutable-iosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iossimulatorarm64/0.3.7/kotlinx-collections-immutable-iossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iossimulatorarm64/0.3.7/kotlinx-collections-immutable-iossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iossimulatorarm64/0.3.7/kotlinx-collections-immutable-iossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iosx64/0.3.7/kotlinx-collections-immutable-iosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iosx64/0.3.7/kotlinx-collections-immutable-iosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-iosx64/0.3.7/kotlinx-collections-immutable-iosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-iosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-js/0.3.7/kotlinx-collections-immutable-js-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-js",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-js/0.3.7/kotlinx-collections-immutable-js-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-js",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-js/0.3.7/kotlinx-collections-immutable-js-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-js",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-jvm/0.3.7/kotlinx-collections-immutable-jvm-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-jvm",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-jvm/0.3.7/kotlinx-collections-immutable-jvm-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-jvm",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-jvm/0.3.7/kotlinx-collections-immutable-jvm-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-jvm",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-linuxarm64/0.3.7/kotlinx-collections-immutable-linuxarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-linuxarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-linuxarm64/0.3.7/kotlinx-collections-immutable-linuxarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-linuxarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-linuxx64/0.3.7/kotlinx-collections-immutable-linuxx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-linuxx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-linuxx64/0.3.7/kotlinx-collections-immutable-linuxx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-linuxx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-macosarm64/0.3.7/kotlinx-collections-immutable-macosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-macosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-macosarm64/0.3.7/kotlinx-collections-immutable-macosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-macosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-macosarm64/0.3.7/kotlinx-collections-immutable-macosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-macosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "macosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-macosx64/0.3.7/kotlinx-collections-immutable-macosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-macosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "macosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-macosx64/0.3.7/kotlinx-collections-immutable-macosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-macosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "macosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-macosx64/0.3.7/kotlinx-collections-immutable-macosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-macosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-mingwx64/0.3.7/kotlinx-collections-immutable-mingwx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-mingwx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-mingwx64/0.3.7/kotlinx-collections-immutable-mingwx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-mingwx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvosarm64/0.3.7/kotlinx-collections-immutable-tvosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvosarm64/0.3.7/kotlinx-collections-immutable-tvosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvosarm64/0.3.7/kotlinx-collections-immutable-tvosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvossimulatorarm64/0.3.7/kotlinx-collections-immutable-tvossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvossimulatorarm64/0.3.7/kotlinx-collections-immutable-tvossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvossimulatorarm64/0.3.7/kotlinx-collections-immutable-tvossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvosx64/0.3.7/kotlinx-collections-immutable-tvosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvosx64/0.3.7/kotlinx-collections-immutable-tvosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "tvosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-tvosx64/0.3.7/kotlinx-collections-immutable-tvosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-tvosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-wasm-js/0.3.7/kotlinx-collections-immutable-wasm-js-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-wasm-js",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-wasm-js/0.3.7/kotlinx-collections-immutable-wasm-js-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-wasm-js",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-wasm-js/0.3.7/kotlinx-collections-immutable-wasm-js-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-wasm-js",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "wasmWasiApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "wasi"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-wasm-wasi/0.3.7/kotlinx-collections-immutable-wasm-wasi-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-wasm-wasi",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "wasmWasiRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "wasi"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-wasm-wasi/0.3.7/kotlinx-collections-immutable-wasm-wasi-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-wasm-wasi",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "wasmWasiSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "wasi"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-wasm-wasi/0.3.7/kotlinx-collections-immutable-wasm-wasi-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-wasm-wasi",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosArm32ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosarm32/0.3.7/kotlinx-collections-immutable-watchosarm32-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosarm32",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosArm32SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosarm32/0.3.7/kotlinx-collections-immutable-watchosarm32-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosarm32",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosArm32MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosarm32/0.3.7/kotlinx-collections-immutable-watchosarm32-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosarm32",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosarm64/0.3.7/kotlinx-collections-immutable-watchosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosarm64/0.3.7/kotlinx-collections-immutable-watchosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosarm64/0.3.7/kotlinx-collections-immutable-watchosarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosdevicearm64/0.3.7/kotlinx-collections-immutable-watchosdevicearm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosdevicearm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosdevicearm64/0.3.7/kotlinx-collections-immutable-watchosdevicearm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosdevicearm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosDeviceArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_device_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosdevicearm64/0.3.7/kotlinx-collections-immutable-watchosdevicearm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosdevicearm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchossimulatorarm64/0.3.7/kotlinx-collections-immutable-watchossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchossimulatorarm64/0.3.7/kotlinx-collections-immutable-watchossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchossimulatorarm64/0.3.7/kotlinx-collections-immutable-watchossimulatorarm64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchossimulatorarm64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosx64/0.3.7/kotlinx-collections-immutable-watchosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosx64/0.3.7/kotlinx-collections-immutable-watchosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosx64",
+        "version": "0.3.7"
+      }
+    },
+    {
+      "name": "watchosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotlinx-collections-immutable-watchosx64/0.3.7/kotlinx-collections-immutable-watchosx64-0.3.7.module",
+        "group": "org.jetbrains.kotlinx",
+        "module": "kotlinx-collections-immutable-watchosx64",
+        "version": "0.3.7"
+      }
+    }
+  ]
+}
