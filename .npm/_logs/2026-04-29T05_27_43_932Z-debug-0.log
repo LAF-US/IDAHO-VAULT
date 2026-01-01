@@ -1,0 +1,285 @@
+0 verbose cli /Users/logan/.nvm/versions/node/v24.15.0/bin/node /Users/logan/.nvm/versions/node/v24.15.0/bin/npm
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/logan/.npmrc
+5 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/etc/npmrc
+6 verbose title npm update @mariozechner/pi-coding-agent @steipete/oracle openclaw
+7 verbose argv "update" "--global" "@mariozechner/pi-coding-agent" "@steipete/oracle" "openclaw"
+8 verbose logfile logs-max:10 dir:/Users/logan/.npm/_logs/2026-04-29T05_27_43_932Z-
+9 verbose logfile /Users/logan/.npm/_logs/2026-04-29T05_27_43_932Z-debug-0.log
+10 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest openclaw@*
+15 silly packumentCache full:https://registry.npmjs.org/openclaw cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/openclaw 918ms (cache updated)
+17 silly packumentCache full:https://registry.npmjs.org/openclaw set size:undefined disposed:false
+18 silly fetch manifest @mariozechner/pi-coding-agent@*
+19 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fpi-coding-agent cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fpi-coding-agent 131ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fpi-coding-agent set size:862654 disposed:false
+22 silly fetch manifest @steipete/oracle@*
+23 silly packumentCache full:https://registry.npmjs.org/@steipete%2foracle cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/@steipete%2foracle 237ms (cache revalidated)
+25 silly packumentCache full:https://registry.npmjs.org/@steipete%2foracle set size:161894 disposed:false
+26 silly placeDep ROOT @mariozechner/pi-coding-agent@0.70.6 REPLACE for:  want: *
+27 silly placeDep ROOT @steipete/oracle@0.9.0 REPLACE for:  want: *
+28 silly placeDep ROOT openclaw@2026.4.26 REPLACE for:  want: *
+29 silly fetch manifest @mariozechner/pi-coding-agent@0.70.2
+30 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fpi-coding-agent cache-hit
+31 silly fetch manifest @lydell/node-pty-darwin-arm64@1.1.0
+32 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-darwin-arm64 cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-darwin-arm64 84ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-darwin-arm64 set size:23217 disposed:false
+35 silly fetch manifest @lydell/node-pty-linux-x64@1.1.0
+36 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-x64 cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-linux-x64 94ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-x64 set size:22862 disposed:false
+39 silly fetch manifest @lydell/node-pty-win32-arm64@1.1.0
+40 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-arm64 cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-win32-arm64 76ms (cache revalidated)
+42 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-arm64 set size:20375 disposed:false
+43 silly fetch manifest @lydell/node-pty-win32-x64@1.1.0
+44 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-x64 cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-win32-x64 74ms (cache revalidated)
+46 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-x64 set size:22897 disposed:false
+47 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-darwin-arm64@1.1.0 OK for: @google/gemini-cli@0.39.1 want: 1.1.0
+48 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-linux-x64@1.1.0 OK for: @google/gemini-cli@0.39.1 want: 1.1.0
+49 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-win32-arm64@1.1.0 OK for: @google/gemini-cli@0.39.1 want: 1.1.0
+50 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-win32-x64@1.1.0 OK for: @google/gemini-cli@0.39.1 want: 1.1.0
+51 silly placeDep node_modules/openclaw @mariozechner/pi-coding-agent@0.70.2 KEEP for: openclaw@2026.4.26 want: 0.70.2
+52 silly fetch manifest @lydell/node-pty-linux-arm64@1.1.0
+53 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-arm64 cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/@lydell%2fnode-pty-linux-arm64 167ms (cache revalidated)
+55 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-arm64 set size:12259 disposed:false
+56 silly placeDep node_modules/@google/gemini-cli @lydell/node-pty-linux-arm64@1.1.0 OK for: @lydell/node-pty@1.1.0 want: 1.1.0
+57 silly fetch manifest @mariozechner/clipboard-win32-x64-msvc@0.3.3
+58 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-win32-x64-msvc cache-miss
+59 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fclipboard-win32-x64-msvc 81ms (cache revalidated)
+60 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-win32-x64-msvc set size:5817 disposed:false
+61 silly fetch manifest @mariozechner/clipboard-linux-x64-gnu@0.3.3
+62 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-x64-gnu cache-miss
+63 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fclipboard-linux-x64-gnu 81ms (cache revalidated)
+64 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-x64-gnu set size:5857 disposed:false
+65 silly fetch manifest @mariozechner/clipboard-darwin-arm64@0.3.3
+66 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-darwin-arm64 cache-miss
+67 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fclipboard-darwin-arm64 97ms (cache revalidated)
+68 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-darwin-arm64 set size:5775 disposed:false
+69 silly fetch manifest @mariozechner/clipboard-linux-arm64-gnu@0.3.3
+70 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-arm64-gnu cache-miss
+71 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fclipboard-linux-arm64-gnu 73ms (cache revalidated)
+72 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-arm64-gnu set size:5914 disposed:false
+73 silly fetch manifest @mariozechner/clipboard-linux-arm64-musl@0.3.3
+74 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-arm64-musl cache-miss
+75 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fclipboard-linux-arm64-musl 135ms (cache revalidated)
+76 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-arm64-musl set size:3815 disposed:false
+77 silly fetch manifest @mariozechner/clipboard-win32-arm64-msvc@0.3.3
+78 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-win32-arm64-msvc cache-miss
+79 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fclipboard-win32-arm64-msvc 67ms (cache revalidated)
+80 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-win32-arm64-msvc set size:5873 disposed:false
+81 silly fetch manifest @mariozechner/clipboard-linux-riscv64-gnu@0.3.3
+82 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-riscv64-gnu cache-miss
+83 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fclipboard-linux-riscv64-gnu 99ms (cache revalidated)
+84 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-riscv64-gnu set size:5975 disposed:false
+85 silly fetch manifest @mariozechner/clipboard-linux-x64-musl@0.3.3
+86 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-x64-musl cache-miss
+87 http fetch GET 200 https://registry.npmjs.org/@mariozechner%2fclipboard-linux-x64-musl 80ms (cache revalidated)
+88 silly packumentCache full:https://registry.npmjs.org/@mariozechner%2fclipboard-linux-x64-musl set size:5880 disposed:false
+89 silly placeDep node_modules/@mariozechner/pi-coding-agent @mariozechner/clipboard-darwin-arm64@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+90 silly placeDep node_modules/@mariozechner/pi-coding-agent @mariozechner/clipboard-linux-arm64-gnu@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+91 silly placeDep node_modules/@mariozechner/pi-coding-agent @mariozechner/clipboard-linux-arm64-musl@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+92 silly placeDep node_modules/@mariozechner/pi-coding-agent @mariozechner/clipboard-linux-riscv64-gnu@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+93 silly placeDep node_modules/@mariozechner/pi-coding-agent @mariozechner/clipboard-linux-x64-gnu@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+94 silly placeDep node_modules/@mariozechner/pi-coding-agent @mariozechner/clipboard-linux-x64-musl@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+95 silly placeDep node_modules/@mariozechner/pi-coding-agent @mariozechner/clipboard-win32-arm64-msvc@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+96 silly placeDep node_modules/@mariozechner/pi-coding-agent @mariozechner/clipboard-win32-x64-msvc@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+97 silly fetch manifest @rolldown/binding-win32-x64-msvc@1.0.0-rc.16
+98 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc cache-miss
+99 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc 106ms (cache revalidated)
+100 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc set size:1371260 disposed:false
+101 silly fetch manifest @rolldown/binding-linux-x64-gnu@1.0.0-rc.16
+102 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu cache-miss
+103 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu 112ms (cache revalidated)
+104 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu set size:1378485 disposed:false
+105 silly fetch manifest @rolldown/binding-linux-x64-musl@1.0.0-rc.16
+106 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl cache-miss
+107 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl 110ms (cache revalidated)
+108 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl set size:1383089 disposed:false
+109 silly fetch manifest @rolldown/binding-freebsd-x64@1.0.0-rc.16
+110 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 cache-miss
+111 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 76ms (cache revalidated)
+112 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 set size:1033109 disposed:false
+113 silly fetch manifest @rolldown/binding-linux-arm-gnueabihf@1.0.0-rc.16
+114 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf cache-miss
+115 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf 83ms (cache revalidated)
+116 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf set size:1399517 disposed:false
+117 silly fetch manifest @rolldown/binding-linux-arm64-gnu@1.0.0-rc.16
+118 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu cache-miss
+119 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu 89ms (cache revalidated)
+120 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu set size:1390063 disposed:false
+121 silly fetch manifest @rolldown/binding-darwin-arm64@1.0.0-rc.16
+122 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 cache-miss
+123 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 189ms (cache revalidated)
+124 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 set size:1365041 disposed:false
+125 silly fetch manifest @rolldown/binding-linux-arm64-musl@1.0.0-rc.16
+126 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl cache-miss
+127 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl 81ms (cache revalidated)
+128 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl set size:1394620 disposed:false
+129 silly fetch manifest @rolldown/binding-openharmony-arm64@1.0.0-rc.16
+130 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 cache-miss
+131 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 163ms (cache revalidated)
+132 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 set size:100971 disposed:false
+133 silly fetch manifest @rolldown/binding-win32-arm64-msvc@1.0.0-rc.16
+134 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc cache-miss
+135 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc 80ms (cache revalidated)
+136 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc set size:1385180 disposed:false
+137 silly fetch manifest @rolldown/binding-android-arm64@1.0.0-rc.16
+138 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 cache-miss
+139 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 244ms (cache revalidated)
+140 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 set size:139446 disposed:false
+141 silly fetch manifest @rolldown/binding-wasm32-wasi@1.0.0-rc.16
+142 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-wasm32-wasi cache-miss
+143 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-wasm32-wasi 127ms (cache revalidated)
+144 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-wasm32-wasi set size:1340630 disposed:false
+145 silly fetch manifest @rolldown/binding-linux-s390x-gnu@1.0.0-rc.16
+146 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu cache-miss
+147 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu 145ms (cache revalidated)
+148 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu set size:26643 disposed:false
+149 silly fetch manifest @rolldown/binding-linux-ppc64-gnu@1.0.0-rc.16
+150 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu cache-miss
+151 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu 94ms (cache revalidated)
+152 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu set size:26650 disposed:false
+153 silly placeDep node_modules/mcporter @rolldown/binding-android-arm64@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+154 silly placeDep node_modules/mcporter @rolldown/binding-darwin-arm64@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+155 silly placeDep node_modules/mcporter @rolldown/binding-freebsd-x64@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+156 silly placeDep node_modules/mcporter @rolldown/binding-linux-arm-gnueabihf@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+157 silly placeDep node_modules/mcporter @rolldown/binding-linux-arm64-gnu@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+158 silly placeDep node_modules/mcporter @rolldown/binding-linux-arm64-musl@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+159 silly placeDep node_modules/mcporter @rolldown/binding-linux-ppc64-gnu@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+160 silly placeDep node_modules/mcporter @rolldown/binding-linux-s390x-gnu@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+161 silly placeDep node_modules/mcporter @rolldown/binding-linux-x64-gnu@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+162 silly placeDep node_modules/mcporter @rolldown/binding-linux-x64-musl@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+163 silly placeDep node_modules/mcporter @rolldown/binding-openharmony-arm64@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+164 silly placeDep node_modules/mcporter @rolldown/binding-wasm32-wasi@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+165 silly placeDep node_modules/mcporter @rolldown/binding-win32-arm64-msvc@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+166 silly placeDep node_modules/mcporter @rolldown/binding-win32-x64-msvc@1.0.0-rc.16 OK for: rolldown@1.0.0-rc.16 want: 1.0.0-rc.16
+167 silly fetch manifest @emnapi/core@1.9.2
+168 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fcore cache-miss
+169 silly fetch manifest @emnapi/runtime@1.9.2
+170 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime cache-miss
+171 silly fetch manifest @napi-rs/wasm-runtime@^1.1.4
+172 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fwasm-runtime cache-miss
+173 http cache https://registry.npmjs.org/@emnapi%2fcore 10ms (cache hit)
+174 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fcore set size:105841 disposed:false
+175 http cache https://registry.npmjs.org/@napi-rs%2fwasm-runtime 12ms (cache hit)
+176 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fwasm-runtime set size:71273 disposed:false
+177 http cache https://registry.npmjs.org/@emnapi%2fruntime 14ms (cache hit)
+178 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime set size:108129 disposed:false
+179 silly placeDep node_modules/mcporter @emnapi/core@1.9.2 OK for: @rolldown/binding-wasm32-wasi@1.0.0-rc.16 want: 1.9.2
+180 silly placeDep node_modules/mcporter @emnapi/runtime@1.9.2 OK for: @rolldown/binding-wasm32-wasi@1.0.0-rc.16 want: 1.9.2
+181 silly placeDep node_modules/mcporter @napi-rs/wasm-runtime@1.1.4 OK for: @rolldown/binding-wasm32-wasi@1.0.0-rc.16 want: ^1.1.4
+182 silly fetch manifest tslib@^2.4.0
+183 silly packumentCache full:https://registry.npmjs.org/tslib cache-miss
+184 silly fetch manifest @emnapi/wasi-threads@1.2.1
+185 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fwasi-threads cache-miss
+186 silly fetch manifest tslib@^2.4.0
+187 silly packumentCache full:https://registry.npmjs.org/tslib cache-miss
+188 http cache https://registry.npmjs.org/@emnapi%2fwasi-threads 10ms (cache hit)
+189 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fwasi-threads set size:24206 disposed:false
+190 silly fetch manifest @tybys/wasm-util@^0.10.1
+191 silly packumentCache full:https://registry.npmjs.org/@tybys%2fwasm-util cache-miss
+192 http cache https://registry.npmjs.org/@tybys%2fwasm-util 4ms (cache hit)
+193 silly packumentCache full:https://registry.npmjs.org/@tybys%2fwasm-util set size:55410 disposed:false
+194 http fetch GET 200 https://registry.npmjs.org/tslib 54ms (cache revalidated)
+195 silly packumentCache full:https://registry.npmjs.org/tslib set size:108760 disposed:false
+196 http fetch GET 200 https://registry.npmjs.org/tslib 411ms (cache revalidated)
+197 silly packumentCache full:https://registry.npmjs.org/tslib set size:108760 disposed:false
+198 silly packumentCache full:https://registry.npmjs.org/tslib dispose
+199 silly placeDep node_modules/mcporter @emnapi/wasi-threads@1.2.1 OK for: @emnapi/core@1.9.2 want: 1.2.1
+200 silly placeDep node_modules/mcporter tslib@2.8.1 OK for: @emnapi/core@1.9.2 want: ^2.4.0
+201 silly placeDep node_modules/mcporter @tybys/wasm-util@0.10.1 OK for: @napi-rs/wasm-runtime@1.1.4 want: ^0.10.1
+202 silly fetch manifest @lydell/node-pty-darwin-arm64@1.2.0-beta.12
+203 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-darwin-arm64 cache-hit
+204 silly fetch manifest @lydell/node-pty-linux-arm64@1.2.0-beta.12
+205 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-arm64 cache-hit
+206 silly fetch manifest @lydell/node-pty-linux-x64@1.2.0-beta.12
+207 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-linux-x64 cache-hit
+208 silly fetch manifest @lydell/node-pty-win32-arm64@1.2.0-beta.12
+209 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-arm64 cache-hit
+210 silly fetch manifest @lydell/node-pty-win32-x64@1.2.0-beta.12
+211 silly packumentCache full:https://registry.npmjs.org/@lydell%2fnode-pty-win32-x64 cache-hit
+212 silly placeDep node_modules/openclaw @lydell/node-pty-darwin-arm64@1.2.0-beta.12 OK for: @lydell/node-pty@1.2.0-beta.12 want: 1.2.0-beta.12
+213 silly placeDep node_modules/openclaw @lydell/node-pty-linux-arm64@1.2.0-beta.12 OK for: @lydell/node-pty@1.2.0-beta.12 want: 1.2.0-beta.12
+214 silly placeDep node_modules/openclaw @lydell/node-pty-linux-x64@1.2.0-beta.12 OK for: @lydell/node-pty@1.2.0-beta.12 want: 1.2.0-beta.12
+215 silly placeDep node_modules/openclaw @lydell/node-pty-win32-arm64@1.2.0-beta.12 OK for: @lydell/node-pty@1.2.0-beta.12 want: 1.2.0-beta.12
+216 silly placeDep node_modules/openclaw @lydell/node-pty-win32-x64@1.2.0-beta.12 OK for: @lydell/node-pty@1.2.0-beta.12 want: 1.2.0-beta.12
+217 silly placeDep node_modules/openclaw @mariozechner/clipboard-darwin-arm64@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+218 silly placeDep node_modules/openclaw @mariozechner/clipboard-linux-arm64-gnu@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+219 silly placeDep node_modules/openclaw @mariozechner/clipboard-linux-arm64-musl@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+220 silly placeDep node_modules/openclaw @mariozechner/clipboard-linux-riscv64-gnu@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+221 silly placeDep node_modules/openclaw @mariozechner/clipboard-linux-x64-gnu@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+222 silly placeDep node_modules/openclaw @mariozechner/clipboard-linux-x64-musl@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+223 silly placeDep node_modules/openclaw @mariozechner/clipboard-win32-arm64-msvc@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+224 silly placeDep node_modules/openclaw @mariozechner/clipboard-win32-x64-msvc@0.3.3 OK for: @mariozechner/clipboard@0.3.3 want: 0.3.3
+225 silly fetch manifest sqlite-vec-linux-x64@0.1.9
+226 silly packumentCache full:https://registry.npmjs.org/sqlite-vec-linux-x64 cache-miss
+227 http fetch GET 200 https://registry.npmjs.org/sqlite-vec-linux-x64 92ms (cache revalidated)
+228 silly packumentCache full:https://registry.npmjs.org/sqlite-vec-linux-x64 set size:124370 disposed:false
+229 silly fetch manifest sqlite-vec-darwin-arm64@0.1.9
+230 silly packumentCache full:https://registry.npmjs.org/sqlite-vec-darwin-arm64 cache-miss
+231 http fetch GET 200 https://registry.npmjs.org/sqlite-vec-darwin-arm64 134ms (cache revalidated)
+232 silly packumentCache full:https://registry.npmjs.org/sqlite-vec-darwin-arm64 set size:126198 disposed:false
+233 silly fetch manifest sqlite-vec-windows-x64@0.1.9
+234 silly packumentCache full:https://registry.npmjs.org/sqlite-vec-windows-x64 cache-miss
+235 http fetch GET 200 https://registry.npmjs.org/sqlite-vec-windows-x64 89ms (cache revalidated)
+236 silly packumentCache full:https://registry.npmjs.org/sqlite-vec-windows-x64 set size:123854 disposed:false
+237 silly fetch manifest sqlite-vec-linux-arm64@0.1.9
+238 silly packumentCache full:https://registry.npmjs.org/sqlite-vec-linux-arm64 cache-miss
+239 http fetch GET 200 https://registry.npmjs.org/sqlite-vec-linux-arm64 62ms (cache revalidated)
+240 silly packumentCache full:https://registry.npmjs.org/sqlite-vec-linux-arm64 set size:26907 disposed:false
+241 silly placeDep node_modules/openclaw sqlite-vec-darwin-arm64@0.1.9 OK for: sqlite-vec@0.1.9 want: 0.1.9
+242 silly placeDep node_modules/openclaw sqlite-vec-linux-arm64@0.1.9 OK for: sqlite-vec@0.1.9 want: 0.1.9
+243 silly placeDep node_modules/openclaw sqlite-vec-linux-x64@0.1.9 OK for: sqlite-vec@0.1.9 want: 0.1.9
+244 silly placeDep node_modules/openclaw sqlite-vec-windows-x64@0.1.9 OK for: sqlite-vec@0.1.9 want: 0.1.9
+245 silly reify mark retired [
+245 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/openclaw',
+245 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/bin/openclaw'
+245 silly reify ]
+246 silly reify mark retired [
+246 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/@mariozechner/pi-coding-agent',
+246 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/bin/pi'
+246 silly reify ]
+247 silly reify mark retired [
+247 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/@steipete/oracle',
+247 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/bin/oracle',
+247 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/bin/oracle-mcp'
+247 silly reify ]
+248 silly reify moves {
+248 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/openclaw': '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/.openclaw-9o5PnhAQ',
+248 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/bin/openclaw': '/Users/logan/.nvm/versions/node/v24.15.0/bin/.openclaw-ODsh2Z8i',
+248 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/@mariozechner/pi-coding-agent': '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/@mariozechner/.pi-coding-agent-KD6JFGtm',
+248 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/bin/pi': '/Users/logan/.nvm/versions/node/v24.15.0/bin/.pi-yunO6TRL',
+248 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/@steipete/oracle': '/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/@steipete/.oracle-v1KGhfsl',
+248 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/bin/oracle': '/Users/logan/.nvm/versions/node/v24.15.0/bin/.oracle-TAW9o0PI',
+248 silly reify   '/Users/logan/.nvm/versions/node/v24.15.0/bin/oracle-mcp': '/Users/logan/.nvm/versions/node/v24.15.0/bin/.oracle-mcp-38SzKNXE'
+248 silly reify }
+249 http cache @steipete/oracle@https://registry.npmjs.org/@steipete/oracle/-/oracle-0.9.0.tgz 0ms (cache hit)
+250 http cache @mariozechner/pi-coding-agent@https://registry.npmjs.org/@mariozechner/pi-coding-agent/-/pi-coding-agent-0.70.6.tgz 0ms (cache hit)
+251 http cache openclaw@https://registry.npmjs.org/openclaw/-/openclaw-2026.4.26.tgz 0ms (cache hit)
+252 silly tarball no local data for openclaw@https://registry.npmjs.org/openclaw/-/openclaw-2026.4.26.tgz. Extracting by manifest.
+253 http fetch GET 200 https://registry.npmjs.org/openclaw/-/openclaw-2026.4.26.tgz 51215ms (cache miss)
+254 info run openclaw@2026.4.26 preinstall node_modules/openclaw node scripts/preinstall-package-manager-warning.mjs
+255 info run openclaw@2026.4.26 preinstall { code: 0, signal: null }
+256 info run openclaw@2026.4.26 postinstall node_modules/openclaw node scripts/postinstall-bundled-plugins.mjs
+257 info run openclaw@2026.4.26 postinstall { code: 0, signal: null }
+258 silly CHANGE node_modules/@steipete/oracle
+259 silly CHANGE node_modules/@mariozechner/pi-coding-agent
+260 silly CHANGE node_modules/openclaw
+261 verbose cwd /Users/logan/IDAHO-VAULT
+262 verbose os Darwin 21.6.0
+263 verbose node v24.15.0
+264 verbose npm  v11.12.1
+265 verbose exit 0
+266 info ok

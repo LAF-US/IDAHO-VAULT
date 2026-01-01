@@ -1,0 +1,19 @@
+0 verbose cli /Users/logan/.nvm/versions/node/v24.15.0/bin/node /Users/logan/.nvm/versions/node/v24.15.0/bin/npm
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/logan/.npm/_cacache/tmp/git-cloneGuHy3k/.npmrc
+5 silly config load:file:/Users/logan/.npmrc
+6 silly config load:file:/Users/logan/.nvm/versions/node/v24.15.0/etc/npmrc
+7 verbose title npm run build
+8 verbose argv "run" "build"
+9 verbose logfile logs-max:10 dir:/Users/logan/.npm/_logs/2026-04-29T05_27_19_901Z-
+10 verbose logfile /Users/logan/.npm/_logs/2026-04-29T05_27_19_901Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose cwd /Users/logan/.npm/_cacache/tmp/git-cloneGuHy3k
+14 verbose os Darwin 21.6.0
+15 verbose node v24.15.0
+16 verbose npm  v11.12.1
+17 verbose exit 0
+18 info ok
