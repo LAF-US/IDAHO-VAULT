@@ -1,0 +1,337 @@
+
+===== [2026-05-26 00:35:51] starting MCP server 'openclaw' =====
+
+===== [2026-05-26 00:40:45] starting MCP server 'openclaw' =====
+
+===== [2026-05-26 00:44:16] starting MCP server 'openclaw' =====
+
+===== [2026-05-26 00:47:34] starting MCP server 'openclaw' =====
+
+===== [2026-05-28 15:15:39] starting MCP server 'openclaw' =====
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-05-28 15:19:02] starting MCP server 'openclaw' =====
+
+===== [2026-05-29 06:25:27] starting MCP server 'openclaw' =====
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-05-29 06:29:18] starting MCP server 'openclaw' =====
+gateway connect failed: GatewayClientRequestError: unauthorized: gateway token mismatch (set gateway.remote.token to match gateway.auth.token)
+gateway connect failed: Error: gateway closed (1000): 
+gateway connect failed: GatewayClientRequestError: unauthorized: gateway token mismatch (set gateway.remote.token to match gateway.auth.token)
+
+===== [2026-06-23 09:27:50] starting MCP server 'openclaw' =====
+
+===== [2026-06-23 09:29:40] starting MCP server 'openclaw' =====
+
+===== [2026-06-23 16:47:18] starting MCP server 'openclaw' =====
+
+===== [2026-06-23 21:43:45] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 01:12:34] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 01:13:54] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 01:16:13] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 01:17:26] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 01:19:04] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 01:20:47] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 01:30:13] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 01:31:17] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 18:42:45] starting MCP server 'openclaw' =====
+
+===== [2026-06-24 18:44:57] starting MCP server 'openclaw' =====
+
+===== [2026-06-28 12:25:44] starting MCP server 'openclaw' =====
+
+===== [2026-06-28 12:30:34] starting MCP server 'openclaw' =====
+
+===== [2026-06-28 12:32:20] starting MCP server 'openclaw' =====
+
+===== [2026-06-28 21:28:25] starting MCP server 'openclaw' =====
+
+===== [2026-06-28 21:30:00] starting MCP server 'openclaw' =====
+
+===== [2026-06-29 22:37:35] starting MCP server 'openclaw' =====
+
+===== [2026-06-29 22:39:51] starting MCP server 'openclaw' =====
+
+===== [2026-06-30 11:42:12] starting MCP server 'openclaw' =====
+
+===== [2026-06-30 11:44:33] starting MCP server 'openclaw' =====
+
+===== [2026-06-30 13:03:03] starting MCP server 'openclaw' =====
+
+===== [2026-06-30 14:07:11] starting MCP server 'openclaw' =====
+
+===== [2026-06-30 14:08:30] starting MCP server 'openclaw' =====
+
+===== [2026-06-30 14:10:30] starting MCP server 'openclaw' =====
+
+===== [2026-07-01 13:53:27] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 13:57:05] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:03:23] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:09:00] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:14:10] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:21:27] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:28:14] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:35:59] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:43:00] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:49:14] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:54:51] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 14:56:30] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-01 15:01:29] starting MCP server 'openclaw' =====
+[state-migrations] Legacy state migration warnings:
+- Left legacy config health state in place because 1 entry conflicts with shared SQLite state: /Users/logan/.openclaw/logs/config-health.json
+
+===== [2026-07-02 19:02:16] starting MCP server 'openclaw' =====
+
+===== [2026-07-02 19:02:17] starting MCP server 'openclaw' =====
+
+===== [2026-07-02 19:02:19] starting MCP server 'openclaw' =====
+
+===== [2026-07-02 19:02:23] starting MCP server 'openclaw' =====
+
+===== [2026-07-02 19:02:49] starting MCP server 'openclaw' =====
+
+===== [2026-07-02 19:02:51] starting MCP server 'openclaw' =====
+
+===== [2026-07-02 19:02:53] starting MCP server 'openclaw' =====
+
+===== [2026-07-02 19:02:57] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 03:03:48] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 03:03:50] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 03:03:52] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 03:03:56] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 03:04:28] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 03:04:29] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 03:04:31] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 03:04:35] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 08:21:38] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 08:21:40] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 08:21:42] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 08:21:46] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 08:22:19] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 08:22:20] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 08:22:22] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 08:22:26] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 15:19:43] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 15:19:45] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 15:19:47] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 15:19:51] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 15:20:31] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 15:20:33] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 15:20:35] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 15:20:39] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 21:21:47] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 21:21:49] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 21:21:51] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 21:21:55] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 23:11:52] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 23:11:58] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 23:12:00] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 23:12:04] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 23:12:42] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 23:12:45] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 23:12:47] starting MCP server 'openclaw' =====
+
+===== [2026-07-03 23:12:51] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 13:24:51] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 13:24:53] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 13:24:56] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 13:25:00] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 13:25:45] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 13:25:47] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 13:25:49] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 13:25:53] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 14:59:26] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 14:59:27] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 14:59:29] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 14:59:34] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 15:00:07] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 15:00:09] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 15:00:11] starting MCP server 'openclaw' =====
+
+===== [2026-07-05 15:00:15] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 10:23:21] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 10:23:23] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 10:23:26] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 10:23:30] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 10:24:29] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 10:24:31] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 10:24:33] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 10:24:38] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:09:42] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:09:43] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:09:45] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:09:49] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:36:06] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:36:13] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:36:15] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:36:19] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:37:01] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:37:02] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:37:04] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 17:37:23] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 20:18:23] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 20:18:23] starting MCP server 'obsidian-vault' =====
+
+===== [2026-07-06 22:32:03] starting MCP server 'openclaw' =====
+
+===== [2026-07-06 22:32:03] starting MCP server 'obsidian-vault' =====
+
+===== [2026-07-07 22:13:58] starting MCP server 'openclaw' =====
+
+===== [2026-07-07 22:13:58] starting MCP server 'obsidian-vault' =====
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-07 22:14:22] starting MCP server 'openclaw' =====
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-07 22:17:00] starting MCP server 'obsidian-vault' =====
+
+===== [2026-07-07 22:17:39] starting MCP server 'openclaw' =====
+
+===== [2026-07-10 07:23:12] starting MCP server 'openclaw' =====
+
+===== [2026-07-10 07:23:12] starting MCP server 'obsidian-vault' =====
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-10 07:26:38] starting MCP server 'openclaw' =====
+
+===== [2026-07-10 07:29:14] starting MCP server 'obsidian-vault' =====
+
+===== [2026-07-10 22:02:24] starting MCP server 'openclaw' =====
+
+===== [2026-07-10 22:02:24] starting MCP server 'obsidian-vault' =====
+MCP server failed to start: connect ECONNREFUSED 127.0.0.1:18789. Run openclaw mcp list to inspect configured servers.
+
+===== [2026-07-10 22:06:21] starting MCP server 'openclaw' =====
+
+===== [2026-07-10 22:08:28] starting MCP server 'obsidian-vault' =====

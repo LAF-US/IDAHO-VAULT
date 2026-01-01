@@ -1,0 +1,60 @@
+  2487.5ms (setup:1140): 2026-05-05 04:14:16
+  2487.8ms (setup:1141): /usr/local/bin/pipx install hermes-agent
+  2487.9ms (setup:1142): pipx version is 1.11.1
+  2487.9ms (setup:1143): Default python interpreter is '/usr/local/opt/python@3.14/libexec/bin/python'
+  2489.3ms (package_name_from_spec:377): Determined package name: hermes-agent
+  2489.4ms (package_name_from_spec:378): Package name determined in 0.0s
+  2489.7ms (create_venv:165): Creating virtual environment
+  2490.0ms (run_subprocess:174): running /usr/local/opt/python@3.14/libexec/bin/python -m venv --without-pip /Users/logan/.local/pipx/venvs/hermes-agent
+  3086.9ms (run_subprocess:194): stdout:
+  3087.2ms (run_subprocess:196): stderr:
+  3087.3ms (run_subprocess:197): returncode: 0
+  3089.5ms (run_subprocess:174): running <checking pip's availability>
+  3190.8ms (run_subprocess:194): stdout: ModuleSpec(name='pip', loader=<_frozen_importlib_external.SourceFileLoader object at 0x108f03e30>, origin='/Users/logan/.local/pipx/shared/lib/python3.14/site-packages/pip/__init__.py', submodule_search_locations=['/Users/logan/.local/pipx/shared/lib/python3.14/site-packages/pip'])
+  3191.1ms (run_subprocess:197): returncode: 0
+  3193.9ms (run_subprocess:174): running /Users/logan/.local/pipx/venvs/hermes-agent/bin/python -c import sysconfig; print(sysconfig.get_path('purelib'))
+  3286.4ms (run_subprocess:194): stdout: /Users/logan/.local/pipx/venvs/hermes-agent/lib/python3.14/site-packages
+  3286.8ms (run_subprocess:197): returncode: 0
+  3287.7ms (run_subprocess:174): running /Users/logan/.local/pipx/shared/bin/python -c import sysconfig; print(sysconfig.get_path('purelib'))
+  3399.7ms (run_subprocess:194): stdout: /Users/logan/.local/pipx/shared/lib/python3.14/site-packages
+  3400.0ms (run_subprocess:197): returncode: 0
+  3401.5ms (run_subprocess:174): running /Users/logan/.local/pipx/venvs/hermes-agent/bin/python --version
+  3431.4ms (run_subprocess:194): stdout: Python 3.14.4
+  3431.8ms (run_subprocess:196): stderr:
+  3431.9ms (run_subprocess:197): returncode: 0
+  3432.8ms (_parsed_package_to_package_or_url:139): cleaned package spec: hermes-agent
+  3433.0ms (install_package:248): Installing hermes-agent
+  3433.6ms (run_subprocess:174): running /Users/logan/.local/pipx/venvs/hermes-agent/bin/python -m pip --no-input install hermes-agent
+  7286.6ms (run_subprocess:197): returncode: 1
+  7287.0ms (subprocess_post_check_handle_pip_error:331): '/Users/logan/.local/pipx/venvs/hermes-agent/bin/python -m pip --no-input install hermes-agent' failed
+  7287.9ms (subprocess_post_check_handle_pip_error:346): Fatal error from pip prevented installation. Full pip output in file:
+    /Users/logan/.local/pipx/logs/cmd_2026-05-05_04.14.16_pip_errors.log
+  7290.2ms (rmdir:53): removing directory /Users/logan/.local/pipx/venvs/hermes-agent
+  7292.8ms (cli:1211): PipxError: Error installing hermes-agent.
+Traceback (most recent call last):
+  File "/usr/local/Cellar/pipx/1.11.1/libexec/lib/python3.14/site-packages/pipx/main.py", line 1208, in cli
+    return run_pipx_command(parsed_pipx_args, subparsers)
+  File "/usr/local/Cellar/pipx/1.11.1/libexec/lib/python3.14/site-packages/pipx/main.py", line 299, in run_pipx_command
+    return commands.install(
+           ~~~~~~~~~~~~~~~~^
+        None,
+        ^^^^^
+    ...<13 lines>...
+        python_flag_passed=python_flag_passed,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/Cellar/pipx/1.11.1/libexec/lib/python3.14/site-packages/pipx/commands/install.py", line 103, in install
+    venv.install_package(
+    ~~~~~~~~~~~~~~~~~~~~^
+        package_name=package_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        suffix=suffix,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/Cellar/pipx/1.11.1/libexec/lib/python3.14/site-packages/pipx/venv.py", line 266, in install_package
+    raise PipxError(f"Error installing {full_package_description(package_name, package_or_url)}.")
+pipx.util.PipxError: Error installing hermes-agent.
+  7298.0ms (cli:1219): pipx finished.

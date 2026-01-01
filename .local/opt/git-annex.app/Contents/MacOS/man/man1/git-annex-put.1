@@ -1,0 +1,99 @@
+.TH git-annex-put 1
+.SH NAME
+git-annex-put \- send content of files to other repositories
+.PP
+.SH SYNOPSIS
+git annex put \fB[path ...]\fP
+.PP
+.SH DESCRIPTION
+Sends the content of annexed files to remotes. By default,
+files are sent to all remotes (except for certian special remotes
+that have to be populated using \fBgit-annex export\fP).
+.PP
+With no parameters, operates on all annexed files in the current directory.
+Paths of files or directories to operate on can be specified.
+.PP
+.SH OPTIONS
+.IP "\fB\-\-wanted\fP \fB\-w\fP"
+.IP
+Send files only to remotes that want them.
+See git-annex\-preferred\-content(1)
+.IP
+.IP "\fB\-\-auto\fP"
+Only send files to remotes that want them, or when there are not
+yet the desired number of copies.
+.IP
+.IP "\fB\-\-fast\fP"
+Only send files to remotes with the lowest annex\-cost value configured.
+.IP
+.IP "\fB\-\-jobs=N\fP \fB\-JN\fP"
+Enables parallel transfers with up to the specified number of jobs
+running at once. For example: \fB\-J10\fP
+.IP
+Setting this to "cpus" will run one job per CPU core.
+.IP
+.IP "\fB\-\-all\fP \fB\-A\fP"
+Rather than specifying a filename or path to send, this option can be
+used to send all available versions of all files.
+.IP
+This is the default behavior when running git-annex in a bare repository.
+.IP
+.IP "\fB\-\-branch=ref\fP"
+Operate on files in the specified branch or treeish.
+.IP
+.IP "\fB\-\-unused\fP"
+Operate on files found by last run of git-annex unused.
+.IP
+.IP "\fB\-\-failed\fP"
+Operate on files that have recently failed to be transferred.
+.IP
+.IP "\fB\-\-key=keyname\fP"
+Use this option to send a specified key.
+.IP
+.IP "matching options"
+The git-annex\-matching\-options(1)
+can be used to specify what to send.
+.IP
+.IP "\fB\-\-batch\fP"
+Enables batch mode, in which lines containing names of files to send
+are read from stdin.
+.IP
+As each specified file is processed, the usual progress output is
+displayed. If a file's content does not need to be sent, or it does not
+match specified matching options, or it is not an annexed file,
+a blank line is output in response instead.
+.IP
+Since the usual output while sending a file is verbose and not
+machine\-parseable, you may want to use \-\-json in combination with
+\-\-batch.
+.IP
+.IP "\fB\-\-batch\-keys\fP"
+This is like \fB\-\-batch\fP but the lines read from stdin are parsed as keys.
+.IP
+.IP "\fB\-z\fP"
+Makes batch input be delimited by nulls instead of the usual newlines.
+.IP
+.IP "\fB\-\-json\fP"
+Enable JSON output. This is intended to be parsed by programs that use
+git-annex. Each line of output is a JSON object.
+.IP
+.IP "\fB\-\-json\-progress\fP"
+Include progress objects in JSON output.
+.IP
+.IP "\fB\-\-json\-error\-messages\fP"
+Messages that would normally be output to standard error are included in
+the JSON instead.
+.IP
+.IP "Also the git-annex\-common\-options(1) can be used."
+.SH SEE ALSO
+git-annex(1)
+.PP
+git-annex\-get(1)
+.PP
+git-annex\-copy(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+

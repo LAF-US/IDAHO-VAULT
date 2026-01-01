@@ -1,0 +1,66 @@
+.TH git-annex-satisfy 1
+.SH NAME
+git-annex-satisfy \- transfer and drop content as configured
+.PP
+.SH SYNOPSIS
+git annex satisfy \fB[remote ...]\fP
+.PP
+.SH DESCRIPTION
+This transfers and drops content of annexed files to work toward satisfying
+the preferred content settings of the local repository and remotes.
+.PP
+It does the same thing as \fBgit-annex sync \-\-content\fP without the pulling
+and pushing of git repositories, and without changing the trees that are
+imported to or exported from special remotes.
+.PP
+Note that it (like git-annex\-sync or git-annex\-assist) does not work
+specifically towards satisfying the git-annex\-numcopies setting,
+unless the preferred content setting of the local repository is written to
+do so by using eg \fBapproxlackingcopies=1\fP.
+.PP
+.SH OPTIONS
+.IP "\fB[remote]\fP"
+.IP
+By default this command operates on all remotes, except for remotes
+that have \fBremote.<name>.annex\-sync\fP set to false.
+.IP
+By specifying the names of remotes (or remote groups), you can control
+which ones to operate on.
+.IP
+.IP "\fB\-\-content\-of=path\fP \fB\-C path\fP"
+Operate on only files in the specified path. The default is to operate on
+all files in the working tree.
+.IP
+This option can be repeated multiple times with different paths.
+.IP
+Note that this option does not prevent exporting other files to an 
+"exporttree=yes" remote.
+.IP
+.IP "\fB\-\-jobs=N\fP \fB\-JN\fP"
+Enables parallel processing with up to the specified number of jobs
+running at once. For example: \fB\-J10\fP
+.IP
+Setting this to "cpus" will run one job per CPU core.
+.IP
+.IP "\fB\-\-all\fP \fB\-A\fP"
+Usually this command operates on annexed files in the current branch.
+This option makes it operate on all available versions of all annexed files
+(when preferred content settings allow).
+.IP
+Note that preferred content settings that use \fBinclude=\fP or \fBexclude=\fP
+will only match the version of files currently in the work tree, but not
+past versions of files.
+.IP
+.IP "Also the git-annex\-common\-options(1) can be used."
+.SH SEE ALSO
+git-annex(1)
+.PP
+git-annex\-sync(1)
+.PP
+git-annex\-preferred\-content(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+

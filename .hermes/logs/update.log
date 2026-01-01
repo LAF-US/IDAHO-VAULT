@@ -1,0 +1,107 @@
+
+=== hermes update started 2026-05-06T16:42:47 ===
+⚕ Updating Hermes Agent...
+
+→ Fetching updates...
+→ Found 134 new commit(s)
+  ✓ Pre-update snapshot: 20260506-224249-pre-update
+→ Pulling updates...
+  ✓ Cleared 20 stale __pycache__ directories
+→ Updating Python dependencies...
+→ Updating Node.js dependencies...
+  ✓ repo root
+  ✓ ui-tui
+→ Building web UI...
+  ✓ Web UI built
+
+✓ Code updated!
+
+→ Syncing bundled skills...
+  ↑ 4 updated: obsidian, codex, hermes-agent, linear
+
+→ Syncing bundled skills to all profiles...
+  default: up to date
+
+→ Checking configuration for new options...
+  ✓ Configuration is up to date
+
+✓ Update complete!
+✓ Service restarted
+
+  ✓ Restarted ai.hermes.gateway
+
+Tip: You can now select a provider and model:
+  hermes model              # Select provider and model
+
+=== hermes update started 2026-05-25T11:45:59 ===
+⚕ Updating Hermes Agent...
+
+→ Fetching updates...
+→ Local changes detected — stashing before update...
+→ Found 2099 new commit(s)
+  ✓ Pre-update snapshot: 20260525-174602-pre-update
+→ Pulling updates...
+→ Restoring local changes...
+✗ Update pulled new code, but restoring local changes hit conflicts.
+Auto-merging hermes_cli/config.py
+Auto-merging hermes_cli/doctor.py
+CONFLICT (content): Merge conflict in hermes_cli/doctor.py
+Auto-merging hermes_cli/oneshot.py
+CONFLICT (content): Merge conflict in hermes_cli/oneshot.py
+Auto-merging tools/tts_tool.py
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   hermes_cli/config.py
+	modified:   tests/hermes_cli/test_config_validation.py
+	modified:   tools/tts_tool.py
+
+Unmerged paths:
+  (use "git restore --staged <file>..." to unstage)
+  (use "git add <file>..." to mark resolution)
+	both modified:   hermes_cli/doctor.py
+	both modified:   hermes_cli/oneshot.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	tests/hermes_cli/test_oneshot.py
+
+Conflicted files:
+  • hermes_cli/doctor.py
+  • hermes_cli/oneshot.py
+
+Your stashed changes are preserved — nothing is lost.
+  Stash ref: 9e5d4d525b017f75c3acb1d568161c239f167f1a
+Working tree reset to clean state.
+Restore your changes later with: git stash apply 9e5d4d525b017f75c3acb1d568161c239f167f1a
+  ✓ Cleared 53 stale __pycache__ directories
+→ Updating Python dependencies...
+→ Updating Node.js dependencies...
+  ✓ repo root
+  ✓ ui-tui
+→ Building web UI...
+  ✓ Web UI built
+
+✓ Code updated!
+
+→ Syncing bundled skills...
+  + 5 new: teams-meeting-pipeline, kanban-codex-lane, baoyu-article-illustrator, hermes-s6-container-supervision, macos-computer-use
+  ↑ 78 updated: yuanbao, dogfood, youtube-content, heartmula, spotify, songsee, gif-search, nano-pdf, maps, linear, notion, airtable, powerpoint, google-workspace, ocr-and-documents, claude-code, codex, opencode, openhue, himalaya, ideation, comfyui, baoyu-infographic, songwriting-and-ai-music, ascii-video, touchdesigner-mcp, excalidraw, claude-design, ascii-art, design-md, baoyu-comic, popular-web-designs, manim-video, pixel-art, pretext, humanizer, p5js, architecture-diagram, sketch, godmode, obsidian, github-auth, github-repo-management, github-pr-workflow, github-code-review, github-issues, codebase-inspection, native-mcp, huggingface-hub, evaluating-llms-harness, weights-and-biases, serving-llms-vllm, obliteratus, llama-cpp, audiocraft-audio-generation, segment-anything-model, dspy, test-driven-development, systematic-debugging, plan, hermes-agent-skill-authoring, python-debugpy, writing-plans, spike, requesting-code-review, node-inspect-debugger, debugging-hermes-tui-commands, subagent-driven-development, jupyter-live-kernel, kanban-worker, webhook-subscriptions, kanban-orchestrator, minecraft-modpack-server, pokemon-player, blogwatcher, polymarket, llm-wiki, arxiv
+  ~ 1 user-modified (kept)
+  − 4 removed from manifest
+
+→ Syncing bundled skills to all profiles...
+  default: ~1 user-modified
+
+→ Checking configuration for new options...
+  ✓ Configuration is up to date
+
+✓ Update complete!
+✓ Service restarted
+
+  ✓ Restarted ai.hermes.gateway
+
+Tip: You can now select a provider and model:
+  hermes model              # Select provider and model

@@ -1,0 +1,8 @@
+{
+  "trustedtaps": [
+    "openclaw/tap"
+  ],
+  "trustedcasks": [
+    "macpaw/taps/cleanmymac-cli"
+  ]
+}

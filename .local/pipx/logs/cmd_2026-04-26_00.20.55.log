@@ -1,0 +1,52 @@
+   922.7ms (setup:1140): 2026-04-26 00:20:55
+   922.9ms (setup:1141): /usr/local/bin/pipx install git-filter-repo
+   923.0ms (setup:1142): pipx version is 1.11.1
+   923.0ms (setup:1143): Default python interpreter is '/usr/local/opt/python@3.14/libexec/bin/python'
+   923.2ms (mkdir:73): creating directory /Users/logan/.local/pipx/venvs
+   923.7ms (mkdir:73): creating directory /Users/logan/.local/share/man
+   924.0ms (mkdir:73): creating directory /Users/logan/.local/pipx/.cache
+   924.3ms (mkdir:73): creating directory /Users/logan/.local/pipx/py
+   926.7ms (setup:1157): Adding CACHEDIR.TAG to cache directory
+   927.2ms (setup:1157): Adding CACHEDIR.TAG to cache directory
+   928.5ms (package_name_from_spec:377): Determined package name: git-filter-repo
+   928.8ms (package_name_from_spec:378): Package name determined in 0.0s
+   929.3ms (create_venv:165): Creating virtual environment
+   929.6ms (run_subprocess:174): running /usr/local/opt/python@3.14/libexec/bin/python -m venv --without-pip /Users/logan/.local/pipx/venvs/git-filter-repo
+  1217.6ms (run_subprocess:194): stdout:
+  1217.8ms (run_subprocess:196): stderr:
+  1217.9ms (run_subprocess:197): returncode: 0
+  1219.1ms (run_subprocess:174): running /usr/local/opt/python@3.14/libexec/bin/python -m venv --clear /Users/logan/.local/pipx/shared
+ 14801.4ms (run_subprocess:194): stdout:
+ 14801.8ms (run_subprocess:196): stderr:
+ 14801.9ms (run_subprocess:197): returncode: 0
+ 14803.1ms (run_subprocess:174): running <checking pip's availability>
+ 14902.1ms (run_subprocess:194): stdout: ModuleSpec(name='pip', loader=<_frozen_importlib_external.SourceFileLoader object at 0x10825f6b0>, origin='/Users/logan/.local/pipx/shared/lib/python3.14/site-packages/pip/__init__.py', submodule_search_locations=['/Users/logan/.local/pipx/shared/lib/python3.14/site-packages/pip'])
+ 14902.5ms (run_subprocess:197): returncode: 0
+ 14903.2ms (upgrade:170): Upgrading shared libraries in /Users/logan/.local/pipx/shared
+ 14904.1ms (run_subprocess:174): running /Users/logan/.local/pipx/shared/bin/python -m pip --no-input --disable-pip-version-check install --upgrade --force-reinstall -q pip >= 23.1
+ 25506.6ms (run_subprocess:194): stdout:
+ 25507.1ms (run_subprocess:196): stderr:
+ 25507.2ms (run_subprocess:197): returncode: 0
+ 25508.2ms (run_subprocess:174): running /Users/logan/.local/pipx/shared/bin/python -m pip --no-input uninstall -y setuptools
+ 27682.9ms (run_subprocess:194): stdout:
+ 27683.8ms (run_subprocess:197): returncode: 0
+ 27684.3ms (run_subprocess:174): running /Users/logan/.local/pipx/venvs/git-filter-repo/bin/python -c import sysconfig; print(sysconfig.get_path('purelib'))
+ 27787.5ms (run_subprocess:194): stdout: /Users/logan/.local/pipx/venvs/git-filter-repo/lib/python3.14/site-packages
+ 27788.0ms (run_subprocess:197): returncode: 0
+ 27789.0ms (run_subprocess:174): running /Users/logan/.local/pipx/shared/bin/python -c import sysconfig; print(sysconfig.get_path('purelib'))
+ 27903.1ms (run_subprocess:194): stdout: /Users/logan/.local/pipx/shared/lib/python3.14/site-packages
+ 27903.5ms (run_subprocess:197): returncode: 0
+ 27904.9ms (run_subprocess:174): running /Users/logan/.local/pipx/venvs/git-filter-repo/bin/python --version
+ 27934.4ms (run_subprocess:194): stdout: Python 3.14.4
+ 27934.9ms (run_subprocess:196): stderr:
+ 27934.9ms (run_subprocess:197): returncode: 0
+ 27935.8ms (_parsed_package_to_package_or_url:139): cleaned package spec: git-filter-repo
+ 27935.9ms (install_package:248): Installing git-filter-repo
+ 27936.5ms (run_subprocess:174): running /Users/logan/.local/pipx/venvs/git-filter-repo/bin/python -m pip --no-input install git-filter-repo
+ 31198.9ms (run_subprocess:197): returncode: 0
+ 31200.7ms (run_subprocess:174): running <fetch_info_in_venv commands>
+ 31337.5ms (run_subprocess:194): stdout: {"sys_path": ["/usr/local/Cellar/python@3.14/3.14.4/Frameworks/Python.framework/Versions/3.14/lib/python314.zip", "/usr/local/Cellar/python@3.14/3.14.4/Frameworks/Python.framework/Versions/3.14/lib/python3.14", "/usr/local/Cellar/python@3.14/3.14.4/Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload", "/Users/logan/.local/pipx/venvs/git-filter-repo/lib/python3.14/site-packages", "/Users/logan/.local/pipx/shared/lib/python3.14/site-packages", "/usr/local/opt/python-tk@3.14/libexec"], "python_version": "3.14.4", "environment": {"implementation_name": "cpython", "implementation_version": "3.14.4", "os_name": "posix", "platform_machine": "x86_64", "platform_release": "21.6.0", "platform_system": "Darwin", "platform_version": "Darwin Kernel Version 21.6.0: Mon Jun 24 00:56:10 PDT 2024; root:xnu-8020.240.18.709.2~1/RELEASE_X86_64", "python_full_version": "3.14.4", "platform_python_implementation": "CPython", "python_version": "3.14", "sys_platform": "darwin"}}
+ 31338.0ms (run_subprocess:197): returncode: 0
+ 31353.2ms (get_venv_metadata_for_package:352): get_venv_metadata_for_package: 153ms
+ 31353.5ms (_parsed_package_to_package_or_url:139): cleaned package spec: git-filter-repo
+ 31360.1ms (cli:1219): pipx finished.

@@ -1,0 +1,1019 @@
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1778100461985,"pid":31643,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1778101566298,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1778111582530,"pid":12962,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778111612360,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778120063706,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778125519449,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778169924677,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778175607690,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778183699223,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778192932826,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778194180818,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"event":"ignored","reason":"allowlist_mismatch","chatId":"156204152127588@lid","senderId":"156204152127588@lid"}
+{"event":"ignored","reason":"allowlist_mismatch","chatId":"156204152127588@lid","senderId":"156204152127588@lid"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778205624975,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1778212602164,"pid":12962,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778212626511,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1778213311244,"pid":12962,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778213335291,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778224999241,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+{"level":50,"time":1778230379083,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"error in sending keep alive"}
+✅ WhatsApp connected!
+{"level":40,"time":1778230402898,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778237176640,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778249536781,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778255870366,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1778258294676,"pid":12962,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778258319647,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778260777549,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":40,"time":1778360845318,"pid":12962,"hostname":"Logans-MBP.ht.home","msgId":"3EB0FF5DFA4BA09C7F5F83","trace":"Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'link-preview-js' imported from /Users/logan/.hermes/hermes-agent/scripts/whatsapp-bridge/node_modules/@whiskeysockets/baileys/lib/Utils/link-preview.js\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)\n    at packageResolve (node:internal/modules/esm/resolve:764:81)\n    at moduleResolve (node:internal/modules/esm/resolve:855:18)\n    at defaultResolve (node:internal/modules/esm/resolve:988:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:697:20)\n    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:714:38)\n    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:746:52)\n    at #resolve (node:internal/modules/esm/loader:679:17)\n    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:599:35)\n    at node:internal/modules/esm/loader:628:32","msg":"url generation failed"}
+{"level":40,"time":1778360846439,"pid":12962,"hostname":"Logans-MBP.ht.home","msgId":"3EB066D5BDD194DC87AD33","trace":"Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'link-preview-js' imported from /Users/logan/.hermes/hermes-agent/scripts/whatsapp-bridge/node_modules/@whiskeysockets/baileys/lib/Utils/link-preview.js\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)\n    at packageResolve (node:internal/modules/esm/resolve:764:81)\n    at moduleResolve (node:internal/modules/esm/resolve:855:18)\n    at defaultResolve (node:internal/modules/esm/resolve:988:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:697:20)\n    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:714:38)\n    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:746:52)\n    at #resolve (node:internal/modules/esm/loader:679:17)\n    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:599:35)\n    at node:internal/modules/esm/loader:628:32","msg":"url generation failed"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778463510045,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778471203195,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778473502464,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778474602473,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778477194978,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778481378100,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778483978040,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778488892404,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778492717493,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778493704225,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778499009016,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778500016131,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778502659547,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778503735774,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778504792860,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778506358113,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778511646452,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778514451034,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778515386274,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778516726791,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778518311844,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778521453689,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532452291,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532485858,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532519442,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532555263,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532596108,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532630961,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532666218,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532700422,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532737737,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532772272,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532807193,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532840946,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532874944,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532908551,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532942063,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778532975663,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533009229,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533042832,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533076393,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533109964,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533143507,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533177017,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533210548,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533244088,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533277630,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533311277,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533344891,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533378449,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533412046,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533445584,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533479129,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533512761,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533546310,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533579908,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533613479,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533647041,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533680599,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533714115,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533747652,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533781213,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533814759,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533848391,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533881928,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533915469,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533949060,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1778533982591,"pid":12962,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1778815178806,"pid":546,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1778816051973,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778828990768,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778834689155,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778859188816,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778867900285,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1778874602993,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779063712038,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779096968484,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779123236519,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779129588914,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779131626271,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779134894492,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779136151956,"pid":62786,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779136176518,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779139775343,"pid":62786,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779139800386,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779140545196,"pid":62786,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779140570082,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779142075863,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779143603427,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779210698656,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779219487834,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779222006455,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779223164203,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779226182095,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779226349308,"pid":62786,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779226374036,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779227133502,"pid":62786,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779227165486,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779227782699,"pid":62786,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779227806831,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779227981429,"pid":62786,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779228006475,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779234959795,"pid":62786,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1779258126940,"pid":43165,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779290717281,"pid":43165,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779292290388,"pid":43165,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779297475607,"pid":43165,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779302230524,"pid":43165,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779312066165,"pid":43165,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779312090188,"pid":43165,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779312099690,"pid":43165,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779312123719,"pid":43165,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779312988685,"pid":43165,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779313015922,"pid":43165,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1779346330806,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779369817980,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779378076513,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779379667271,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779391573857,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779398424094,"pid":53853,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779398449104,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779398893100,"pid":53853,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779398918051,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779399692288,"pid":53853,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779399717043,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779411300525,"pid":53853,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1779464643395,"pid":1302,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779468424647,"pid":1302,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779470365692,"pid":1302,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779472230546,"pid":1302,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1779474895282,"pid":1302,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779474919496,"pid":1302,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779484364629,"pid":1302,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1779512805772,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779558330505,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779566802604,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779575796152,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779587009641,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779616301942,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779621369125,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779625860296,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779626830322,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779632963639,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779644145511,"pid":3879,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1779644749766,"pid":62408,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1779689235027,"pid":979,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779714010761,"pid":979,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1779731729168,"pid":63078,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1779734036720,"pid":63078,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1780003087526,"pid":1757,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780004206359,"pid":1757,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780004231842,"pid":1757,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1780057759333,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780078505677,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780080196736,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780089756181,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780093986029,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780100086071,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780332762669,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780334608028,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780343782541,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780348624362,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780348648492,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780350488007,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780350513137,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780351590551,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780355555239,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780357071212,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780358373870,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780361323623,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780396769057,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780402271256,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780420061341,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780422043760,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780424022629,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780433381061,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780438228587,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780442588348,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780442612545,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780448495505,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780507450830,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780515469320,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780527984879,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780528010862,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780528394997,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780528419706,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780528728974,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780528766004,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780540083483,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780540107951,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780541274600,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780541304019,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780541774748,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780541798906,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780549208869,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780584880572,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780593572492,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780599833790,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780613506564,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780613531949,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780678288204,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780681892303,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780692108918,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780693332392,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780693358055,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780694266791,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780694293038,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780696902388,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+Closing open session in favor of incoming prekey bundle
+Closing session: SessionEntry {
+  _chains: {
+    'BWZAC4Fgevy2VWobZLN6/RAzBnOnOs7Pw+LUOMV52gMl': { chainKey: [Object], chainType: 2, messageKeys: {} },
+    'BSc1XuVSLsHCisDNuwCIVfFsk6OM+mR8XQHfvfpYoOle': { chainKey: [Object], chainType: 1, messageKeys: {} }
+  },
+  registrationId: 1531823040,
+  currentRatchet: {
+    ephemeralKeyPair: {
+      pubKey: <Buffer 05 27 35 5e e5 52 2e c1 c2 8a c0 cd bb 00 88 55 f1 6c 93 a3 8c fa 64 7c 5d 01 df bd fa 58 a0 e9 5e>,
+      privKey: <Buffer 30 7e dc ab 8a 47 07 28 32 87 7b ff b9 b8 13 1c 8a 60 6a 33 07 4c 70 31 b4 e2 21 36 8e 36 77 7b>
+    },
+    lastRemoteEphemeralKey: <Buffer 05 66 40 0b 81 60 7a fc b6 55 6a 1b 64 b3 7a fd 10 33 06 73 a7 3a ce cf c3 e2 d4 38 c5 79 da 03 25>,
+    previousCounter: 0,
+    rootKey: <Buffer 70 9c a7 1e c3 3a 08 bc 2f de 69 fb 2a 8c c1 78 a2 c0 e8 f3 22 5a ec 93 10 69 ae 78 05 ef ad 11>
+  },
+  indexInfo: {
+    baseKey: <Buffer 05 32 f6 33 f2 43 da ba 6a 6e 91 b5 07 b1 97 02 a2 70 d3 31 f8 01 94 58 03 a4 f8 af f6 66 39 d0 63>,
+    baseKeyType: 2,
+    closed: -1,
+    used: 1778199162831,
+    created: 1778199162831,
+    remoteIdentityKey: <Buffer 05 20 fa ae c7 12 d1 a0 5e 10 d5 19 54 9e 7a f2 83 9e fc f7 af 2b dd b2 26 f8 b8 05 18 17 2f 3a 3d>
+  }
+}
+{"event":"ignored","reason":"self_chat_mode_rejects_non_self","chatId":"156204152127588@lid","senderId":"156204152127588@lid"}
+{"event":"ignored","reason":"self_chat_mode_rejects_non_self","chatId":"12086279028@s.whatsapp.net","senderId":"12086279028@s.whatsapp.net"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780742242089,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780783971813,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780785177758,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780866532798,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780866557496,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780873371932,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780933726405,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780940494074,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780948838423,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780950124308,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780950148245,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780954421554,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780954446184,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780954831379,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780954855582,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1780955315434,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780955341505,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1780965499769,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781024307971,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781028754962,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781034950156,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781034976120,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781041745791,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781041770394,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781057366650,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781057392236,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781068936434,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781068962148,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781069605639,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781078241341,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781107585506,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781113205040,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781123083030,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781127622281,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781127646674,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781144426965,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+{"level":50,"time":1781166848824,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"error in sending keep alive"}
+✅ WhatsApp connected!
+{"level":40,"time":1781166872961,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781200553840,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781213210084,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781213234336,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781217397291,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781278968811,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781295727860,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781297698185,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781301400002,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781308308281,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781310896234,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781338322385,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781399493910,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+{"level":40,"time":1781423985185,"pid":1562,"hostname":"Logans-MBP.ht.home","msgId":"54651.23757-824","msg":"timed out waiting for message"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781424011568,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Buffer timeout reached, auto-flushing"}
+{"level":40,"time":1781424027077,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781560313629,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781560338593,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+{"level":50,"time":1781628214519,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"error in sending keep alive"}
+✅ WhatsApp connected!
+{"level":40,"time":1781628239501,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781633657274,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781648925259,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781650519458,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781669344716,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+{"level":50,"time":1781679104139,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"error in sending keep alive"}
+✅ WhatsApp connected!
+{"level":40,"time":1781679129236,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+{"level":50,"time":1781679167959,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"error in sending keep alive"}
+✅ WhatsApp connected!
+{"level":40,"time":1781679192034,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781687447002,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781706944215,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781714396125,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781716439080,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781732440709,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781732473873,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781732475134,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781732500290,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781737183667,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781801379805,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781804107876,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781806154002,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781812991565,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781817011771,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781817038641,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781817676546,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781817701452,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1781818400591,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1781818437161,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782114305920,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782146600108,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782151161335,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782156917177,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782164306344,"pid":1562,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782164330488,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782175146727,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782182538149,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782184173574,"pid":1562,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1782228787948,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782236440982,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782245002067,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782255396176,"pid":7739,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782255420389,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782321699623,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782322929989,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782324804910,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782328650204,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782330906488,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782335561160,"pid":7739,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782335585621,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782336855330,"pid":7739,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782336879334,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782337053958,"pid":7739,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782337079086,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782407553622,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782411167191,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782426155365,"pid":7739,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782426180295,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782427599773,"pid":7739,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782427624842,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782438529186,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782440674856,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782462932728,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782493590440,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782496042686,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782501370353,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782514596630,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782516398932,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782517840578,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782520386278,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782552223216,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782556442955,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 408). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782621630030,"pid":7739,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1782671699334,"pid":13058,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782688023947,"pid":13058,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: self-chat)
+📁 Session stored in: /Users/logan/.hermes/whatsapp/session
+🔒 Allowed users: 12086279028
+
+✅ WhatsApp connected!
+{"level":40,"time":1782704027242,"pid":45321,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782752164395,"pid":45321,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782753780058,"pid":45321,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782764649056,"pid":45321,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782769795773,"pid":45321,"hostname":"Logans-MBP.ht.home","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782769821075,"pid":45321,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782790950889,"pid":45321,"hostname":"Logans-MBP.ht.home","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}

@@ -1,0 +1,63 @@
+.TH git-annex-test 1
+.SH NAME
+git-annex-test \- run built\-in test suite
+.PP
+.SH SYNOPSIS
+git annex test
+.PP
+.SH DESCRIPTION
+This runs git-annex's built\-in test suite.
+.PP
+The test suite runs in the \fB.t\fP subdirectory of the current directory.
+.PP
+It can be useful to run the test suite on different filesystems,
+or to verify your local installation of git-annex.
+.PP
+.SH OPTIONS
+There are several options, provided by Haskell's tasty test
+framework. Pass \-\-help for details about those.
+.PP
+.IP "\fB\-\-jobs=N\fP \fB\-JN\fP"
+How many tests to run in parallel. The default is "cpus", which will
+runs one job per CPU core.
+.IP
+.IP "\fB\-\-keep\-failures\fP"
+When there are test failures, leave the \fB.t\fP directory populated with
+repositories that demonstate the failures, for later analysis.
+.IP
+.IP "\fB\-\-test\-git\-config name=value\fP"
+The test suite prevents git from reading any git configuration files.
+Usually it is a good idea to run the test suite with a standard 
+git configuration. However, this option can be useful to see what
+effect a git configuration setting has on the test suite. 
+.IP
+Some configuration settings will break the test suite, in ways that are
+due to a bug in git-annex. But it is possible that changing a
+configuration can find a legitimate bug in git-annex.
+.IP
+One valid use of this is to change a git configuration to a value that
+is planned to be the new default in a future version of git.
+.IP
+Also, some things can only be tested with a git configuration. For
+example, annex.shared\-sop\-command has to be set for the test suite to
+test using that command.
+.IP
+.IP "\fB\-\-test\-debug\fP"
+Normally output of commands run by the test suite is hidden, so even
+when annex.debug or \-\-debug is enabled, it will not be displayed.
+This option makes the full output of commands run by the test suite be
+displayed. It also makes the test suite run git-annex with \-\-debug.
+.IP
+It's a good idea to use \fB\-J1\fP in combinaton with this, otherwise
+the output of concurrent tests will be mixed together.
+.IP
+.SH SEE ALSO
+git-annex(1)
+.PP
+git-annex\-testremote(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+

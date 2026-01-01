@@ -1,0 +1,53 @@
+.TH git-annex-webapp 1
+.SH NAME
+git-annex-webapp \- launch webapp
+.PP
+.SH SYNOPSIS
+git annex webapp
+.PP
+.SH DESCRIPTION
+Opens a web app, that allows easy setup of a git-annex repository,
+and control of the git-annex assistant. If the assistant is not
+already running, it will be started. This will cause new files to 
+be added and syncing operations to be performed.
+.PP
+By default, the webapp can only be accessed from localhost, and running
+it opens a browser window.
+.PP
+.SH OPTIONS
+.IP "\fB\-\-listen=address\fP"
+.IP
+Useful for using the webapp on a remote computer. This makes the webapp
+listen on the specified IP address. (Or on the address that a specified
+hostname resolves to.)
+.IP
+This disables running a local web browser, and outputs the url you
+can use to open the webapp.
+.IP
+Set annex.listen in the git config to make the webapp always
+listen on an IP address.
+.IP
+.IP "\fB\-\-port=number\fP"
+Use this option to specify a port for the webapp.
+By default, the webapp picks an unused port.
+.IP
+.IP "Also the git-annex\-common\-options(1) can be used."
+.SH USING HTTPS
+When using the webapp on a remote computer, you'll almost certainly
+want to enable HTTPS. The webapp will use HTTPS if it finds
+a .git/annex/privkey.pem and .git/annex/certificate.pem. Here's
+one way to generate those files, using a self\-signed certificate:
+.PP
+ openssl genrsa \-out .git/annex/privkey.pem 4096
+ openssl req \-new \-x509 \-key .git/annex/privkey.pem > .git/annex/certificate.pem
+.PP
+.SH SEE ALSO
+git-annex(1)
+.PP
+git-annex\-assistant(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+

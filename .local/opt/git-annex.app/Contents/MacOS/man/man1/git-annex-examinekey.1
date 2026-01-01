@@ -1,0 +1,81 @@
+.TH git-annex-examinekey 1
+.SH NAME
+git-annex-examinekey \- prints information from a key
+.PP
+.SH SYNOPSIS
+git annex examinekey \fB[key ...]\fP
+.PP
+.SH DESCRIPTION
+This plumbing\-level command is given a key, and prints information
+that can be determined purely by looking at the key.
+.PP
+.SH OPTIONS
+.IP "\fB\-\-format=value\fP"
+.IP
+Use custom output formatting.
+.IP
+The value is a format string, in which '${var}' is expanded to the
+value of a variable. To right\-justify a variable with whitespace,
+use '${var;width}' ; to left\-justify a variable, use '${var;\-width}';
+to escape unusual characters (including control characters)
+in a variable, use '${escaped_var}'
+.IP
+To generate a path from the top of the repository to the git-annex
+object for a key, use ${objectpath}. To generate the value of a
+git-annex pointer file for a key, use ${objectpointer}.
+.IP
+These variables are also available for use in formats: ${key}, ${backend},
+${bytesize}, ${humansize}, ${keyname}, ${hashdirlower}, ${hashdirmixed},
+${mtime} (for the mtime field of a WORM key), ${file} (when a filename is
+provided to examinekey).
+.IP
+Also, '\\n' is a newline, '\\000' is a NULL, etc.
+.IP
+The default output format is the same as \fB\-\-format='${escapedkey}\\n'\fP
+except when outputting to a terminal, control characters will be escaped.
+.IP
+.IP "\fB\-\-json\fP"
+Enable JSON output. This is intended to be parsed by programs that use
+git-annex. Each line of output is a JSON object.
+.IP
+.IP "\fB\-\-json\-error\-messages\fP"
+Messages that would normally be output to standard error are included in
+the JSON instead.
+.IP
+.IP "\fB\-\-migrate\-to\-backend=backend\fP"
+Attempt to migrate the input key to the new backend specified. If
+successful, outputs information about the migrated key. Otherwise,
+outputs information about the input key.
+.IP
+This only does fast migrations; it will not re\-hash the content of a key
+or similar expensive operation.
+.IP
+One way to use it is to add an extension to a key.
+.IP
+ git-annex examinekey SHA256\-\-xxx \-\-migrate\-to\-backend=SHA256E \-\-filename=foo.tar.gz
+.IP
+Or to remove the extension from a key:
+.IP
+ git-annex examinekey SHA256E\-\-xxx.tar.gz \-\-migrate\-to\-backend=SHA256
+.IP
+.IP "\fB\-\-filename=name\fP"
+The name of a file associated with the key, eg a work tree file.
+It does not need to exist. This is needed when using \fB\-\-migrate\-to\-backend\fP
+to add an extension to the key.
+.IP
+.IP "\fB\-\-batch\fP"
+Enable batch mode, in which a line containing a key is read from stdin,
+the information about it is output to stdout, and repeat.
+.IP
+In order to also provide the name of a file associated with the key, the
+line can be in the format "$key $file"
+.IP
+.IP "Also the git-annex\-common\-options(1) can be used."
+.SH SEE ALSO
+git-annex(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+

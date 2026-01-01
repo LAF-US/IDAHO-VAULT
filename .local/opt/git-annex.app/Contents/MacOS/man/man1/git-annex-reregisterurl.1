@@ -1,0 +1,55 @@
+.TH git-annex-reregisterurl 1
+.SH NAME
+git-annex-reregisterurl \- updates url registration information
+.PP
+.SH SYNOPSIS
+git annex reregisterurl \fB[key]\fP
+.PP
+.SH DESCRIPTION
+This plumbing\-level command updates information about the urls that are
+registered for a key.
+.PP
+.SH OPTIONS
+.IP "\fB\-\-move\-from=name|uuid\fP"
+.IP
+For each key, update any urls that are currently claimed by the
+specified remote to be instead used by the web special remote.
+.IP
+This could be used eg, when a special remote was needed to provide
+authorization to get an url, but the url has now become publically
+available and so the web special remote can be used.
+.IP
+Note that, like \fBgit-annex unregisterurl\fP, using this option unregisters
+an url from a special remote, but it does not mark the content as not
+present in that special remote. However, like \fBgit-annex registerurl\fP,
+this option does mark content as being present in the web special remote.
+.IP
+.IP "\fB\-\-batch\fP"
+In batch input mode, lines are read from stdin, and each line
+should contain a key.
+.IP
+.IP "\fB\-z\fP"
+When in batch mode, the input is delimited by nulls instead of the usual
+newlines.
+.IP
+.IP "\fB\-\-json\fP"
+Enable JSON output. This is intended to be parsed by programs that use
+git-annex. Each line of output is a JSON object.
+.IP
+.IP "\fB\-\-json\-error\-messages\fP"
+Messages that would normally be output to standard error are included in
+the JSON instead.
+.IP
+.IP "Also the git-annex\-common\-options(1) can be used."
+.SH SEE ALSO
+git-annex(1)
+.PP
+git-annex\-registerurl(1)
+.PP
+git-annex\-unregisterurl(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+

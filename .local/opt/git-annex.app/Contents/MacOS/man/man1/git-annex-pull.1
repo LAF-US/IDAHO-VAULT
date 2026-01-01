@@ -1,0 +1,139 @@
+.TH git-annex-pull 1
+.SH NAME
+git-annex-pull \- pull content from remotes
+.PP
+.SH SYNOPSIS
+git annex pull \fB[remote ...]\fP
+.PP
+.SH DESCRIPTION
+This command pulls content from remotes. It downloads
+both git repository content, and the content of annexed files.
+Like \fBgit pull\fP, it merges changes into the current branch.
+.PP
+You can use \fBgit pull\fP and \fBgit-annex get\fP by hand to do the same thing as
+this command, but this command handles several details, including making
+sure that the git-annex branch is fetched from the remote.
+.PP
+Some special remotes contain a tree of files that can be imported,
+and this command can be used to pull from those remotes as
+well as regular git remotes. See git-annex\-import(1) for details
+about how those special remotes work. In order for this command to import
+from a special remote, \fBremote.<name>.annex\-tracking\-branch\fP also must
+be configured, and have the same value as the currently checked out branch.
+.PP
+When git-annex\-adjust(1) has been used to check out an adjusted branch,
+this command will also pull changes from the parent branch.
+.PP
+When git-annex\-view(1) has been used to check out a view branch,
+this command will update the view branch to reflect any changes 
+to the parent branch or metadata.
+.PP
+When git-annex\-migrate(1) has been used in other repositories,
+this updates the content in the local repository for those migrations as well.
+.PP
+Normally this tries to download the content of each annexed file,
+from any remote that it's pulling from that has a copy. 
+To control which files it downloads, configure the preferred
+content of the local repository. It will also drop files
+from the local repository that are not preferred content.
+See git-annex\-preferred\-content(1).
+.PP
+.SH OPTIONS
+.IP "\fB[remote]\fP"
+.IP
+By default this command pulls from all available remotes, except for remotes
+that have \fBremote.<name>.annex\-pull\fP (or \fBremote.<name>.annex\-sync\fP) 
+set to false. 
+.IP
+By specifying the names of remotes (or remote groups), you can control
+which ones to pull from.
+.IP
+.IP "\fB\-\-fast\fP"
+Only pull with the remotes with the lowest annex\-cost value configured.
+.IP
+When a list of remotes (or remote groups) is provided, it picks from
+among those, otherwise it picks from among all remotes.
+.IP
+.IP "\fB\-\-only\-annex\fP \fB\-a\fP, \fB\-\-not\-only\-annex\fP"
+Only pull the git-annex branch and annexed content from remotes,
+not other git branches.
+.IP
+The \fBannex.synconlyannex\fP configuration can be set to true to make
+this be the default behavior. To override such a setting, use
+\fB\-\-not\-only\-annex\fP.
+.IP
+When this is combined with \-\-no\-content, only the git-annex branch
+will be pulled.
+.IP
+.IP "\fB\-\-no\-content\fP, \fB\-g\fP, \fB\-\-content\fP"
+Use \fB\-\-no\-content\fP or \fB\-g\fP to avoid downloading (and dropping)
+the content of annexed files, and also prevent doing any migrations of
+content.
+.IP
+If you often use \fB\-\-no\-content\fP, you can set the \fBannex.synccontent\fP
+configuration to false to prevent downloading content by default.
+The \fB\-\-content\fP option overrides that configuration.
+.IP
+To only prevent only migrations of content, you can set the
+\fBannex.syncmigrations\fP configuration to false.
+The \fB\-\-content\fP option overrides that configuration as well.
+.IP
+.IP "\fB\-\-content\-of=path\fP \fB\-C path\fP"
+Only download (and drop) annexed files in the given path.
+.IP
+This option can be repeated multiple times with different paths.
+.IP
+.IP "\fB\-\-all\fP \fB\-A\fP"
+Usually this command operates on annexed files in the current branch.
+This option makes it operate on all available versions of all annexed files
+(when preferred content settings allow).
+.IP
+Note that preferred content settings that use \fBinclude=\fP or \fBexclude=\fP
+will only match the version of files currently in the work tree, but not
+past versions of files.
+.IP
+.IP "\fB\-\-jobs=N\fP \fB\-JN\fP"
+Enables parallel pulling with up to the specified number of jobs
+running at once. For example: \fB\-J10\fP
+.IP
+Setting this to "cpus" will run one job per CPU core.
+.IP
+(Note that git pulls are not done in parallel because that tends to be
+less efficient.)
+.IP
+.IP "\fB\-\-allow\-unrelated\-histories\fP, \fB\-\-no\-allow\-unrelated\-histories\fP"
+Passed on to \fBgit merge\fP, to control whether or not to merge
+histories that do not share a common ancestor.
+.IP
+.IP "\fB\-\-resolvemerge\fP, \fB\-\-no\-resolvemerge\fP"
+By default, merge conflicts are automatically handled by this command. 
+When two conflicting versions of a file have been committed, both will
+be added  to the tree, under different filenames. For example, file "foo"
+would be replaced with "foo.variant\-A" and "foo.variant\-B". (See
+git-annex\-resolvemerge(1) for details.)
+.IP
+Use \fB\-\-no\-resolvemerge\fP to disable this automatic merge conflict
+resolution. It can also be disabled by setting \fBannex.resolvemerge\fP
+to false.
+.IP
+.IP "\fB\-\-backend\fP"
+Specifies which key\-value backend to use when importing from a
+special remote. 
+.IP
+.IP "Also the git-annex\-common\-options(1) can be used."
+.SH SEE ALSO
+git-annex(1)
+.PP
+git-annex\-push(1)
+.PP
+git-annex\-sync(1)
+.PP
+git-annex\-preferred\-content(1)
+.PP
+git-annex\-satisfy(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+

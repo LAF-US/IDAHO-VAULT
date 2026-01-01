@@ -1,0 +1,24 @@
+16:30:00 ENTER: queued interrupt msg='446206', agent_running=True
+16:30:00 interrupt fired: msg='446206', children=0, parent._interrupt=True
+16:33:01 ENTER: queued interrupt msg='How are YOU supposed to input the SMS 2FA code?', agent_running=True
+16:33:01 interrupt fired: msg='How are YOU supposed to input the SMS 2FA code?', children=0, parent._interrupt=True
+16:42:13 ENTER: queued interrupt msg='FUCK', agent_running=True
+16:42:13 interrupt fired: msg='FUCK', children=0, parent._interrupt=True
+17:25:43 interrupt fired: msg='Model needs to be strong enough to run you but not so bit it', children=0, parent._interrupt=True
+17:25:43 ENTER: queued interrupt msg='Model needs to be strong enough to run you but not so bit it', agent_running=True
+19:59:18 ENTER: queued interrupt msg=':(', agent_running=True
+19:59:18 interrupt fired: msg=':(', children=0, parent._interrupt=True
+15:39:01 ENTER: queued interrupt msg='?', agent_running=True
+15:39:01 interrupt fired: msg='?', children=0, parent._interrupt=True
+20:22:28 ENTER: queued interrupt msg='TEST', agent_running=True
+20:22:28 interrupt fired: msg='TEST', children=0, parent._interrupt=True
+21:14:29 interrupt fired: msg='Two', children=0, parent._interrupt=True
+21:14:29 ENTER: queued interrupt msg='Two', agent_running=True
+21:14:30 ENTER: queued interrupt msg='Three', agent_running=True
+21:14:30 interrupt fired: msg='Three', children=0, parent._interrupt=True
+21:14:31 ENTER: queued interrupt msg='Four', agent_running=True
+21:14:31 interrupt fired: msg='Four', children=0, parent._interrupt=True
+21:14:31 ENTER: queued interrupt msg='Five', agent_running=True
+21:14:31 interrupt fired: msg='Five', children=0, parent._interrupt=True
+11:52:19 ENTER: queued interrupt msg='Hello?', agent_running=True
+11:52:19 interrupt fired: msg='Hello?', children=0, parent._interrupt=True

@@ -1,0 +1,82 @@
+.TH git-annex-sync 1
+.SH NAME
+git-annex-sync \- synchronize local repository with remotes
+.PP
+.SH SYNOPSIS
+git annex sync \fB[remote ...]\fP
+.PP
+.SH DESCRIPTION
+This command synchronizes the local repository with its remotes.
+.PP
+This command first commits any local changes to files that have
+previously been added to the repository. Then it does the equivilant of
+git-annex\-pull(1) followed by git-annex\-push(1).
+.PP
+Unlike push and pull, this command defaults to avoiding transferring
+the content of annexed files to repositories that do not have 
+preferred content configured. This is a special case, to avoid
+a surprising behavior change. Using any option or configuration that
+enables content syncing, including \fB\-\-content\fP, \fB\-\-content\-of\fP, and
+setting \fBannex.synccontent\fP will avoid this special case.
+.PP
+.SH OPTIONS
+.IP "\fB\-\-no\-content\fP, \fB\-g\fP, \fB\-\-content\fP"
+.IP
+Use \fB\-\-no\-content\fP or \fB\-g\fP to avoid transferring the content
+of annexed files.
+.IP
+If you often use \fB\-\-no\-content\fP, you can set the \fBannex.synccontent\fP
+configuration to false to prevent transferring content by default.
+The \fB\-\-content\fP option overrides that configuration.
+.IP
+.IP "\fB\-\-content\-of=path\fP \fB\-C path\fP"
+Only pull and push the content of annexed files in the given path.
+.IP
+This option can be repeated multiple times with different paths.
+.IP
+Note that this option does not prevent exporting other files to an 
+"exporttree=yes" remote.
+.IP
+.IP "\fB\-\-commit\fP, \fB\-\-no\-commit\fP"
+A commit is done by default (unless \fBannex.autocommit\fP is set to false).
+.IP
+Use \-\-no\-commit to avoid committing local changes.
+.IP
+.IP "\fB\-\-message=msg\fP \fB\-m msg\fP"
+Use this option to specify a commit message.
+.IP
+If multiple \-m options are given, their values are concatenated
+as separate paragraphs.
+.IP
+.IP "\fB\-\-pull\fP, \fB\-\-no\-pull\fP"
+Use this option to disable pulling.
+.IP
+When \fBremote.<name>.annex\-sync\fP is set to false, pulling is disabled
+for that remote, and using \fB\-\-pull\fP will not enable it.
+.IP
+.IP "\fB\-\-push\fP, \fB\-\-no\-push\fP "
+Use this option to disable pushing.
+.IP
+When \fBremote.<name>.annex\-sync\fP is set to false, pushing is disabled for
+that remote, and using \fB\-\-push\fP will not enable it.
+.IP
+.IP "Also all options supported by git-annex\-pull(1) and"
+git-annex\-push(1) can be used.
+.IP
+.IP "Also the git-annex\-common\-options(1) can be used."
+.SH SEE ALSO
+git-annex(1)
+.PP
+git-annex\-pull(1)
+.PP
+git-annex\-push(1)
+.PP
+git-annex\-assist(1)
+.PP
+git-annex\-satisfy(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+

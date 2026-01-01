@@ -1,0 +1,219 @@
+.TH git-annex-config 1
+.SH NAME
+git-annex-config \- configuration stored in git-annex branch
+.PP
+.SH SYNOPSIS
+git annex config \-\-set name value
+.PP
+git annex config \-\-get name
+.PP
+git annex config \-\-unset name
+.PP
+git annex config \-\-show\-origin name
+.PP
+.SH DESCRIPTION
+Set or get configuration settings stored in the git-annex branch.
+.PP
+Unlike \fBgit config\fP settings, these settings can be seen
+in all clones of the repository, once they have gotten their
+git-annex branches in sync.
+.PP
+These settings can be overridden on a per\-repository basis using
+\fBgit config\fP.
+.PP
+git-annex does not check the git-annex branch for all the \fBgit config\fP
+settings that affect it (which are listed on the git-annex man page
+CONFIGURATION section). Only a few make sense to be able to set such
+that all clones of a repository see the setting, and so git-annex only
+looks for these.
+.PP
+.SH SUPPORTED SETTINGS
+.IP "\fBannex.numcopies\fP"
+.IP
+Tells git-annex how many copies it should preserve of files, over all
+repositories. The default is 1.
+.IP
+When git-annex is asked to drop a file, it first verifies that the
+number of copies can be satisfied among all the other
+repositories that have a copy of the file.
+.IP
+In unusual situations, involving special remotes that do not support
+locking, and concurrent drops of the same content from multiple
+repositories, git-annex may violate the numcopies setting. It still
+guarantees at least 1 copy is preserved. This can be configured by
+setting annex.mincopies.
+.IP
+This is the same setting that the git-annex\-numcopies(1) command
+configures. It can be overridden on a per\-file basis
+by the annex.numcopies setting in \fB.gitattributes\fP files.
+.IP
+.IP "\fBannex.mincopies\fP"
+Tells git-annex how many copies it is required to preserve of files, 
+over all repositories. The default is 1.
+.IP
+This supplements the annex.numcopies setting. 
+In unusual situations, involving special remotes that do not support
+locking, and concurrent drops of the same content from multiple
+repositories, git-annex may violate the numcopies setting.
+In these unusual situations, git-annex ensures that the number of copies
+never goes below mincopies.
+.IP
+It is a good idea to not only rely on only setting mincopies. Set
+numcopies as well, to a larger number, and keep mincopies at the
+bare minimum you're comfortable with. Setting mincopies to a large
+number, rather than setting numcopies will in some cases prevent
+droping content in entirely safe situations.
+.IP
+This is the same setting that the git-annex\-mincopies(1) command
+configures. It can be overridden on a per\-file basis
+by the annex.mincopies setting in \fB.gitattributes\fP files.
+.IP
+.IP "\fBannex.largefiles\fP"
+Used to configure which files are large enough to be added to the annex.
+It is an expression that matches the large files, eg
+"\fBinclude=*.mp3 or largerthan(500kb)\fP".
+See git-annex\-matching\-expression(1) for details on the syntax.
+.IP
+This configures the behavior of both git-annex and git when adding
+files to the repository. By default, \fBgit-annex add\fP adds all files
+to the annex (except dotfiles and files in dotdirs), and 
+\fBgit add\fP adds files to git (unless they were added to the annex previously).
+When annex.largefiles is configured, both
+\fBgit annex add\fP and \fBgit add\fP will add matching large files to the
+annex, and the other files to git.
+.IP
+Other git-annex commands also honor annex.largefiles, including
+\fBgit annex import\fP, \fBgit annex addurl\fP, \fBgit annex importfeed\fP,
+\fBgit-annex assist\fP, and the \fBgit-annex assistant\fP.
+.IP
+This sets a default, which can be overridden by annex.largefiles
+attributes in \fB.gitattributes\fP files, or by \fBgit config\fP.
+.IP
+.IP "\fBannex.dotfiles\fP"
+Normally, dotfiles and files inside dotdirs are assumed to be
+configuration files like .gitignore, whose content should always
+be part of the git repository, so they will not be added to the annex.
+Setting annex.dotfiles to true makes these files be added to the
+annex the same as any other file. 
+.IP
+This sets a default, which can be overridden by annex.dotfiles
+in \fBgit config\fP.
+.IP
+.IP "\fBannex.addunlocked\fP"
+Commands like \fBgit-annex add\fP default to adding files to the repository
+in locked form. This can make them add the files in unlocked form,
+the same as if git-annex\-unlock(1) were run on the files.
+.IP
+This can be set to "true" to add everything unlocked, or it can be a more
+complicated expression that matches files by name, size, or content. See
+git-annex\-matching\-expression(1) for details.
+.IP
+This sets a default, which can be overridden by annex.addunlocked
+in \fBgit config\fP.
+.IP
+.IP "\fBannex.autocommit\fP"
+Set to false to prevent the \fBgit-annex assistant\fP, \fBgit-annex assist\fP
+and \fBgit-annex sync\fP from automatically committing changes to files
+in the repository.
+.IP
+This sets a default, which can be overridden by annex.autocommit
+in \fBgit config\fP.
+.IP
+.IP "\fBannex.resolvemerge\fP"
+Set to false to prevent merge conflicts in the checked out branch
+being automatically resolved by the \fBgit-annex assitant\fP,
+\fBgit-annex sync\fP, \fBgit-annex pull\fP, \fB\fPgit-annex merge, 
+and the \fBgit-annex post\-receive\fP hook.
+.IP
+This sets a default, which can be overridden by annex.resolvemerge
+in \fBgit config\fP.
+.IP
+.IP "\fBannex.synccontent\fP"
+Set to true to make \fBgit-annex sync\fP default to transferring
+annexed content.
+.IP
+Set to false to prevent \fBgit-annex pull\fP and \fBgit-annex\fP push from
+transferring annexed content.
+.IP
+This sets a default, which can be overridden by annex.synccontent
+in \fBgit config\fP.
+.IP
+.IP "\fBannex.synconlyannex\fP"
+Set to true to make \fBgit-annex sync\fP, \fBgit-annex pull\fP and git-annex
+push default to only operate on the git-annex branch and annexed content.
+.IP
+This sets a default, which can be overridden by annex.synconlyannex
+in \fBgit config\fP.
+.IP
+.IP "\fBannex.securehashesonly\fP"
+Set to true to indicate that the repository should only use
+cryptographically secure hashes (SHA2, SHA3) and not insecure
+hashes (MD5, SHA1, XXH3) for content.
+.IP
+When this is set, the contents of files using cryptographically
+insecure hashes will not be allowed to be added to the repository.
+.IP
+Also, \fBgit-annex fsck\fP will complain about any files present in
+the repository that use insecure hashes.
+.IP
+Note that this is only read from the git-annex branch by
+\fBgit annex init\fP, and is copied to the corresponding git config setting. 
+So, changes to the value in the git-annex branch won't affect a
+repository once it has been initialized.
+.IP
+.SH OPTIONS
+.IP "\fB\-\-set name value\fP"
+.IP
+Set a value.
+.IP
+.IP "\fB\-\-get name\fP"
+Get a value.
+.IP
+.IP "\fB\-\-unset\fP"
+Unset a value.
+.IP
+.IP "\fB\-\-show\-origin name\fP"
+Explain where the value is configured, whether in the git-annex branch,
+or in a \fBgit config\fP file, or \fB.gitattributes\fP file. When a value is
+configured in multiple places, displays the place and the value that
+will be used.
+.IP
+Note that the parameter can be the name of one of the settings listed
+above, but also any other configuration setting supported by git-annex.
+For example, "annex.backend" cannot be set in the git-annex branch, but
+it can be set in \fB.gitattributes\fP or \fBgit config\fP and this option can
+explain which setting will be used for it.
+.IP
+.IP "\fB\-\-for\-file file\fP"
+Can be used in combination with \fB\-\-show\-origin\fP to specify what
+filename to check for in \fB.gitattributes\fP.
+.IP
+.IP "Also the git-annex\-common\-options(1) can be used."
+.SH EXAMPLE
+Suppose you want to prevent git annex sync from committing changes
+to files, so a manual git commit workflow is used in all clones of the
+repository. Then run:
+.PP
+ git annex config \-\-set annex.autocommit false
+.PP
+If you want to override that in a partiticular clone, just use git config
+in the clone:
+.PP
+ git config annex.autocommit true
+.PP
+And to get back to the default behavior:
+.PP
+ git annex config \-\-unset annex.autocommit
+.PP
+.SH SEE ALSO
+git-annex(1)
+.PP
+git\-config(1)
+.PP
+git-annex\-vicfg(1)
+.PP
+.SH AUTHOR
+Joey Hess <id@joeyh.name>
+.PP
+.PP
+
